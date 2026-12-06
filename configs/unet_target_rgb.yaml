@@ -1,0 +1,14 @@
+defaults:
+  - base
+
+model:
+  name: "unet"
+  variant: "unet_target_rgb"
+  encoder: "resnet50"
+  encoder_weights: "imagenet"
+  in_channels: 3
+  classes: 1
+
+training:
+  domain: "train"
+  epochs: 50

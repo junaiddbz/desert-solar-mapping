@@ -1,0 +1,14 @@
+defaults:
+  - base
+
+model:
+  name: "prithvi"
+  variant: "prithvi_6b_lora"
+  backbone: "ibm-nasa-geospatial/Prithvi-100M"
+  revision: "f3a9ea7a1723621b0aeceb4de993093704d712c5"
+  input_bands: "6b"
+  lora_rank: 8
+
+adaptation:
+  protocol: "A"
+  probe_only: false

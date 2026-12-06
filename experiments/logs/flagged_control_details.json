@@ -1,0 +1,5284 @@
+{
+  "n_total_controls": 210,
+  "min_fp_pixels": 5,
+  "models": [
+    "DINOv2-LoRA (All, s42)",
+    "DINOv2-LoRA (20, s42)",
+    "Target U-Net (All, s42)",
+    "Target U-Net (20, s42)",
+    "Source-FT U-Net (20, s42)"
+  ],
+  "flagged_chips": [
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_137_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_137",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03908229246735573
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.38462960720062256
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 6,
+          "max_prob": 0.5169923305511475
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48994261026382446
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2663594186306
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_141_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_141",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025799773633480072
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3864405155181885
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 14,
+          "max_prob": 0.5486915111541748
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 51,
+          "max_prob": 0.5382655262947083
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.014842146076261997
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_143_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_143",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02710532210767269
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39202457666397095
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 110,
+          "max_prob": 0.5840721726417542
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 762,
+          "max_prob": 0.9687339067459106
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 97,
+          "max_prob": 0.9968985319137573
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_144_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_144",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03732021152973175
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4046045243740082
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 245,
+          "max_prob": 0.5822868347167969
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 196,
+          "max_prob": 0.5912976861000061
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006444648839533329
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_145_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_145",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.039629437029361725
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3165862262248993
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 23,
+          "max_prob": 0.5191240906715393
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 135,
+          "max_prob": 0.5576967597007751
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007363897282630205
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_146_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_146",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02164655178785324
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3476341664791107
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.471942275762558
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 6051,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007140881847590208
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_147_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_147",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03365824744105339
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.41253089904785156
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 51,
+          "max_prob": 0.5403435826301575
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 30,
+          "max_prob": 0.5155048966407776
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.013938509859144688
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_148_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_148",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.030329927802085876
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3832642734050751
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 8,
+          "max_prob": 0.5310565233230591
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 8196,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.015088465064764023
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_arid_settlements_roads_149_chip0000",
+      "site_id": "neg_DZ_arid_settlements_roads_149",
+      "region": "DZ",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026359856128692627
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.37804871797561646
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 281,
+          "max_prob": 0.5529947876930237
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 319,
+          "max_prob": 0.7021651864051819
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.036037690937519073
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_108_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_108",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0412382110953331
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 44,
+          "max_prob": 0.5111349821090698
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 146,
+          "max_prob": 0.548529863357544
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 207,
+          "max_prob": 0.5517916679382324
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2434549331665039
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_109_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_109",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028034662827849388
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39305904507637024
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4943515658378601
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 26465,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02025371603667736
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_110_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_110",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027355141937732697
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39315342903137207
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 139,
+          "max_prob": 0.5673954486846924
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 144,
+          "max_prob": 0.5517550110816956
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 48,
+          "max_prob": 0.8559796214103699
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_111_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_111",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027186725288629532
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.41447657346725464
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 120,
+          "max_prob": 0.568418562412262
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 124,
+          "max_prob": 0.5612455606460571
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2968177795410156
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_112_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_112",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0386648029088974
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3783172369003296
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 455,
+          "max_prob": 0.6662210822105408
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 298,
+          "max_prob": 0.5825157761573792
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25580424070358276
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_113_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_113",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026073705404996872
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3659159541130066
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 269,
+          "max_prob": 0.5705711841583252
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 287,
+          "max_prob": 0.5456113219261169
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.047580353915691376
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_114_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_114",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022264858707785606
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2627392113208771
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4730369448661804
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 34393,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021354293450713158
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_115_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_115",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021526051685214043
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3615105152130127
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 17,
+          "max_prob": 0.5166419148445129
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 4,
+          "max_prob": 0.5113205313682556
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.00684969499707222
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_116_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_116",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02218182198703289
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25753363966941833
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4873230755329132
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 333,
+          "max_prob": 0.6753839254379272
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0066670700907707214
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_117_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_117",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 297,
+          "max_prob": 0.6563804745674133
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.32845979928970337
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 13328,
+          "max_prob": 0.8954458832740784
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1679,
+          "max_prob": 0.736453652381897
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 382,
+          "max_prob": 0.9283720254898071
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_118_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_118",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021026724949479103
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24764765799045563
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48261797428131104
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 5531,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006847587414085865
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_119_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_119",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028591061010956764
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.353825181722641
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 132,
+          "max_prob": 0.5997725129127502
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 144,
+          "max_prob": 0.5604333877563477
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007456622086465359
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_120_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_120",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020264916121959686
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2581981122493744
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.482049822807312
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 29096,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.00754408398643136
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_desert_agriculture_121_chip0000",
+      "site_id": "neg_DZ_desert_agriculture_121",
+      "region": "DZ",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023289445787668228
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.37222060561180115
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.487198144197464
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1664,
+          "max_prob": 0.9997199177742004
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0067498632706701756
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_016_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_016",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021159686148166656
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25939124822616577
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.474907249212265
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 17677,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007041065488010645
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_017_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_017",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02140664868056774
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2596958577632904
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47486263513565063
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 27243,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007421291433274746
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_018_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_018",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022453688085079193
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25537580251693726
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4770940840244293
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 19698,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007063855417072773
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_019_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_019",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021036045625805855
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2560387849807739
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4778214693069458
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 25024,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008198115043342113
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_020_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_020",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02054603211581707
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2580887973308563
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47708794474601746
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 11190,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006975745782256126
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_021_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_021",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022528592497110367
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24627722799777985
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4733665883541107
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 24241,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0072517297230660915
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_022_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_022",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.019988827407360077
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2568478584289551
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47505632042884827
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 19236,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007221244275569916
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_023_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_023",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020334741100668907
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2558895945549011
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47536012530326843
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 6111,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0071729994378983974
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_024_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_024",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.024459006264805794
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.28797343373298645
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47274911403656006
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 18214,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.00752723403275013
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_025_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_025",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022992543876171112
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2334875464439392
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.46921610832214355
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 11035,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007007188629359007
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_026_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_026",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023915985599160194
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24690799415111542
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47768253087997437
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 13226,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007012276444584131
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_027_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_027",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021714454516768456
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25041088461875916
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4712861478328705
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 25502,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006844192743301392
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_028_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_028",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023476125672459602
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25471335649490356
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47497081756591797
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 16818,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0066604772582650185
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_029_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_029",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02306860126554966
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27587026357650757
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47092828154563904
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9946,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007026092614978552
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_030_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_030",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025494452565908432
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2611144483089447
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4742709696292877
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9093,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007324996870011091
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_quartz_sand_dunes_031_chip0000",
+      "site_id": "neg_DZ_quartz_sand_dunes_031",
+      "region": "DZ",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021097280085086823
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25132185220718384
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4817616939544678
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9196,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006862754002213478
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_049_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_049",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.019192157313227654
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27280664443969727
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48973795771598816
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5089144110679626
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 78,
+          "max_prob": 0.9399542808532715
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_054_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_054",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023955684155225754
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2879633903503418
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48995479941368103
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4988881051540375
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 1230,
+          "max_prob": 0.9884119629859924
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_056_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_056",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.054846711456775665
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2999679446220398
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 148,
+          "max_prob": 0.5571699142456055
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 19416,
+          "max_prob": 0.7960923314094543
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 7418,
+          "max_prob": 0.9793227314949036
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_057_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_057",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027375295758247375
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.28610140085220337
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 9,
+          "max_prob": 0.5173860192298889
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 222,
+          "max_prob": 0.6088492274284363
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 132,
+          "max_prob": 0.9174206256866455
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_058_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_058",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03393687680363655
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.29952165484428406
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 16,
+          "max_prob": 0.5254687070846558
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 425,
+          "max_prob": 0.6999138593673706
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 2251,
+          "max_prob": 0.9705472588539124
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_059_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_059",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.024110285565257072
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2746641933917999
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 52,
+          "max_prob": 0.5360365509986877
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 335,
+          "max_prob": 0.7163029313087463
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 5384,
+          "max_prob": 0.9876340627670288
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_060_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_060",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027387073263525963
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2929515242576599
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 72,
+          "max_prob": 0.544992983341217
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 46,
+          "max_prob": 0.5802583694458008
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 23539,
+          "max_prob": 0.9938496947288513
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_061_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_061",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028343508020043373
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.382720947265625
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 11,
+          "max_prob": 0.5193708539009094
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5013928413391113
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008620763197541237
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_062_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_062",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022562777623534203
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3212021291255951
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 30,
+          "max_prob": 0.5228281617164612
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 4300,
+          "max_prob": 0.7837148308753967
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 7891,
+          "max_prob": 0.9811832904815674
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_rocky_hamada_063_chip0000",
+      "site_id": "neg_DZ_rocky_hamada_063",
+      "region": "DZ",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02439933270215988
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.29049021005630493
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.474200576543808
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4897364675998688
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 212,
+          "max_prob": 0.9452798366546631
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_080_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_080",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021968798711895943
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24544918537139893
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.49089372158050537
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7717,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.00801030732691288
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_081_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_081",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02213120274245739
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.23476731777191162
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5006523132324219
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7037,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.26939791440963745
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_082_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_082",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026004375889897346
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27032992243766785
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4835485517978668
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 6207,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026578467339277267
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_083_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_083",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021192030981183052
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 238,
+          "max_prob": 0.5192022323608398
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4869428873062134
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 47,
+          "max_prob": 0.6006239056587219
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.009531565941870213
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_084_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_084",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03130554407835007
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4238549768924713
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4920204281806946
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2210,
+          "max_prob": 0.976929783821106
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.014195248484611511
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_085_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_085",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021757911890745163
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25652194023132324
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 22689,
+          "max_prob": 0.8314555883407593
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 5,
+          "max_prob": 0.5122877359390259
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007863102480769157
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_086_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_086",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022798391059041023
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2449405938386917
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4985831081867218
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2697,
+          "max_prob": 0.9999924898147583
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.17489515244960785
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_087_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_087",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02104310691356659
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.29605576395988464
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 31,
+          "max_prob": 0.5552917718887329
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4894985854625702
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03041633777320385
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_088_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_088",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02005172334611416
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24679997563362122
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4634113907814026
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2038,
+          "max_prob": 0.9997683167457581
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006908639334142208
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_089_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_089",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.029368188232183456
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3170934319496155
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 103,
+          "max_prob": 0.5513238906860352
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 5339,
+          "max_prob": 0.9999963045120239
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007741876877844334
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_091_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_091",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02378487028181553
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2923232614994049
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 38415,
+          "max_prob": 0.8540315628051758
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9419,
+          "max_prob": 0.8339860439300537
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023984240368008614
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_092_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_092",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022715725004673004
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 773,
+          "max_prob": 0.5636175870895386
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 8005,
+          "max_prob": 0.8160109519958496
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4932118356227875
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0072584678418934345
+        }
+      }
+    },
+    {
+      "chip_id": "neg_DZ_salt_flats_sabkha_093_chip0000",
+      "site_id": "neg_DZ_salt_flats_sabkha_093",
+      "region": "DZ",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021552955731749535
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24029475450515747
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 7017,
+          "max_prob": 0.8398224115371704
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5211912989616394
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007575817871838808
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_123_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_123",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02647099643945694
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.33894461393356323
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 1327,
+          "max_prob": 0.9994320273399353
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 206,
+          "max_prob": 0.5768494009971619
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008189442567527294
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_124_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_124",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02482433244585991
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2865143120288849
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 1325,
+          "max_prob": 0.7924585342407227
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.49823006987571716
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006919240113347769
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_126_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_126",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02446773461997509
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3135741055011749
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4830376207828522
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 16,
+          "max_prob": 0.5477064251899719
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006996851414442062
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_127_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_127",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028030643239617348
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.36260613799095154
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 216,
+          "max_prob": 0.5516334772109985
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 6600,
+          "max_prob": 0.8480917811393738
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008147893473505974
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_128_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_128",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020637953653931618
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2575424909591675
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47711098194122314
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 4937,
+          "max_prob": 0.9999998807907104
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0075454735197126865
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_129_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_129",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025876473635435104
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3789485991001129
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 238,
+          "max_prob": 0.6159656643867493
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 148,
+          "max_prob": 0.562438428401947
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5170741081237793
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_130_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_130",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.024104811251163483
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.26304003596305847
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48546600341796875
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 78,
+          "max_prob": 0.5792445540428162
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007080839481204748
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_131_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_131",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028166795149445534
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.41414010524749756
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 112,
+          "max_prob": 0.5637605786323547
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 65,
+          "max_prob": 0.5520938634872437
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.046800971031188965
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_132_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_132",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02223505638539791
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24153640866279602
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4746563732624054
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7958,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006996794603765011
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_133_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_133",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02256404235959053
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24807125329971313
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4723438322544098
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7376,
+          "max_prob": 0.9967580437660217
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3982667028903961
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_134_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_134",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023148532956838608
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24315494298934937
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47469717264175415
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 4295,
+          "max_prob": 0.9944790601730347
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.044681817293167114
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_arid_settlements_roads_135_chip0000",
+      "site_id": "neg_EG_arid_settlements_roads_135",
+      "region": "EG",
+      "stratum": "arid_settlements_roads",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.04020571708679199
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4207558333873749
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 239,
+          "max_prob": 0.5717118382453918
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 203,
+          "max_prob": 0.5937931537628174
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.009274175390601158
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_094_chip0000",
+      "site_id": "neg_EG_desert_agriculture_094",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025208165869116783
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2530398666858673
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47824475169181824
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 32359,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008999962359666824
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_095_chip0000",
+      "site_id": "neg_EG_desert_agriculture_095",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022106360644102097
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.28044000267982483
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47364628314971924
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 28254,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.010329795069992542
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_096_chip0000",
+      "site_id": "neg_EG_desert_agriculture_096",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02411949448287487
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25342318415641785
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47037380933761597
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 29893,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.010534527711570263
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_097_chip0000",
+      "site_id": "neg_EG_desert_agriculture_097",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02128281258046627
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27264323830604553
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4767112135887146
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 35315,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0082956338301301
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_098_chip0000",
+      "site_id": "neg_EG_desert_agriculture_098",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.05688785761594772
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.32593730092048645
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 199,
+          "max_prob": 0.5542529821395874
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 4370,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.012161540798842907
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_099_chip0000",
+      "site_id": "neg_EG_desert_agriculture_099",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02807081863284111
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3118588328361511
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 42,
+          "max_prob": 0.5382909774780273
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 26659,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.012906881049275398
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_100_chip0000",
+      "site_id": "neg_EG_desert_agriculture_100",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.024518121033906937
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2656422257423401
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4707897901535034
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 27753,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.010983149521052837
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_101_chip0000",
+      "site_id": "neg_EG_desert_agriculture_101",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03969811275601387
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3100220859050751
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 121,
+          "max_prob": 0.5448715686798096
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5122095942497253
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006710432004183531
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_102_chip0000",
+      "site_id": "neg_EG_desert_agriculture_102",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025931498035788536
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27502214908599854
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 182,
+          "max_prob": 0.6087358593940735
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 68,
+          "max_prob": 0.6803569197654724
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 468,
+          "max_prob": 0.9937647581100464
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_104_chip0000",
+      "site_id": "neg_EG_desert_agriculture_104",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.029595138505101204
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3194350600242615
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4733086824417114
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 28289,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.010096999816596508
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_105_chip0000",
+      "site_id": "neg_EG_desert_agriculture_105",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02611716277897358
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3036828637123108
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 14,
+          "max_prob": 0.5327811241149902
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9908,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008439750410616398
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_106_chip0000",
+      "site_id": "neg_EG_desert_agriculture_106",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02047870121896267
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24858488142490387
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.475382000207901
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 16862,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007211617659777403
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_desert_agriculture_107_chip0000",
+      "site_id": "neg_EG_desert_agriculture_107",
+      "region": "EG",
+      "stratum": "desert_agriculture",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020461715757846832
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.33547958731651306
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47633790969848633
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 8662,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007109506521373987
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_000_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_000",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021521473303437233
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2879752814769745
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4749031066894531
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 30857,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.010407449677586555
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_001_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_001",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020592069253325462
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2588805854320526
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4715311527252197
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 27438,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03136194869875908
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_002_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_002",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02248801849782467
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2779425382614136
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.475157231092453
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 32128,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.016611075028777122
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_003_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_003",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022219548001885414
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24809719622135162
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47372227907180786
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7541,
+          "max_prob": 0.9997096657752991
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006533297710120678
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_004_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_004",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022254731506109238
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27745547890663147
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4761432409286499
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 31025,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.01958019658923149
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_005_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_005",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021776026114821434
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2763146460056305
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4825800657272339
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 22172,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.013008661568164825
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_006_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_006",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.024591894820332527
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2768767774105072
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47233909368515015
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 27926,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020073406398296356
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_007_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_007",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020921967923641205
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2533186674118042
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4740521013736725
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 26316,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.018320737406611443
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_008_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_008",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028392810374498367
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4321633577346802
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 41,
+          "max_prob": 0.5460278391838074
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 178,
+          "max_prob": 0.6113376021385193
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3062053918838501
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_009_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_009",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03596431389451027
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3448915481567383
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 390,
+          "max_prob": 0.5999357104301453
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 453,
+          "max_prob": 0.5779532194137573
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 4,
+          "max_prob": 0.8257650136947632
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_010_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_010",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.09149911999702454
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5017481446266174
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 73,
+          "max_prob": 0.5696234107017517
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 4836,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 5,
+          "max_prob": 0.9668311476707458
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_011_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_011",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.024657990783452988
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.259372740983963
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4839983880519867
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9318,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008008724078536034
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_012_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_012",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.024200858548283577
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.26095107197761536
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4847124516963959
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2145,
+          "max_prob": 0.9997215867042542
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.09105891734361649
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_013_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_013",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.05081166326999664
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.26438528299331665
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47731396555900574
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 11164,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.19777795672416687
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_014_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_014",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023881424218416214
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.26196491718292236
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4842442572116852
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 8713,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25072139501571655
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_quartz_sand_dunes_015_chip0000",
+      "site_id": "neg_EG_quartz_sand_dunes_015",
+      "region": "EG",
+      "stratum": "quartz_sand_dunes",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022439725697040558
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2708437442779541
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47525596618652344
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 28405,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0687311664223671
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_032_chip0000",
+      "site_id": "neg_EG_rocky_hamada_032",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02478863298892975
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2754236161708832
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 13154,
+          "max_prob": 0.7976589202880859
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 80,
+          "max_prob": 0.5216995477676392
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.125655859708786
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_033_chip0000",
+      "site_id": "neg_EG_rocky_hamada_033",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02126731537282467
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25775930285453796
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 6,
+          "max_prob": 0.5145199298858643
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.502224326133728
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 2092,
+          "max_prob": 0.9918646216392517
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_034_chip0000",
+      "site_id": "neg_EG_rocky_hamada_034",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020247656852006912
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.34302785992622375
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4948126971721649
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5049336552619934
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 245,
+          "max_prob": 0.9443998336791992
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_035_chip0000",
+      "site_id": "neg_EG_rocky_hamada_035",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022886352613568306
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2885306477546692
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48157230019569397
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48180457949638367
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 55,
+          "max_prob": 0.9793453216552734
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_036_chip0000",
+      "site_id": "neg_EG_rocky_hamada_036",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023175565525889397
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2926342785358429
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 21818,
+          "max_prob": 0.9065425395965576
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.500984251499176
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 2,
+          "max_prob": 0.5146916508674622
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_037_chip0000",
+      "site_id": "neg_EG_rocky_hamada_037",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021556071937084198
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.333832323551178
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 5,
+          "max_prob": 0.5181869864463806
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.499679833650589
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.05656024441123009
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_038_chip0000",
+      "site_id": "neg_EG_rocky_hamada_038",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023956388235092163
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.29798197746276855
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 1707,
+          "max_prob": 0.7479603290557861
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 30,
+          "max_prob": 0.5249958038330078
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 258,
+          "max_prob": 0.9702449440956116
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_039_chip0000",
+      "site_id": "neg_EG_rocky_hamada_039",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03448393940925598
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27226993441581726
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 193,
+          "max_prob": 0.5441679358482361
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 23,
+          "max_prob": 0.5326932072639465
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 418,
+          "max_prob": 0.9869325757026672
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_040_chip0000",
+      "site_id": "neg_EG_rocky_hamada_040",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022048765793442726
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 66,
+          "max_prob": 0.5199964642524719
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4842524230480194
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48634061217308044
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006841208320111036
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_041_chip0000",
+      "site_id": "neg_EG_rocky_hamada_041",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02121715433895588
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25529029965400696
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4777788519859314
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 34730,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007474416866898537
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_042_chip0000",
+      "site_id": "neg_EG_rocky_hamada_042",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.020751167088747025
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.31397852301597595
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47379592061042786
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 35614,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006800999864935875
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_043_chip0000",
+      "site_id": "neg_EG_rocky_hamada_043",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021008135750889778
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2967360317707062
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47570598125457764
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 28093,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007172507233917713
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_rocky_hamada_044_chip0000",
+      "site_id": "neg_EG_rocky_hamada_044",
+      "region": "EG",
+      "stratum": "rocky_hamada",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022325046360492706
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2650465965270996
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47279366850852966
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 18808,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0067946347407996655
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_065_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_065",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022427646443247795
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.25929179787635803
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47793716192245483
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 8597,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.010424082167446613
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_067_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_067",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02291961945593357
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.26371508836746216
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4763813018798828
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 3485,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0068693156354129314
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_069_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_069",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022576944902539253
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.24804499745368958
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4796527624130249
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9770,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.015485862269997597
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_070_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_070",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021216362714767456
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3522445261478424
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4763750731945038
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 3935,
+          "max_prob": 0.9984525442123413
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.015253325924277306
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_072_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_072",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02311532199382782
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2724415361881256
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 75,
+          "max_prob": 0.5614188313484192
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 56,
+          "max_prob": 0.580828845500946
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.05828109756112099
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_073_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_073",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02822273224592209
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3969198167324066
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 14,
+          "max_prob": 0.5899800062179565
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7464,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.04203330725431442
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_074_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_074",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026976658031344414
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.34310269355773926
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 1505,
+          "max_prob": 0.8346332907676697
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 421,
+          "max_prob": 0.750523567199707
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 11,
+          "max_prob": 0.8129619359970093
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_075_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_075",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021314702928066254
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2726103961467743
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4752906560897827
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 32909,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.07998962700366974
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_076_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_076",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023958830162882805
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4163433015346527
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4753986597061157
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 30984,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02084190584719181
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_077_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_077",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026848001405596733
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3579665720462799
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 74,
+          "max_prob": 0.5545290112495422
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 4875,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0666891559958458
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_078_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_078",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03368574380874634
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39699816703796387
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 7630,
+          "max_prob": 0.9310541749000549
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 15344,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.017972124740481377
+        }
+      }
+    },
+    {
+      "chip_id": "neg_EG_salt_flats_sabkha_079_chip0000",
+      "site_id": "neg_EG_salt_flats_sabkha_079",
+      "region": "EG",
+      "stratum": "salt_flats_sabkha",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02250862866640091
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.272195965051651
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48061344027519226
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 157,
+          "max_prob": 0.5977286100387573
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.10111456364393234
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0000",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 172,
+          "max_prob": 0.714525043964386
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47970128059387207
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 230,
+          "max_prob": 0.6086519956588745
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1140,
+          "max_prob": 0.6672582030296326
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02800784632563591
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0001",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 4904,
+          "max_prob": 0.99993896484375
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 4554,
+          "max_prob": 0.9869308471679688
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 2663,
+          "max_prob": 0.7211809158325195
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 32618,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023085562512278557
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0002",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028698137030005455
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.38433170318603516
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4696546196937561
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 30366,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.04174898564815521
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0003",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03183438628911972
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.36075934767723083
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 168,
+          "max_prob": 0.5925731062889099
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 5701,
+          "max_prob": 0.9999616146087646
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.08454662561416626
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0004",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025548361241817474
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39009132981300354
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 1705,
+          "max_prob": 0.828881561756134
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1671,
+          "max_prob": 0.9939516186714172
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.44489672780036926
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0005",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03474007546901703
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.418158620595932
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 272,
+          "max_prob": 0.5654910802841187
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 257,
+          "max_prob": 0.5778734683990479
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007871092297136784
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0006",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02525358274579048
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4075072705745697
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 57,
+          "max_prob": 0.5757930278778076
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 23903,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.021031131967902184
+        }
+      }
+    },
+    {
+      "chip_id": "test_30042_chip0007",
+      "site_id": "test_30042",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028581293299794197
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.45567357540130615
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 21394,
+          "max_prob": 0.9611449837684631
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 10301,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.023273825645446777
+        }
+      }
+    },
+    {
+      "chip_id": "test_55505_chip0000",
+      "site_id": "test_55505",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.030545590445399284
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3587528467178345
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 40,
+          "max_prob": 0.5325892567634583
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 23528,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.034010857343673706
+        }
+      }
+    },
+    {
+      "chip_id": "test_55505_chip0001",
+      "site_id": "test_55505",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.032412800937891006
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.42403310537338257
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 123,
+          "max_prob": 0.5524054169654846
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 18389,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.18951508402824402
+        }
+      }
+    },
+    {
+      "chip_id": "test_55505_chip0002",
+      "site_id": "test_55505",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0370837077498436
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4199613630771637
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4731261432170868
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 23352,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.012174688279628754
+        }
+      }
+    },
+    {
+      "chip_id": "test_55505_chip0003",
+      "site_id": "test_55505",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027480019256472588
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3777685761451721
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 83,
+          "max_prob": 0.542834997177124
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 10911,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.1479627639055252
+        }
+      }
+    },
+    {
+      "chip_id": "test_55505_chip0004",
+      "site_id": "test_55505",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.030362732708454132
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4129571318626404
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 6,
+          "max_prob": 0.5086378455162048
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 30460,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.018928544595837593
+        }
+      }
+    },
+    {
+      "chip_id": "test_55505_chip0005",
+      "site_id": "test_55505",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02585197426378727
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4460216760635376
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 25,
+          "max_prob": 0.5341556072235107
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 28053,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.05309813469648361
+        }
+      }
+    },
+    {
+      "chip_id": "test_55505_chip0006",
+      "site_id": "test_55505",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02947295643389225
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.43863388895988464
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 40,
+          "max_prob": 0.5691529512405396
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 16750,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.17819184064865112
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0000",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02927204966545105
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4364199638366699
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 20,
+          "max_prob": 0.5240321159362793
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.507376492023468
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.015627745538949966
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0001",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.042641475796699524
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3603682219982147
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 603,
+          "max_prob": 0.7207354307174683
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4890061914920807
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.06252750754356384
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0002",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.046655524522066116
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3982686996459961
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 187,
+          "max_prob": 0.6849358081817627
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5119335055351257
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007066457998007536
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0003",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025995265692472458
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.33932048082351685
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 217,
+          "max_prob": 0.5624778866767883
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 210,
+          "max_prob": 0.5519370436668396
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007234955672174692
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0004",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026174774393439293
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.40214037895202637
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 167,
+          "max_prob": 0.5494914054870605
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 110,
+          "max_prob": 0.5472872257232666
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.22241975367069244
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0005",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02948468178510666
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.43175679445266724
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 162,
+          "max_prob": 0.5790398716926575
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 135,
+          "max_prob": 0.5474044680595398
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5021342635154724
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0006",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02789398655295372
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3798944056034088
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 514,
+          "max_prob": 0.6814267635345459
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 51,
+          "max_prob": 0.5456031560897827
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.05156608298420906
+        }
+      }
+    },
+    {
+      "chip_id": "test_55523_chip0007",
+      "site_id": "test_55523",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02710876427590847
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.38570043444633484
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 94,
+          "max_prob": 0.5558913946151733
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 279,
+          "max_prob": 0.5755808353424072
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.049914781004190445
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0000",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027026943862438202
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3768290579319
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 680,
+          "max_prob": 0.8559762835502625
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 5300,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.04504896700382233
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0001",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.06961221247911453
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39761728048324585
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 946,
+          "max_prob": 0.7529017329216003
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 806,
+          "max_prob": 0.6610135436058044
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006922979839146137
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0002",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02389121614396572
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39907220005989075
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 56,
+          "max_prob": 0.5417861938476562
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 99,
+          "max_prob": 0.5472277402877808
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0069520859979093075
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0003",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.033128540962934494
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 83,
+          "max_prob": 0.5608805418014526
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 550,
+          "max_prob": 0.6873963475227356
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2735,
+          "max_prob": 0.8812915682792664
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 494,
+          "max_prob": 0.9893804788589478
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0004",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.028706738725304604
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.35134342312812805
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 59,
+          "max_prob": 0.5391443967819214
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 30,
+          "max_prob": 0.5453757047653198
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007408275734633207
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0005",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025391902774572372
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3963424265384674
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 262,
+          "max_prob": 0.6573359966278076
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2327,
+          "max_prob": 0.9999301433563232
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.011346609331667423
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0006",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03747522830963135
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 11,
+          "max_prob": 0.5169248580932617
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 35,
+          "max_prob": 0.530657172203064
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 12,
+          "max_prob": 0.5713628530502319
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0077842287719249725
+        }
+      }
+    },
+    {
+      "chip_id": "test_55528_chip0007",
+      "site_id": "test_55528",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03327753022313118
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.38056662678718567
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 21,
+          "max_prob": 0.5500494837760925
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 16,
+          "max_prob": 0.5220043063163757
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007134643848985434
+        }
+      }
+    },
+    {
+      "chip_id": "test_55529_chip0000",
+      "site_id": "test_55529",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.029825281351804733
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4276352524757385
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 88,
+          "max_prob": 0.5761573910713196
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 9338,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.049690552055835724
+        }
+      }
+    },
+    {
+      "chip_id": "test_55529_chip0001",
+      "site_id": "test_55529",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03015805035829544
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.40533071756362915
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 123,
+          "max_prob": 0.5634837746620178
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1746,
+          "max_prob": 0.9936133027076721
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03677237033843994
+        }
+      }
+    },
+    {
+      "chip_id": "test_55529_chip0002",
+      "site_id": "test_55529",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.022080233320593834
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.28667861223220825
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4710240662097931
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 29963,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.018534984439611435
+        }
+      }
+    },
+    {
+      "chip_id": "test_55529_chip0003",
+      "site_id": "test_55529",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027195259928703308
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3955605626106262
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 117,
+          "max_prob": 0.5607506036758423
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 17570,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.030633671209216118
+        }
+      }
+    },
+    {
+      "chip_id": "test_55529_chip0004",
+      "site_id": "test_55529",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.030500877648591995
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.42753902077674866
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 53,
+          "max_prob": 0.5368335247039795
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 8582,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.08328881114721298
+        }
+      }
+    },
+    {
+      "chip_id": "test_55529_chip0005",
+      "site_id": "test_55529",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03010261245071888
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.30812492966651917
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 15,
+          "max_prob": 0.5265641808509827
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 28268,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02397530898451805
+        }
+      }
+    },
+    {
+      "chip_id": "test_55529_chip0006",
+      "site_id": "test_55529",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.030590934678912163
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3845754563808441
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 157,
+          "max_prob": 0.5600846409797668
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7763,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02647077478468418
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0000",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.029476303607225418
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.36537957191467285
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 177,
+          "max_prob": 0.5373698472976685
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 698,
+          "max_prob": 0.6671919226646423
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 100,
+          "max_prob": 0.9926239252090454
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0001",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3066405653953552
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4285164177417755
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 195,
+          "max_prob": 0.5619745254516602
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 192,
+          "max_prob": 0.6165107488632202
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 619,
+          "max_prob": 0.9946737289428711
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0002",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02714991755783558
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.33778640627861023
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 261,
+          "max_prob": 0.5942004919052124
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 594,
+          "max_prob": 0.6195992231369019
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007191281765699387
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0003",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027879618108272552
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3129473626613617
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 247,
+          "max_prob": 0.5597068667411804
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 257,
+          "max_prob": 0.5872911214828491
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008837617002427578
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0004",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03168110549449921
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3951931297779083
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 264,
+          "max_prob": 0.56790691614151
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 275,
+          "max_prob": 0.5679579377174377
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.013662226498126984
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0005",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 638,
+          "max_prob": 0.9510201215744019
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 467,
+          "max_prob": 0.6038593649864197
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 250,
+          "max_prob": 0.5578575134277344
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 332,
+          "max_prob": 0.6425471901893616
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 118,
+          "max_prob": 0.9675084948539734
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0006",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027288353070616722
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3416106104850769
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 257,
+          "max_prob": 0.5478034019470215
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 295,
+          "max_prob": 0.5569279193878174
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007790315896272659
+        }
+      }
+    },
+    {
+      "chip_id": "test_55537_chip0007",
+      "site_id": "test_55537",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.09806766360998154
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.38217610120773315
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 273,
+          "max_prob": 0.5574408173561096
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 790,
+          "max_prob": 0.7593084573745728
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 73,
+          "max_prob": 0.9320154786109924
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0000",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.025967063382267952
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3530251681804657
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 134,
+          "max_prob": 0.5464319586753845
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 239,
+          "max_prob": 0.6415066123008728
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 6,
+          "max_prob": 0.5542628169059753
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0001",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026193736121058464
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3405541181564331
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 44,
+          "max_prob": 0.5601175427436829
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 191,
+          "max_prob": 0.6576604247093201
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006852929946035147
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0002",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027224576100707054
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.39365121722221375
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 26,
+          "max_prob": 0.5415371656417847
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 1,
+          "max_prob": 0.5067468881607056
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008038599975407124
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0003",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03210025280714035
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3774285912513733
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 30,
+          "max_prob": 0.5327221155166626
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 126,
+          "max_prob": 0.5616337656974792
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.006365261971950531
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0004",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02940625511109829
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.37610411643981934
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 253,
+          "max_prob": 0.5732922554016113
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 293,
+          "max_prob": 0.6400504112243652
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007319849915802479
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0005",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03264410421252251
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.4116598963737488
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 28,
+          "max_prob": 0.540643036365509
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 47,
+          "max_prob": 0.5406429767608643
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008631404489278793
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0006",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.027352217584848404
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3064368963241577
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 9,
+          "max_prob": 0.5074203014373779
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2635,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.06851035356521606
+        }
+      }
+    },
+    {
+      "chip_id": "test_55587_chip0007",
+      "site_id": "test_55587",
+      "region": "EG",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.026128705590963364
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.37346068024635315
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 254,
+          "max_prob": 0.5555140972137451
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 310,
+          "max_prob": 0.5758079886436462
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.008760957047343254
+        }
+      }
+    },
+    {
+      "chip_id": "test_8113_chip0000",
+      "site_id": "test_8113",
+      "region": "DZ",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.019376495853066444
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.2682648003101349
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47922706604003906
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 2294,
+          "max_prob": 0.9999998807907104
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.0070197079330682755
+        }
+      }
+    },
+    {
+      "chip_id": "test_8114_chip0000",
+      "site_id": "test_8114",
+      "region": "DZ",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02119426429271698
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.27413326501846313
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.48049354553222656
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 18,
+          "max_prob": 0.5260658860206604
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.00683793006464839
+        }
+      }
+    },
+    {
+      "chip_id": "test_8117_chip0000",
+      "site_id": "test_8117",
+      "region": "DZ",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.02760290540754795
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3606926202774048
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 142,
+          "max_prob": 0.5239194631576538
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 26,
+          "max_prob": 0.5240350365638733
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007207757327705622
+        }
+      }
+    },
+    {
+      "chip_id": "test_8119_chip0000",
+      "site_id": "test_8119",
+      "region": "DZ",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.03144959732890129
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.3870013952255249
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 4009,
+          "max_prob": 0.7841258645057678
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 6654,
+          "max_prob": 0.9488869905471802
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 54,
+          "max_prob": 0.8780021071434021
+        }
+      }
+    },
+    {
+      "chip_id": "test_8120_chip0003",
+      "site_id": "test_8120",
+      "region": "DZ",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 116,
+          "max_prob": 0.9368040561676025
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 42,
+          "max_prob": 0.5594924092292786
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 22,
+          "max_prob": 0.5464862585067749
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 642,
+          "max_prob": 0.8763549327850342
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.00666035758331418
+        }
+      }
+    },
+    {
+      "chip_id": "test_8120_chip0005",
+      "site_id": "test_8120",
+      "region": "DZ",
+      "stratum": "hard_negative_adjacent",
+      "predictions": {
+        "DINOv2-LoRA (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.041623588651418686
+        },
+        "DINOv2-LoRA (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.29873353242874146
+        },
+        "Target U-Net (All, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.47569310665130615
+        },
+        "Target U-Net (20, s42)": {
+          "pred_pixels": 7517,
+          "max_prob": 1.0
+        },
+        "Source-FT U-Net (20, s42)": {
+          "pred_pixels": 0,
+          "max_prob": 0.007033464964479208
+        }
+      }
+    }
+  ],
+  "pure_neg_spotcheck": [
+    "neg_DZ_arid_settlements_roads_136_chip0000",
+    "neg_DZ_desert_agriculture_108_chip0000",
+    "neg_DZ_quartz_sand_dunes_016_chip0000",
+    "neg_DZ_rocky_hamada_048_chip0000",
+    "neg_DZ_salt_flats_sabkha_080_chip0000"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "generated_at_epoch": 1796565555.734224,
+  "dataset_manifest_hash": "ee8a3c5df4b7f392f2166e231e45969e1fb997659a0913868896c89c405b4935",
+  "fig4_generation_mode": "verified_existing_checkpoint_render",
+  "input_log_hashes": {
+    "experiments/logs/spectral_baselines_results.json": "7fcf4f26320292714b210cdf5c6413698d8bbb32b21080deec8cc47b86bdd8ea",
+    "experiments/logs/unet_source_results.json": "9a1f0510545f2748652ea5ca132b3540c883c3f1929a5b8b6e8ff842246dda41",
+    "experiments/logs/unet_target_results.json": "df7f45737f42ee889cb423e193f8e96649a0251a88c211d524be1e61670f6cb6",
+    "experiments/logs/adaptation_results.json": "e80750ffe6c37b44241abd25e3af2d4ed25d33d8ac2c25017324ad9679cfb399",
+    "experiments/logs/paired_comparisons.json": "874ae224381324824c8e165be3967f57a4e65a67578d887e25f981d9bcd6fdbd",
+    "experiments/logs/unet_target_sweep_results.json": "4ecb5af5949729565ea4649f9780732c6c0277223c4f2d8b2d1326bd2b11a9c2",
+    "experiments/logs/unet_source_ft_ep50.json": "52fbe43427a0588febf4412419f6cbe3f705de3007906d8f74d8dd9046d7dd4c",
+    "experiments/logs/ten_seed_dinov2_20_ep50.json": "32dc77c363d6bb790d629bf1b86a3dab2fd914fdb22bfbf1597a4dafa81eb5fb",
+    "experiments/logs/unet_target_controls_ep50.json": "4ecb5af5949729565ea4649f9780732c6c0277223c4f2d8b2d1326bd2b11a9c2",
+    "experiments/logs/follow_up_source_ft_all.json": "3e13b8aa58f545e565f4e792814bd9ad96b79309277ab5fe4ccab47f8e9b6af4",
+    "experiments/logs/follow_up_dinov2_src_init.json": "133d5076dc97f5023836d55b7f8f9383e315101e388cf96a61bfa7351ac23a27",
+    "experiments/logs/ablation_dinov2_20_ep80_const.json": "c883124b792d97e054022711af9fd19cb0b1593020a206f1e604b00a649be569",
+    "experiments/logs/fp32_all_dinov2_lora.json": "228d94f045711cfa605c07508ad1925efa63abc1ea130e9d64529d6050a09122",
+    "experiments/logs/fp32_all_dinov2_probe.json": "b981c5f761c702540b7396139c296093590e10f91dfd85c0a3ffd7c67c88858e",
+    "experiments/logs/fp32_all_prithvi_6b_lora.json": "77dba9f81726ac3bfad51a4404fddf49bcf286244e31547c9a5923da87cb7b13",
+    "experiments/logs/fp32_all_prithvi_rgb_lora.json": "0ec6470bc98a280f1639e1d851a080be88a3eaf715d365832f96edc77befd181",
+    "experiments/logs/source_unet_norm_ablation.json": "80debc85f706dce590342f6857a76e0901f2d15394e57caa4364c1d353afd03d",
+    "experiments/logs/drive_audit_report.json": "7d8a7423ace866bc779a89d23b5588535e2f7733c390680815d2c4fdf6b74d90",
+    "experiments/logs/fp32_fixed_final_metrics.json": "e582505ced7066cf880cc5a30e1bdd6f919a77b49d2767dfacd9e0fe0201f6ae",
+    "experiments/logs/external_test_eval.json": "6b13e5b17288d8f0bf2f8b1c761114f43b83cdde1ffe6c13908f99dde7a4d4c5",
+    "experiments/logs/source_unet_multiseed_tta.json": "faf51a9322111037036a0a1c2c583320a0401ca03fb074f4a68012d7f631779c",
+    "experiments/logs/source_ft_srcpaired_cv_lr.json": "fb68c6ba15c0127b64c18517cf0c78c92d539ec46cb435102962db0deecc1f56",
+    "experiments/logs/source_ft_srcpaired_default_lr.json": "8b55106b839a7b8fe2313f6dd89c0dba626e5d47885ed2b1c4467e5bfef3a925",
+    "experiments/logs/target_unet_6b_all_checkpointed.json": "f40a8d086c5fdd3c9aa172f9d3ae6e9d5baab46f76fb7bec18c9757badfcbed7",
+    "experiments/logs/prithvi_calibration_audit.json": "e8bbaecb39f733a3c3d8eb7f105b79597cd709bfee73edc5a5adb0ab5eda9d84"
+  },
+  "figure_sha256": {
+    "reports/figures/fig1_scaling_curves.png": "21479ab47ffa2f864569acb577d74a38c221ba8a5fa4ceea23523b5aa0abf756",
+    "reports/figures/fig2_generalization_gap.png": "c6e771e51165c3537dc6290a51cb412b836a93c30452bf286b8bfe0b21604fa7",
+    "reports/figures/fig4_qualitative_predictions.png": "8c59c5deec1f9a3dc6800a0cb404909758227e7c5091b22d3d56a9af41a41742",
+    "reports/figures/fig5_false_alarm_audit.png": "ce21e4c5e91d9cac5192b3c3af1944de23664bd88e814e6f7c6d68d6f0c7f14d",
+    "reports/figures/fig6_radiometric_shift_v2.png": "0ba42d12422f7b0ed69d7bf2a0a4b7bf41d9ec7ef7fa68244ce694ee6ad393aa",
+    "reports/figures/fig7_mechanisms_and_external.png": "9589b0d1cc79e1b17ff74475ac3bd68e0de6b5f21599a9d8c6a154627db851ae",
+    "reports/figures/fig8_external_country_heatmap.png": "ab82535decf9bd8ea684400f5626803e7b38974d0d9da7434b98ab3b1d93db1b",
+    "reports/figures/fig9_prithvi_calibration.png": "b7133807b12c7631b3c06ceb1cb2fa39ae72c4b7953eb6d5ff7707cac44ac754"
+  }
+}

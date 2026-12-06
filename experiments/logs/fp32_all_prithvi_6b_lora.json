@@ -1,0 +1,1568 @@
+[
+  {
+    "model": "prithvi",
+    "variant": "prithvi_6b_lora",
+    "domain": "train",
+    "init_checkpoint_path": null,
+    "init_checkpoint_sha256": null,
+    "adaptation_mode": "lora",
+    "input_bands": "6b",
+    "lr": 0.0003,
+    "bright_aug": false,
+    "balanced_negatives": 0,
+    "norm_mode": "target_welford",
+    "norm_stats_hash": "15a3218949e381f73da9e23af99d538859f13c79fde1be968e6aa21a8a96c836",
+    "backbone": "ibm-nasa-geospatial/Prithvi-100M",
+    "model_revision": "main",
+    "checkpoint_provenance": {
+      "backbone": "ibm-nasa-geospatial/Prithvi-100M",
+      "revision": "main",
+      "resolved_commit": "f3a9ea7a1723621b0aeceb4de993093704d712c5",
+      "checkpoint_file": "/root/.cache/huggingface/hub/blobs/0f/0f55f98586669a0aede6b5b516a7080c5aff47f578382fbb358389db53f512eb",
+      "checkpoint_sha256": "7fac0c8a8693198e32a055e0c5a967f8b005f382182b63df1b29fdcd5c880731",
+      "torch_version": "2.14.1+cu130",
+      "transformers_version": "5.24.0",
+      "peft_version": "0.22.0",
+      "precision_mode": "fp16_amp"
+    },
+    "site_count": "all",
+    "seed": 42,
+    "dataset_manifest_hash": "ee8a3c5df4b7f392f2166e231e45969e1fb997659a0913868896c89c405b4935",
+    "config_hash": "764479eb9aa75375681df97b5972bca23e61ed695895dad50b725058ed68e256",
+    "selected_site_ids": "all",
+    "batch_size": 16,
+    "steps_per_epoch": 17,
+    "optimizer_steps_total": 510,
+    "epochs": 30,
+    "lr_scheduler": "none",
+    "best_val_iou_micro": 0.23571525503003998,
+    "best_epoch": 17,
+    "val_iou_history": [
+      0.08800893703846874,
+      0.028768512647727392,
+      0.11087809080735968,
+      0.04295153976033062,
+      0.10012375478832998,
+      0.11184709880125457,
+      0.16612938680411427,
+      0.2295825129761827,
+      0.16639676593817526,
+      0.1963538194380397,
+      0.209797019852848,
+      0.21536154818020833,
+      0.22630545893179158,
+      0.16314901685210864,
+      0.0802668102581495,
+      0.173073679854072,
+      0.23571525503003998,
+      0.08780174406946814,
+      0.15059062797027886,
+      0.07753276910130989,
+      0.0239828171603294,
+      0.11882888240327368,
+      0.034716971516579105,
+      0.05945646950701649,
+      0.0487126912407337,
+      0.012475498626265473,
+      0.0018794061140987612,
+      0.01486214463675813,
+      0.005231824505775391,
+      0.009074816066707599
+    ],
+    "best_val_iou_boot": 0.23461721919711004,
+    "best_val_ci_lower": 0.18873568839988497,
+    "best_val_ci_upper": 0.27680207428813486,
+    "n_test_positive_sites": 39,
+    "n_test_positive_chips": 46,
+    "n_test_negative_chips": 210,
+    "test_point_iou": 0.4301602860105271,
+    "test_boot_mean_iou": 0.42544216379038274,
+    "test_mean_iou": 0.4301602860105271,
+    "test_ci_lower": 0.2791455956860777,
+    "test_ci_upper": 0.5602119116957185,
+    "test_site_mean_iou": 0.21957289400199315,
+    "test_site_median_iou": 0.0,
+    "test_site_iqr_iou": 0.4840149221911746,
+    "test_iou_1px": 0.4465203374561607,
+    "test_all_pooled_iou": 0.2436732322762242,
+    "test_pixel_ap": 0.6496840999308002,
+    "test_all_pixel_ap": 0.35978857692192584,
+    "test_by_region": {
+      "DZ": {
+        "n_sites": 30,
+        "n_chips": 37,
+        "point_iou": 0.43840035274391836,
+        "boot_mean_iou": 0.429504998176132,
+        "ci_lower": 0.29149271465922755,
+        "ci_upper": 0.5768070626332308
+      },
+      "EG": {
+        "n_sites": 9,
+        "n_chips": 9,
+        "point_iou": 0.08659893565553943,
+        "boot_mean_iou": 0.07950414898679105,
+        "ci_lower": 0.0,
+        "ci_upper": 0.2917561300384894
+      }
+    },
+    "footprint_area_mae_ha": 22.904358974358974,
+    "footprint_area_median_rel_err": 1.0,
+    "footprint_total_true_ha": 1277.6799999999996,
+    "footprint_total_pred_ha": 1246.51,
+    "neg_min_fp_pixels": 5,
+    "neg_chip_fp_count": 17,
+    "neg_chip_fp_rate": 0.08095238095238096,
+    "neg_fp_rate_pure_barren": 0.0425531914893617,
+    "neg_fp_rate_anthropic": 0.11206896551724138,
+    "neg_chip_fp_wilson_ci": [
+      0.05115489072574784,
+      0.1258054565772705
+    ],
+    "neg_fp_per_100km2": 1.2352353050595237,
+    "neg_total_fp_pixels": 135076,
+    "neg_fp_area_ha": 1350.76,
+    "neg_fp_area_ha_per_100km2": 98.1474376860119,
+    "neg_fp_by_floor": {
+      "5": {
+        "min_fp_pixels": 5,
+        "neg_chip_fp_count": 17,
+        "neg_chip_fp_rate": 0.08095238095238096,
+        "neg_chip_fp_wilson_ci": [
+          0.05115489072574784,
+          0.1258054565772705
+        ],
+        "neg_fp_per_100km2": 1.2352353050595237
+      },
+      "50": {
+        "min_fp_pixels": 50,
+        "neg_chip_fp_count": 16,
+        "neg_chip_fp_rate": 0.0761904761904762,
+        "neg_chip_fp_wilson_ci": [
+          0.04743938771625338,
+          0.12016823626066289
+        ],
+        "neg_fp_per_100km2": 1.1625744047619047
+      },
+      "500": {
+        "min_fp_pixels": 500,
+        "neg_chip_fp_count": 12,
+        "neg_chip_fp_rate": 0.05714285714285714,
+        "neg_chip_fp_wilson_ci": [
+          0.0329868538188606,
+          0.0972098768536474
+        ],
+        "neg_fp_per_100km2": 0.8719308035714286
+      }
+    },
+    "neg_fp_by_stratum": {
+      "hard_negative_adjacent": {
+        "n_chips": 60,
+        "n_fp_chips": 9,
+        "fp_rate": 0.15,
+        "fp_per_100km2": 2.288818359375
+      },
+      "quartz_sand_dunes": {
+        "n_chips": 32,
+        "n_fp_chips": 0,
+        "fp_rate": 0.0,
+        "fp_per_100km2": 0.0
+      },
+      "rocky_hamada": {
+        "n_chips": 32,
+        "n_fp_chips": 4,
+        "fp_rate": 0.125,
+        "fp_per_100km2": 1.9073486328125
+      },
+      "salt_flats_sabkha": {
+        "n_chips": 30,
+        "n_fp_chips": 0,
+        "fp_rate": 0.0,
+        "fp_per_100km2": 0.0
+      },
+      "desert_agriculture": {
+        "n_chips": 28,
+        "n_fp_chips": 3,
+        "fp_rate": 0.10714285714285714,
+        "fp_per_100km2": 1.6348702566964284
+      },
+      "arid_settlements_roads": {
+        "n_chips": 28,
+        "n_fp_chips": 1,
+        "fp_rate": 0.03571428571428571,
+        "fp_per_100km2": 0.5449567522321429
+      }
+    },
+    "flagged_neg_chips": [
+      {
+        "chip_id": "neg_EG_rocky_hamada_038_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 58229,
+        "top_k_score": 0.98095703125
+      },
+      {
+        "chip_id": "neg_DZ_desert_agriculture_117_chip0000",
+        "region": "DZ",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 23777,
+        "top_k_score": 1.0
+      },
+      {
+        "chip_id": "neg_EG_rocky_hamada_036_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 23519,
+        "top_k_score": 0.96044921875
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_056_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 9525,
+        "top_k_score": 0.6376953125
+      },
+      {
+        "chip_id": "neg_EG_rocky_hamada_039_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 5581,
+        "top_k_score": 0.73095703125
+      },
+      {
+        "chip_id": "neg_EG_desert_agriculture_101_chip0000",
+        "region": "EG",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 4635,
+        "top_k_score": 0.9990234375
+      },
+      {
+        "chip_id": "test_55537_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 2617,
+        "top_k_score": 0.9921875
+      },
+      {
+        "chip_id": "test_55523_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 1640,
+        "top_k_score": 0.7568359375
+      },
+      {
+        "chip_id": "test_55523_chip0000",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 1502,
+        "top_k_score": 0.6845703125
+      },
+      {
+        "chip_id": "test_55537_chip0005",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 1239,
+        "top_k_score": 0.6474609375
+      },
+      {
+        "chip_id": "neg_EG_arid_settlements_roads_124_chip0000",
+        "region": "EG",
+        "stratum": "arid_settlements_roads",
+        "pred_pixels": 1007,
+        "top_k_score": 0.7265625
+      },
+      {
+        "chip_id": "test_55528_chip0005",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 973,
+        "top_k_score": 0.60693359375
+      },
+      {
+        "chip_id": "test_55523_chip0006",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 404,
+        "top_k_score": 0.6591796875
+      },
+      {
+        "chip_id": "neg_EG_desert_agriculture_102_chip0000",
+        "region": "EG",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 239,
+        "top_k_score": 0.62060546875
+      },
+      {
+        "chip_id": "test_55528_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 94,
+        "top_k_score": 0.546875
+      },
+      {
+        "chip_id": "test_55587_chip0000",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 73,
+        "top_k_score": 0.54150390625
+      },
+      {
+        "chip_id": "test_55523_chip0007",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 22,
+        "top_k_score": 0.51416015625
+      }
+    ],
+    "chip_presence_precision": 0.5277777777777778,
+    "chip_presence_recall": 0.41304347826086957,
+    "chip_presence_f1": 0.4634146341463415,
+    "chip_presence_roc_auc": 0.810351966873706,
+    "chip_presence_pr_auc": 0.5561812711904417,
+    "chip_area_roc_auc": 0.6711697722567288,
+    "chip_area_pr_auc": 0.3538616466723589,
+    "best_val_threshold": 0.3,
+    "best_val_calibrated_iou": 0.26597709808267966,
+    "test_iou_at_val_threshold": 0.3897825897385294,
+    "neg_fpr5_at_val_threshold": 0.1523809523809524,
+    "final_epoch_metrics": {
+      "epoch": 30,
+      "val_iou_micro": 0.009074816066707599,
+      "test_point_iou": 0.46202847685898535,
+      "test_pixel_ap": 0.715828607461756,
+      "test_ci_lower": 0.29500339292184935,
+      "test_ci_upper": 0.6128008519274339,
+      "test_site_mean_iou": 0.21553265805072003,
+      "test_site_median_iou": 0.0,
+      "test_iou_1px": 0.4790382639958911,
+      "test_all_pooled_iou": 0.3479641339443528,
+      "test_all_pixel_ap": 0.39395513885469235,
+      "test_by_region": {
+        "DZ": {
+          "n_sites": 30,
+          "n_chips": 37,
+          "point_iou": 0.47606027195883865,
+          "boot_mean_iou": 0.4685786097356097,
+          "ci_lower": 0.2926471708170915,
+          "ci_upper": 0.6196919533371169
+        },
+        "EG": {
+          "n_sites": 9,
+          "n_chips": 9,
+          "point_iou": 0.00024189646831156264,
+          "boot_mean_iou": 0.00025898797847713104,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0010747500829242874
+        }
+      },
+      "footprint_area_mae_ha": 17.43615384615385,
+      "footprint_area_median_rel_err": 1.0,
+      "footprint_total_true_ha": 1277.6799999999996,
+      "footprint_total_pred_ha": 771.8500000000001,
+      "neg_chip_fp_rate": 0.05714285714285714,
+      "neg_chip_fp_count": 12,
+      "neg_chip_fp_wilson_ci": [
+        0.0329868538188606,
+        0.0972098768536474
+      ],
+      "neg_fp_per_100km2": 0.8719308035714286,
+      "neg_total_fp_pixels": 45953,
+      "neg_fp_area_ha": 459.53000000000003,
+      "neg_fp_area_ha_per_100km2": 33.38986351376489,
+      "neg_fp_rate_pure_barren": 0.02127659574468085,
+      "neg_fp_rate_anthropic": 0.08620689655172414,
+      "neg_fp_by_floor": {
+        "5": {
+          "min_fp_pixels": 5,
+          "neg_chip_fp_count": 12,
+          "neg_chip_fp_rate": 0.05714285714285714,
+          "neg_chip_fp_wilson_ci": [
+            0.0329868538188606,
+            0.0972098768536474
+          ],
+          "neg_fp_per_100km2": 0.8719308035714286
+        },
+        "50": {
+          "min_fp_pixels": 50,
+          "neg_chip_fp_count": 9,
+          "neg_chip_fp_rate": 0.04285714285714286,
+          "neg_chip_fp_wilson_ci": [
+            0.022708534648770106,
+            0.0794300260454317
+          ],
+          "neg_fp_per_100km2": 0.6539481026785714
+        },
+        "500": {
+          "min_fp_pixels": 500,
+          "neg_chip_fp_count": 6,
+          "neg_chip_fp_rate": 0.02857142857142857,
+          "neg_chip_fp_wilson_ci": [
+            0.013158945960674611,
+            0.060921444755221016
+          ],
+          "neg_fp_per_100km2": 0.4359654017857143
+        }
+      },
+      "neg_fp_by_stratum": {
+        "hard_negative_adjacent": {
+          "n_chips": 60,
+          "n_fp_chips": 6,
+          "fp_rate": 0.1,
+          "fp_per_100km2": 1.52587890625
+        },
+        "quartz_sand_dunes": {
+          "n_chips": 32,
+          "n_fp_chips": 0,
+          "fp_rate": 0.0,
+          "fp_per_100km2": 0.0
+        },
+        "rocky_hamada": {
+          "n_chips": 32,
+          "n_fp_chips": 2,
+          "fp_rate": 0.0625,
+          "fp_per_100km2": 0.95367431640625
+        },
+        "salt_flats_sabkha": {
+          "n_chips": 30,
+          "n_fp_chips": 0,
+          "fp_rate": 0.0,
+          "fp_per_100km2": 0.0
+        },
+        "desert_agriculture": {
+          "n_chips": 28,
+          "n_fp_chips": 3,
+          "fp_rate": 0.10714285714285714,
+          "fp_per_100km2": 1.6348702566964284
+        },
+        "arid_settlements_roads": {
+          "n_chips": 28,
+          "n_fp_chips": 1,
+          "fp_rate": 0.03571428571428571,
+          "fp_per_100km2": 0.5449567522321429
+        }
+      },
+      "flagged_neg_chips": [
+        {
+          "chip_id": "neg_DZ_desert_agriculture_117_chip0000",
+          "region": "DZ",
+          "stratum": "desert_agriculture",
+          "pred_pixels": 20805,
+          "top_k_score": 1.0
+        },
+        {
+          "chip_id": "neg_EG_rocky_hamada_036_chip0000",
+          "region": "EG",
+          "stratum": "rocky_hamada",
+          "pred_pixels": 16220,
+          "top_k_score": 0.8974609375
+        },
+        {
+          "chip_id": "neg_EG_desert_agriculture_101_chip0000",
+          "region": "EG",
+          "stratum": "desert_agriculture",
+          "pred_pixels": 2885,
+          "top_k_score": 0.9892578125
+        },
+        {
+          "chip_id": "neg_EG_rocky_hamada_038_chip0000",
+          "region": "EG",
+          "stratum": "rocky_hamada",
+          "pred_pixels": 1791,
+          "top_k_score": 0.73583984375
+        },
+        {
+          "chip_id": "test_55523_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 1706,
+          "top_k_score": 0.86962890625
+        },
+        {
+          "chip_id": "neg_EG_arid_settlements_roads_124_chip0000",
+          "region": "EG",
+          "stratum": "arid_settlements_roads",
+          "pred_pixels": 1646,
+          "top_k_score": 0.8857421875
+        },
+        {
+          "chip_id": "test_55537_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 458,
+          "top_k_score": 0.89013671875
+        },
+        {
+          "chip_id": "test_55587_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 282,
+          "top_k_score": 0.7216796875
+        },
+        {
+          "chip_id": "neg_EG_desert_agriculture_102_chip0000",
+          "region": "EG",
+          "stratum": "desert_agriculture",
+          "pred_pixels": 83,
+          "top_k_score": 0.6279296875
+        },
+        {
+          "chip_id": "test_55587_chip0000",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 37,
+          "top_k_score": 0.53662109375
+        },
+        {
+          "chip_id": "test_55523_chip0006",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 33,
+          "top_k_score": 0.5693359375
+        },
+        {
+          "chip_id": "test_55523_chip0000",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 7,
+          "top_k_score": 0.50439453125
+        }
+      ],
+      "chip_presence_precision": 0.5555555555555556,
+      "chip_presence_recall": 0.32608695652173914,
+      "chip_presence_f1": 0.410958904109589,
+      "chip_presence_roc_auc": 0.8156832298136646,
+      "chip_presence_pr_auc": 0.565051131599812,
+      "chip_area_roc_auc": 0.6591614906832297,
+      "chip_area_pr_auc": 0.36309587617973305,
+      "best_val_threshold": 0.1,
+      "test_iou_at_val_threshold": 0.4631394475506968,
+      "neg_fpr5_at_val_threshold": 0.21904761904761905
+    },
+    "ci_method": "site_bootstrap_bca",
+    "n_boot": 1000,
+    "ci_level": 95.0,
+    "formatted_result": "0.4302 [95% BCa CI: 0.2791, 0.5602]"
+  },
+  {
+    "model": "prithvi",
+    "variant": "prithvi_6b_lora",
+    "domain": "train",
+    "init_checkpoint_path": null,
+    "init_checkpoint_sha256": null,
+    "adaptation_mode": "lora",
+    "input_bands": "6b",
+    "lr": 0.0003,
+    "bright_aug": false,
+    "balanced_negatives": 0,
+    "norm_mode": "target_welford",
+    "norm_stats_hash": "15a3218949e381f73da9e23af99d538859f13c79fde1be968e6aa21a8a96c836",
+    "backbone": "ibm-nasa-geospatial/Prithvi-100M",
+    "model_revision": "main",
+    "checkpoint_provenance": {
+      "backbone": "ibm-nasa-geospatial/Prithvi-100M",
+      "revision": "main",
+      "resolved_commit": "f3a9ea7a1723621b0aeceb4de993093704d712c5",
+      "checkpoint_file": "/root/.cache/huggingface/hub/blobs/0f/0f55f98586669a0aede6b5b516a7080c5aff47f578382fbb358389db53f512eb",
+      "checkpoint_sha256": "7fac0c8a8693198e32a055e0c5a967f8b005f382182b63df1b29fdcd5c880731",
+      "torch_version": "2.14.1+cu130",
+      "transformers_version": "5.24.0",
+      "peft_version": "0.22.0",
+      "precision_mode": "fp16_amp"
+    },
+    "site_count": "all",
+    "seed": 7,
+    "dataset_manifest_hash": "ee8a3c5df4b7f392f2166e231e45969e1fb997659a0913868896c89c405b4935",
+    "config_hash": "764479eb9aa75375681df97b5972bca23e61ed695895dad50b725058ed68e256",
+    "selected_site_ids": "all",
+    "batch_size": 16,
+    "steps_per_epoch": 17,
+    "optimizer_steps_total": 510,
+    "epochs": 30,
+    "lr_scheduler": "none",
+    "best_val_iou_micro": 0.2525197625338622,
+    "best_epoch": 7,
+    "val_iou_history": [
+      0.023672397661275317,
+      0.023222318977699705,
+      0.029102253497215545,
+      0.038511906243661846,
+      0.09175772060934814,
+      0.1444132163782053,
+      0.2525197625338622,
+      0.13371247779854292,
+      0.03532050016858691,
+      0.20898299844911053,
+      0.055827992159597876,
+      0.18263217718096075,
+      0.035780758219402554,
+      0.01906441490478988,
+      0.02061238191996883,
+      0.03346555829815279,
+      0.030890854761465105,
+      0.02464817640278964,
+      0.05225547012584549,
+      0.1782634356823969,
+      0.16811380727188155,
+      0.007619210961049636,
+      0.09269458075532484,
+      0.026167390499276168,
+      0.06418416510220866,
+      0.03523203957046078,
+      0.11878585978027935,
+      0.019333767378554415,
+      0.0003933672234325829,
+      0.019131764796356504
+    ],
+    "best_val_iou_boot": 0.25195954956024474,
+    "best_val_ci_lower": 0.22826727348671663,
+    "best_val_ci_upper": 0.27516257751966583,
+    "n_test_positive_sites": 39,
+    "n_test_positive_chips": 46,
+    "n_test_negative_chips": 210,
+    "test_point_iou": 0.4215564581640942,
+    "test_boot_mean_iou": 0.41805265026484884,
+    "test_mean_iou": 0.4215564581640942,
+    "test_ci_lower": 0.2603697276975632,
+    "test_ci_upper": 0.5849601818409039,
+    "test_site_mean_iou": 0.21007942733219948,
+    "test_site_median_iou": 0.0,
+    "test_site_iqr_iou": 0.455487393384199,
+    "test_iou_1px": 0.4381900893582453,
+    "test_all_pooled_iou": 0.14484252364099187,
+    "test_pixel_ap": 0.6529383037908565,
+    "test_all_pixel_ap": 0.24104839707835513,
+    "test_by_region": {
+      "DZ": {
+        "n_sites": 30,
+        "n_chips": 37,
+        "point_iou": 0.4329192546583851,
+        "boot_mean_iou": 0.4241766296490579,
+        "ci_lower": 0.2610850369623976,
+        "ci_upper": 0.591448605007889
+      },
+      "EG": {
+        "n_sites": 9,
+        "n_chips": 9,
+        "point_iou": 0.011097708082026538,
+        "boot_mean_iou": 0.009887180511153384,
+        "ci_lower": 0.0,
+        "ci_upper": 0.036379083750350004
+      }
+    },
+    "footprint_area_mae_ha": 19.692307692307697,
+    "footprint_area_median_rel_err": 1.0,
+    "footprint_total_true_ha": 1277.6799999999996,
+    "footprint_total_pred_ha": 909.74,
+    "neg_min_fp_pixels": 5,
+    "neg_chip_fp_count": 19,
+    "neg_chip_fp_rate": 0.09047619047619047,
+    "neg_fp_rate_pure_barren": 0.10638297872340426,
+    "neg_fp_rate_anthropic": 0.07758620689655173,
+    "neg_chip_fp_wilson_ci": [
+      0.05868717756464792,
+      0.13697861639057451
+    ],
+    "neg_fp_per_100km2": 1.3805571056547619,
+    "neg_total_fp_pixels": 293970,
+    "neg_fp_area_ha": 2939.7000000000003,
+    "neg_fp_area_ha_per_100km2": 213.60124860491072,
+    "neg_fp_by_floor": {
+      "5": {
+        "min_fp_pixels": 5,
+        "neg_chip_fp_count": 19,
+        "neg_chip_fp_rate": 0.09047619047619047,
+        "neg_chip_fp_wilson_ci": [
+          0.05868717756464792,
+          0.13697861639057451
+        ],
+        "neg_fp_per_100km2": 1.3805571056547619
+      },
+      "50": {
+        "min_fp_pixels": 50,
+        "neg_chip_fp_count": 16,
+        "neg_chip_fp_rate": 0.0761904761904762,
+        "neg_chip_fp_wilson_ci": [
+          0.04743938771625338,
+          0.12016823626066289
+        ],
+        "neg_fp_per_100km2": 1.1625744047619047
+      },
+      "500": {
+        "min_fp_pixels": 500,
+        "neg_chip_fp_count": 15,
+        "neg_chip_fp_rate": 0.07142857142857142,
+        "neg_chip_fp_wilson_ci": [
+          0.04376128147898464,
+          0.11449361917182957
+        ],
+        "neg_fp_per_100km2": 1.0899135044642856
+      }
+    },
+    "neg_fp_by_stratum": {
+      "hard_negative_adjacent": {
+        "n_chips": 60,
+        "n_fp_chips": 5,
+        "fp_rate": 0.08333333333333333,
+        "fp_per_100km2": 1.2715657552083335
+      },
+      "quartz_sand_dunes": {
+        "n_chips": 32,
+        "n_fp_chips": 0,
+        "fp_rate": 0.0,
+        "fp_per_100km2": 0.0
+      },
+      "rocky_hamada": {
+        "n_chips": 32,
+        "n_fp_chips": 10,
+        "fp_rate": 0.3125,
+        "fp_per_100km2": 4.76837158203125
+      },
+      "salt_flats_sabkha": {
+        "n_chips": 30,
+        "n_fp_chips": 0,
+        "fp_rate": 0.0,
+        "fp_per_100km2": 0.0
+      },
+      "desert_agriculture": {
+        "n_chips": 28,
+        "n_fp_chips": 3,
+        "fp_rate": 0.10714285714285714,
+        "fp_per_100km2": 1.6348702566964284
+      },
+      "arid_settlements_roads": {
+        "n_chips": 28,
+        "n_fp_chips": 1,
+        "fp_rate": 0.03571428571428571,
+        "fp_per_100km2": 0.5449567522321429
+      }
+    },
+    "flagged_neg_chips": [
+      {
+        "chip_id": "neg_EG_rocky_hamada_038_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 56852,
+        "top_k_score": 0.9189453125
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_057_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 55916,
+        "top_k_score": 0.74267578125
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_056_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 50202,
+        "top_k_score": 0.85546875
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_060_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 33500,
+        "top_k_score": 0.75048828125
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_058_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 22320,
+        "top_k_score": 0.8955078125
+      },
+      {
+        "chip_id": "neg_DZ_desert_agriculture_117_chip0000",
+        "region": "DZ",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 20545,
+        "top_k_score": 1.0
+      },
+      {
+        "chip_id": "neg_EG_rocky_hamada_032_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 17739,
+        "top_k_score": 0.69775390625
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_059_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 17709,
+        "top_k_score": 0.7275390625
+      },
+      {
+        "chip_id": "neg_EG_rocky_hamada_039_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 5863,
+        "top_k_score": 0.68212890625
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_062_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 4808,
+        "top_k_score": 0.6005859375
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_063_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 3168,
+        "top_k_score": 0.8544921875
+      },
+      {
+        "chip_id": "neg_EG_desert_agriculture_101_chip0000",
+        "region": "EG",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 2112,
+        "top_k_score": 0.796875
+      },
+      {
+        "chip_id": "test_55528_chip0005",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 1342,
+        "top_k_score": 0.59326171875
+      },
+      {
+        "chip_id": "test_55537_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 914,
+        "top_k_score": 0.708984375
+      },
+      {
+        "chip_id": "test_55528_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 875,
+        "top_k_score": 0.73681640625
+      },
+      {
+        "chip_id": "test_55523_chip0006",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 58,
+        "top_k_score": 0.5341796875
+      },
+      {
+        "chip_id": "neg_EG_desert_agriculture_102_chip0000",
+        "region": "EG",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 26,
+        "top_k_score": 0.5126953125
+      },
+      {
+        "chip_id": "neg_EG_arid_settlements_roads_124_chip0000",
+        "region": "EG",
+        "stratum": "arid_settlements_roads",
+        "pred_pixels": 13,
+        "top_k_score": 0.5068359375
+      },
+      {
+        "chip_id": "test_55523_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 8,
+        "top_k_score": 0.50048828125
+      }
+    ],
+    "chip_presence_precision": 0.5365853658536586,
+    "chip_presence_recall": 0.4782608695652174,
+    "chip_presence_f1": 0.5057471264367817,
+    "chip_presence_roc_auc": 0.7965320910973085,
+    "chip_presence_pr_auc": 0.5129352881241991,
+    "chip_area_roc_auc": 0.6886645962732919,
+    "chip_area_pr_auc": 0.31058893939283505,
+    "best_val_threshold": 0.45,
+    "best_val_calibrated_iou": 0.26030344468074657,
+    "test_iou_at_val_threshold": 0.4312823209746691,
+    "neg_fpr5_at_val_threshold": 0.1,
+    "final_epoch_metrics": {
+      "epoch": 30,
+      "val_iou_micro": 0.019131764796356504,
+      "test_point_iou": 0.4734729035272133,
+      "test_pixel_ap": 0.7634801541394077,
+      "test_ci_lower": 0.303903420739842,
+      "test_ci_upper": 0.617310781630306,
+      "test_site_mean_iou": 0.25504958122249544,
+      "test_site_median_iou": 0.0,
+      "test_iou_1px": 0.4919301857042747,
+      "test_all_pooled_iou": 0.37982970848998043,
+      "test_all_pixel_ap": 0.5419870724984288,
+      "test_by_region": {
+        "DZ": {
+          "n_sites": 30,
+          "n_chips": 37,
+          "point_iou": 0.4863086904815668,
+          "boot_mean_iou": 0.4790129414138394,
+          "ci_lower": 0.29768540383410813,
+          "ci_upper": 0.6440263356401048
+        },
+        "EG": {
+          "n_sites": 9,
+          "n_chips": 9,
+          "point_iou": 0.06095791001451379,
+          "boot_mean_iou": 0.06625333747932695,
+          "ci_lower": 0.0,
+          "ci_upper": 0.2680472083314991
+        }
+      },
+      "footprint_area_mae_ha": 17.033333333333342,
+      "footprint_area_median_rel_err": 1.0,
+      "footprint_total_true_ha": 1277.6799999999996,
+      "footprint_total_pred_ha": 740.86,
+      "neg_chip_fp_rate": 0.05714285714285714,
+      "neg_chip_fp_count": 12,
+      "neg_chip_fp_wilson_ci": [
+        0.0329868538188606,
+        0.0972098768536474
+      ],
+      "neg_fp_per_100km2": 0.8719308035714286,
+      "neg_total_fp_pixels": 33774,
+      "neg_fp_area_ha": 337.74,
+      "neg_fp_area_ha_per_100km2": 24.540492466517858,
+      "neg_fp_rate_pure_barren": 0.02127659574468085,
+      "neg_fp_rate_anthropic": 0.08620689655172414,
+      "neg_fp_by_floor": {
+        "5": {
+          "min_fp_pixels": 5,
+          "neg_chip_fp_count": 12,
+          "neg_chip_fp_rate": 0.05714285714285714,
+          "neg_chip_fp_wilson_ci": [
+            0.0329868538188606,
+            0.0972098768536474
+          ],
+          "neg_fp_per_100km2": 0.8719308035714286
+        },
+        "50": {
+          "min_fp_pixels": 50,
+          "neg_chip_fp_count": 11,
+          "neg_chip_fp_rate": 0.05238095238095238,
+          "neg_chip_fp_wilson_ci": [
+            0.029497200126336394,
+            0.09134680722006955
+          ],
+          "neg_fp_per_100km2": 0.7992699032738094
+        },
+        "500": {
+          "min_fp_pixels": 500,
+          "neg_chip_fp_count": 6,
+          "neg_chip_fp_rate": 0.02857142857142857,
+          "neg_chip_fp_wilson_ci": [
+            0.013158945960674611,
+            0.060921444755221016
+          ],
+          "neg_fp_per_100km2": 0.4359654017857143
+        }
+      },
+      "neg_fp_by_stratum": {
+        "hard_negative_adjacent": {
+          "n_chips": 60,
+          "n_fp_chips": 6,
+          "fp_rate": 0.1,
+          "fp_per_100km2": 1.52587890625
+        },
+        "quartz_sand_dunes": {
+          "n_chips": 32,
+          "n_fp_chips": 0,
+          "fp_rate": 0.0,
+          "fp_per_100km2": 0.0
+        },
+        "rocky_hamada": {
+          "n_chips": 32,
+          "n_fp_chips": 1,
+          "fp_rate": 0.03125,
+          "fp_per_100km2": 0.476837158203125
+        },
+        "salt_flats_sabkha": {
+          "n_chips": 30,
+          "n_fp_chips": 1,
+          "fp_rate": 0.03333333333333333,
+          "fp_per_100km2": 0.5086263020833333
+        },
+        "desert_agriculture": {
+          "n_chips": 28,
+          "n_fp_chips": 3,
+          "fp_rate": 0.10714285714285714,
+          "fp_per_100km2": 1.6348702566964284
+        },
+        "arid_settlements_roads": {
+          "n_chips": 28,
+          "n_fp_chips": 1,
+          "fp_rate": 0.03571428571428571,
+          "fp_per_100km2": 0.5449567522321429
+        }
+      },
+      "flagged_neg_chips": [
+        {
+          "chip_id": "neg_EG_rocky_hamada_036_chip0000",
+          "region": "EG",
+          "stratum": "rocky_hamada",
+          "pred_pixels": 14220,
+          "top_k_score": 0.91162109375
+        },
+        {
+          "chip_id": "neg_DZ_desert_agriculture_117_chip0000",
+          "region": "DZ",
+          "stratum": "desert_agriculture",
+          "pred_pixels": 10545,
+          "top_k_score": 0.99951171875
+        },
+        {
+          "chip_id": "neg_EG_desert_agriculture_101_chip0000",
+          "region": "EG",
+          "stratum": "desert_agriculture",
+          "pred_pixels": 2631,
+          "top_k_score": 0.99267578125
+        },
+        {
+          "chip_id": "neg_EG_arid_settlements_roads_124_chip0000",
+          "region": "EG",
+          "stratum": "arid_settlements_roads",
+          "pred_pixels": 2040,
+          "top_k_score": 0.98876953125
+        },
+        {
+          "chip_id": "test_55523_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 1753,
+          "top_k_score": 0.98974609375
+        },
+        {
+          "chip_id": "test_55523_chip0000",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 825,
+          "top_k_score": 0.91650390625
+        },
+        {
+          "chip_id": "test_55537_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 487,
+          "top_k_score": 0.96728515625
+        },
+        {
+          "chip_id": "neg_EG_desert_agriculture_102_chip0000",
+          "region": "EG",
+          "stratum": "desert_agriculture",
+          "pred_pixels": 471,
+          "top_k_score": 0.86181640625
+        },
+        {
+          "chip_id": "test_55587_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 407,
+          "top_k_score": 0.94091796875
+        },
+        {
+          "chip_id": "test_55523_chip0006",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 298,
+          "top_k_score": 0.7490234375
+        },
+        {
+          "chip_id": "test_55587_chip0000",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 55,
+          "top_k_score": 0.640625
+        },
+        {
+          "chip_id": "neg_DZ_salt_flats_sabkha_092_chip0000",
+          "region": "DZ",
+          "stratum": "salt_flats_sabkha",
+          "pred_pixels": 39,
+          "top_k_score": 0.60302734375
+        }
+      ],
+      "chip_presence_precision": 0.6,
+      "chip_presence_recall": 0.391304347826087,
+      "chip_presence_f1": 0.47368421052631576,
+      "chip_presence_roc_auc": 0.8377846790890269,
+      "chip_presence_pr_auc": 0.6003823671517922,
+      "chip_area_roc_auc": 0.6797619047619048,
+      "chip_area_pr_auc": 0.3938126300646151,
+      "best_val_threshold": 0.1,
+      "test_iou_at_val_threshold": 0.5223351409911546,
+      "neg_fpr5_at_val_threshold": 0.1761904761904762
+    },
+    "ci_method": "site_bootstrap_bca",
+    "n_boot": 1000,
+    "ci_level": 95.0,
+    "formatted_result": "0.4216 [95% BCa CI: 0.2604, 0.5850]"
+  },
+  {
+    "model": "prithvi",
+    "variant": "prithvi_6b_lora",
+    "domain": "train",
+    "init_checkpoint_path": null,
+    "init_checkpoint_sha256": null,
+    "adaptation_mode": "lora",
+    "input_bands": "6b",
+    "lr": 0.0003,
+    "bright_aug": false,
+    "balanced_negatives": 0,
+    "norm_mode": "target_welford",
+    "norm_stats_hash": "15a3218949e381f73da9e23af99d538859f13c79fde1be968e6aa21a8a96c836",
+    "backbone": "ibm-nasa-geospatial/Prithvi-100M",
+    "model_revision": "main",
+    "checkpoint_provenance": {
+      "backbone": "ibm-nasa-geospatial/Prithvi-100M",
+      "revision": "main",
+      "resolved_commit": "f3a9ea7a1723621b0aeceb4de993093704d712c5",
+      "checkpoint_file": "/root/.cache/huggingface/hub/blobs/0f/0f55f98586669a0aede6b5b516a7080c5aff47f578382fbb358389db53f512eb",
+      "checkpoint_sha256": "7fac0c8a8693198e32a055e0c5a967f8b005f382182b63df1b29fdcd5c880731",
+      "torch_version": "2.14.1+cu130",
+      "transformers_version": "5.24.0",
+      "peft_version": "0.22.0",
+      "precision_mode": "fp16_amp"
+    },
+    "site_count": "all",
+    "seed": 2024,
+    "dataset_manifest_hash": "ee8a3c5df4b7f392f2166e231e45969e1fb997659a0913868896c89c405b4935",
+    "config_hash": "764479eb9aa75375681df97b5972bca23e61ed695895dad50b725058ed68e256",
+    "selected_site_ids": "all",
+    "batch_size": 16,
+    "steps_per_epoch": 17,
+    "optimizer_steps_total": 510,
+    "epochs": 30,
+    "lr_scheduler": "none",
+    "best_val_iou_micro": 0.1594250370380376,
+    "best_epoch": 11,
+    "val_iou_history": [
+      0.022140050496797552,
+      0.028886525266083526,
+      0.07269826914790024,
+      0.08029386027747322,
+      0.0405100753694041,
+      0.11266572071067774,
+      0.08290386632792587,
+      0.062227045351730625,
+      0.13829546166023457,
+      0.11920270756779174,
+      0.1594250370380376,
+      0.10218491785640997,
+      0.09970980491835425,
+      0.03596879697922497,
+      0.05479622630112928,
+      0.11783790486910568,
+      0.08627934110164628,
+      0.1395503838586951,
+      0.024021320461873143,
+      0.051883092014966735,
+      0.040671704282139794,
+      0.06771426290777077,
+      0.03956259466376962,
+      0.02505778065378296,
+      0.03274944879383576,
+      0.12129098170660238,
+      0.021527049475649235,
+      0.001593784507922377,
+      0.02297053345279781,
+      4.1086988723784065e-05
+    ],
+    "best_val_iou_boot": 0.15973469215249053,
+    "best_val_ci_lower": 0.11794588192102382,
+    "best_val_ci_upper": 0.20268210329921466,
+    "n_test_positive_sites": 39,
+    "n_test_positive_chips": 46,
+    "n_test_negative_chips": 210,
+    "test_point_iou": 0.4628083260056097,
+    "test_boot_mean_iou": 0.4552798967942182,
+    "test_mean_iou": 0.4628083260056097,
+    "test_ci_lower": 0.29526485959927345,
+    "test_ci_upper": 0.5959223226267312,
+    "test_site_mean_iou": 0.220475803322529,
+    "test_site_median_iou": 0.0,
+    "test_site_iqr_iou": 0.5369512683053752,
+    "test_iou_1px": 0.4797241352751266,
+    "test_all_pooled_iou": 0.27014086617713173,
+    "test_pixel_ap": 0.6802747323166025,
+    "test_all_pixel_ap": 0.3490650040675774,
+    "test_by_region": {
+      "DZ": {
+        "n_sites": 30,
+        "n_chips": 37,
+        "point_iou": 0.47290140027570193,
+        "boot_mean_iou": 0.4667463896194795,
+        "ci_lower": 0.2998140079221773,
+        "ci_upper": 0.611839902936922
+      },
+      "EG": {
+        "n_sites": 9,
+        "n_chips": 9,
+        "point_iou": 0.09742120343839542,
+        "boot_mean_iou": 0.09245488642037553,
+        "ci_lower": 0.0,
+        "ci_upper": 0.29383141693613996
+      }
+    },
+    "footprint_area_mae_ha": 18.201282051282057,
+    "footprint_area_median_rel_err": 1.0,
+    "footprint_total_true_ha": 1277.6799999999996,
+    "footprint_total_pred_ha": 1001.3900000000001,
+    "neg_min_fp_pixels": 5,
+    "neg_chip_fp_count": 13,
+    "neg_chip_fp_rate": 0.06190476190476191,
+    "neg_fp_rate_pure_barren": 0.0425531914893617,
+    "neg_fp_rate_anthropic": 0.07758620689655173,
+    "neg_chip_fp_wilson_ci": [
+      0.036530858263626134,
+      0.10301859573498397
+    ],
+    "neg_fp_per_100km2": 0.9445917038690476,
+    "neg_total_fp_pixels": 111119,
+    "neg_fp_area_ha": 1111.19,
+    "neg_fp_area_ha_per_100km2": 80.74006580171131,
+    "neg_fp_by_floor": {
+      "5": {
+        "min_fp_pixels": 5,
+        "neg_chip_fp_count": 13,
+        "neg_chip_fp_rate": 0.06190476190476191,
+        "neg_chip_fp_wilson_ci": [
+          0.036530858263626134,
+          0.10301859573498397
+        ],
+        "neg_fp_per_100km2": 0.9445917038690476
+      },
+      "50": {
+        "min_fp_pixels": 50,
+        "neg_chip_fp_count": 10,
+        "neg_chip_fp_rate": 0.047619047619047616,
+        "neg_chip_fp_wilson_ci": [
+          0.026068416466700974,
+          0.0854228675536029
+        ],
+        "neg_fp_per_100km2": 0.7266090029761905
+      },
+      "500": {
+        "min_fp_pixels": 500,
+        "neg_chip_fp_count": 7,
+        "neg_chip_fp_rate": 0.03333333333333333,
+        "neg_chip_fp_wilson_ci": [
+          0.016238722046764072,
+          0.06719439199523361
+        ],
+        "neg_fp_per_100km2": 0.5086263020833333
+      }
+    },
+    "neg_fp_by_stratum": {
+      "hard_negative_adjacent": {
+        "n_chips": 60,
+        "n_fp_chips": 5,
+        "fp_rate": 0.08333333333333333,
+        "fp_per_100km2": 1.2715657552083335
+      },
+      "quartz_sand_dunes": {
+        "n_chips": 32,
+        "n_fp_chips": 0,
+        "fp_rate": 0.0,
+        "fp_per_100km2": 0.0
+      },
+      "rocky_hamada": {
+        "n_chips": 32,
+        "n_fp_chips": 4,
+        "fp_rate": 0.125,
+        "fp_per_100km2": 1.9073486328125
+      },
+      "salt_flats_sabkha": {
+        "n_chips": 30,
+        "n_fp_chips": 0,
+        "fp_rate": 0.0,
+        "fp_per_100km2": 0.0
+      },
+      "desert_agriculture": {
+        "n_chips": 28,
+        "n_fp_chips": 3,
+        "fp_rate": 0.10714285714285714,
+        "fp_per_100km2": 1.6348702566964284
+      },
+      "arid_settlements_roads": {
+        "n_chips": 28,
+        "n_fp_chips": 1,
+        "fp_rate": 0.03571428571428571,
+        "fp_per_100km2": 0.5449567522321429
+      }
+    },
+    "flagged_neg_chips": [
+      {
+        "chip_id": "neg_EG_rocky_hamada_038_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 50889,
+        "top_k_score": 0.92431640625
+      },
+      {
+        "chip_id": "neg_EG_rocky_hamada_036_chip0000",
+        "region": "EG",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 28603,
+        "top_k_score": 0.92822265625
+      },
+      {
+        "chip_id": "neg_DZ_desert_agriculture_117_chip0000",
+        "region": "DZ",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 22315,
+        "top_k_score": 1.0
+      },
+      {
+        "chip_id": "neg_EG_desert_agriculture_101_chip0000",
+        "region": "EG",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 3215,
+        "top_k_score": 0.93994140625
+      },
+      {
+        "chip_id": "test_55537_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 2587,
+        "top_k_score": 0.96044921875
+      },
+      {
+        "chip_id": "test_55528_chip0005",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 1875,
+        "top_k_score": 0.763671875
+      },
+      {
+        "chip_id": "test_55523_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 835,
+        "top_k_score": 0.6220703125
+      },
+      {
+        "chip_id": "test_55528_chip0001",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 498,
+        "top_k_score": 0.673828125
+      },
+      {
+        "chip_id": "test_55523_chip0006",
+        "region": "EG",
+        "stratum": "hard_negative_adjacent",
+        "pred_pixels": 167,
+        "top_k_score": 0.5830078125
+      },
+      {
+        "chip_id": "neg_EG_arid_settlements_roads_124_chip0000",
+        "region": "EG",
+        "stratum": "arid_settlements_roads",
+        "pred_pixels": 69,
+        "top_k_score": 0.53564453125
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_063_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 27,
+        "top_k_score": 0.51123046875
+      },
+      {
+        "chip_id": "neg_DZ_rocky_hamada_058_chip0000",
+        "region": "DZ",
+        "stratum": "rocky_hamada",
+        "pred_pixels": 19,
+        "top_k_score": 0.5166015625
+      },
+      {
+        "chip_id": "neg_EG_desert_agriculture_102_chip0000",
+        "region": "EG",
+        "stratum": "desert_agriculture",
+        "pred_pixels": 16,
+        "top_k_score": 0.50244140625
+      }
+    ],
+    "chip_presence_precision": 0.6176470588235294,
+    "chip_presence_recall": 0.45652173913043476,
+    "chip_presence_f1": 0.5249999999999999,
+    "chip_presence_roc_auc": 0.7869047619047619,
+    "chip_presence_pr_auc": 0.556377584058783,
+    "chip_area_roc_auc": 0.6992753623188406,
+    "chip_area_pr_auc": 0.39615224955945005,
+    "best_val_threshold": 0.3,
+    "best_val_calibrated_iou": 0.23446256261521636,
+    "test_iou_at_val_threshold": 0.4080698168410084,
+    "neg_fpr5_at_val_threshold": 0.14285714285714285,
+    "final_epoch_metrics": {
+      "epoch": 30,
+      "val_iou_micro": 4.1086988723784065e-05,
+      "test_point_iou": 0.281332579062793,
+      "test_pixel_ap": 0.7194776746211531,
+      "test_ci_lower": 0.15233171521158345,
+      "test_ci_upper": 0.4777113324240654,
+      "test_site_mean_iou": 0.16338157307391693,
+      "test_site_median_iou": 0.0,
+      "test_iou_1px": 0.293437071363809,
+      "test_all_pooled_iou": 0.22655874588900468,
+      "test_all_pixel_ap": 0.3602666814235386,
+      "test_by_region": {
+        "DZ": {
+          "n_sites": 30,
+          "n_chips": 37,
+          "point_iou": 0.29064358853245165,
+          "boot_mean_iou": 0.285832605409273,
+          "ci_lower": 0.1529020923284996,
+          "ci_upper": 0.4604830427496092
+        },
+        "EG": {
+          "n_sites": 9,
+          "n_chips": 9,
+          "point_iou": 0.0,
+          "boot_mean_iou": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0
+        }
+      },
+      "footprint_area_mae_ha": 23.556153846153855,
+      "footprint_area_median_rel_err": 1.0,
+      "footprint_total_true_ha": 1277.6799999999996,
+      "footprint_total_pred_ha": 375.78999999999996,
+      "neg_chip_fp_rate": 0.023809523809523808,
+      "neg_chip_fp_count": 5,
+      "neg_chip_fp_wilson_ci": [
+        0.01021190353883258,
+        0.05451576385096098
+      ],
+      "neg_fp_per_100km2": 0.36330450148809523,
+      "neg_total_fp_pixels": 31198,
+      "neg_fp_area_ha": 311.98,
+      "neg_fp_area_ha_per_100km2": 22.66874767485119,
+      "neg_fp_rate_pure_barren": 0.010638297872340425,
+      "neg_fp_rate_anthropic": 0.034482758620689655,
+      "neg_fp_by_floor": {
+        "5": {
+          "min_fp_pixels": 5,
+          "neg_chip_fp_count": 5,
+          "neg_chip_fp_rate": 0.023809523809523808,
+          "neg_chip_fp_wilson_ci": [
+            0.01021190353883258,
+            0.05451576385096098
+          ],
+          "neg_fp_per_100km2": 0.36330450148809523
+        },
+        "50": {
+          "min_fp_pixels": 50,
+          "neg_chip_fp_count": 5,
+          "neg_chip_fp_rate": 0.023809523809523808,
+          "neg_chip_fp_wilson_ci": [
+            0.01021190353883258,
+            0.05451576385096098
+          ],
+          "neg_fp_per_100km2": 0.36330450148809523
+        },
+        "500": {
+          "min_fp_pixels": 500,
+          "neg_chip_fp_count": 4,
+          "neg_chip_fp_rate": 0.01904761904761905,
+          "neg_chip_fp_wilson_ci": [
+            0.0074315621394835905,
+            0.04794338192420791
+          ],
+          "neg_fp_per_100km2": 0.29064360119047616
+        }
+      },
+      "neg_fp_by_stratum": {
+        "hard_negative_adjacent": {
+          "n_chips": 60,
+          "n_fp_chips": 2,
+          "fp_rate": 0.03333333333333333,
+          "fp_per_100km2": 0.5086263020833333
+        },
+        "quartz_sand_dunes": {
+          "n_chips": 32,
+          "n_fp_chips": 0,
+          "fp_rate": 0.0,
+          "fp_per_100km2": 0.0
+        },
+        "rocky_hamada": {
+          "n_chips": 32,
+          "n_fp_chips": 1,
+          "fp_rate": 0.03125,
+          "fp_per_100km2": 0.476837158203125
+        },
+        "salt_flats_sabkha": {
+          "n_chips": 30,
+          "n_fp_chips": 0,
+          "fp_rate": 0.0,
+          "fp_per_100km2": 0.0
+        },
+        "desert_agriculture": {
+          "n_chips": 28,
+          "n_fp_chips": 1,
+          "fp_rate": 0.03571428571428571,
+          "fp_per_100km2": 0.5449567522321429
+        },
+        "arid_settlements_roads": {
+          "n_chips": 28,
+          "n_fp_chips": 1,
+          "fp_rate": 0.03571428571428571,
+          "fp_per_100km2": 0.5449567522321429
+        }
+      },
+      "flagged_neg_chips": [
+        {
+          "chip_id": "neg_EG_rocky_hamada_036_chip0000",
+          "region": "EG",
+          "stratum": "rocky_hamada",
+          "pred_pixels": 17596,
+          "top_k_score": 0.93603515625
+        },
+        {
+          "chip_id": "neg_DZ_desert_agriculture_117_chip0000",
+          "region": "DZ",
+          "stratum": "desert_agriculture",
+          "pred_pixels": 11148,
+          "top_k_score": 0.998046875
+        },
+        {
+          "chip_id": "test_55523_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 1378,
+          "top_k_score": 0.912109375
+        },
+        {
+          "chip_id": "neg_EG_arid_settlements_roads_124_chip0000",
+          "region": "EG",
+          "stratum": "arid_settlements_roads",
+          "pred_pixels": 906,
+          "top_k_score": 0.8896484375
+        },
+        {
+          "chip_id": "test_55587_chip0001",
+          "region": "EG",
+          "stratum": "hard_negative_adjacent",
+          "pred_pixels": 166,
+          "top_k_score": 0.7685546875
+        }
+      ],
+      "chip_presence_precision": 0.7222222222222222,
+      "chip_presence_recall": 0.2826086956521739,
+      "chip_presence_f1": 0.40625,
+      "chip_presence_roc_auc": 0.8278985507246377,
+      "chip_presence_pr_auc": 0.5858162605840053,
+      "chip_area_roc_auc": 0.6273291925465838,
+      "chip_area_pr_auc": 0.3200828270461422,
+      "best_val_threshold": 0.1,
+      "test_iou_at_val_threshold": 0.4522797360002306,
+      "neg_fpr5_at_val_threshold": 0.09047619047619047
+    },
+    "ci_method": "site_bootstrap_bca",
+    "n_boot": 1000,
+    "ci_level": 95.0,
+    "formatted_result": "0.4628 [95% BCa CI: 0.2953, 0.5959]"
+  }
+]

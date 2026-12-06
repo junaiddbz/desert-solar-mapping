@@ -1,0 +1,103 @@
+{
+  "base_manifest_sha256": "ee8a3c5df4b7f392f2166e231e45969e1fb997659a0913868896c89c405b4935",
+  "curated_geojson_path": "data/splits/test_curated_2022.geojson",
+  "curation_rules": {
+    "step_1_spatial_dedup": "Drop redundant co-located polygons sharing canonical Siwa footprint (30045, 30046, 30048, 30049, 30051, 30063 -> retain canonical 30042).",
+    "step_2_non_pv_visual_exclusion": "Drop polygon verified as non-PV land cover in 2022 imagery regardless of confidence/date (test_10942 conf=C wetland). Retain conf=D test_64566 (<2016-06) and conf=C DZ polygons visually corresponding to mapped solar arrays.",
+    "step_3_commissioning_cutoff": "Drop polygons with explicit install_da > 2018-08-31 post-cutoff incomplete status (test_10922 install_da=2018-10-13 Benban); retain <=2018-07-30 (e.g. test_8109) and undated conf=B arrays verified on 2022 imagery.",
+    "step_4_footprint_threshold": "Assign curated features with panel_pixel_fraction >= 0.001 (65 px) to positive evaluation sites (39 sites / 46 chips / 33 clusters <2.5 km) and sub-threshold anchors (7 EG + 5 DZ = 12 anchors) to adjacent buffer controls (60 chips)."
+  },
+  "adjudicated_control_roles": {
+    "test_30042_chip0001": "confirmed_expanded_pv_excluded_in_209_primary",
+    "test_55537_chip0005": "uncertain_suez_rectilinear_compound_retained_in_209_excluded_in_208_never_mixed_with_barren94",
+    "test_8120_chip0003": "uncertain_dz_adjacent_compound_in_adj60_never_mixed_with_barren94"
+  },
+  "denominators": {
+    "pos_test_sites": {
+      "count": 39,
+      "sha256": "dbc8e4bd113761647a68f3eca378c8867f76364c5f232d21f5f1ce2f2b8f6b74",
+      "site_ids": [
+        "test_10916",
+        "test_10931",
+        "test_10951",
+        "test_26877",
+        "test_26878",
+        "test_26879",
+        "test_26880",
+        "test_26881",
+        "test_26883",
+        "test_30168",
+        "test_30172",
+        "test_30176",
+        "test_30275",
+        "test_30443",
+        "test_55515",
+        "test_55519",
+        "test_55520",
+        "test_55539",
+        "test_55576",
+        "test_62848",
+        "test_64566",
+        "test_8109",
+        "test_8110",
+        "test_8111",
+        "test_8112",
+        "test_8113",
+        "test_8114",
+        "test_8115",
+        "test_8116",
+        "test_8117",
+        "test_8118",
+        "test_8119",
+        "test_8120",
+        "test_8121",
+        "test_8122",
+        "test_8123",
+        "test_8124",
+        "test_8125",
+        "test_8126"
+      ]
+    },
+    "primary_clean_209": {
+      "count": 209,
+      "sha256": "1e34a3449c18d29bb320592be4ad8d43d7a49627a895068dabac616b9edc89f4",
+      "excluded": [
+        "test_30042_chip0001"
+      ]
+    },
+    "strict_clean_208": {
+      "count": 208,
+      "sha256": "12567d79cd67edaf8e70c5442045a6ea14d39b4606da4ac0ac0c8614cf6c2334",
+      "excluded": [
+        "test_30042_chip0001",
+        "test_55537_chip0005"
+      ]
+    },
+    "unfiltered_210": {
+      "count": 210,
+      "sha256": "2cd0249df69beeec501a5cd18431c58c80a5bf7354b8503f8ba9e76c69f273e8"
+    },
+    "confirmed_barren_94": {
+      "count": 94,
+      "sha256": "9180be360c98890de6a088e718dfc91c172b6a061b5f751e813458fc6468fdc3",
+      "strata": [
+        "quartz_sand_dunes",
+        "rocky_hamada",
+        "salt_flats_sabkha"
+      ]
+    },
+    "confirmed_pure_anthro_56": {
+      "count": 56,
+      "sha256": "39e3611cb7f8726fcf36164420883d29d99d29f3d36bea8494dc908433e9592a",
+      "strata": [
+        "arid_settlements_roads",
+        "desert_agriculture"
+      ]
+    },
+    "adjacent_hard_negatives_60": {
+      "count": 60,
+      "sha256": "4e960f7f96edea50f6153ad757d36d04f1618321d85bc350f741afb4aa26756f",
+      "n_anchors": 12
+    }
+  }
+}

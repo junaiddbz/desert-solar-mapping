@@ -1,0 +1,78 @@
+{
+  "frozen_at_epoch": 1796065971.233829,
+  "manifest_path": "data/processed/chips/manifest.json",
+  "manifest_sha256": "ee8a3c5df4b7f392f2166e231e45969e1fb997659a0913868896c89c405b4935",
+  "total_chips": 1629,
+  "splits": {
+    "val": {
+      "total_chips": 259,
+      "positive_chips": 168,
+      "negative_chips": 91,
+      "unique_sites": 44,
+      "positive_sites": 42
+    },
+    "train": {
+      "total_chips": 267,
+      "positive_chips": 173,
+      "negative_chips": 94,
+      "unique_sites": 120,
+      "positive_sites": 113
+    },
+    "source": {
+      "total_chips": 847,
+      "positive_chips": 598,
+      "negative_chips": 249,
+      "unique_sites": 482,
+      "positive_sites": 464
+    },
+    "test": {
+      "total_chips": 256,
+      "positive_chips": 46,
+      "negative_chips": 210,
+      "unique_sites": 196,
+      "positive_sites": 39
+    }
+  },
+  "band_within_chip_median_std": {
+    "source": {
+      "B2": 0.021668,
+      "B3": 0.026344,
+      "B4": 0.037206,
+      "B8A": 0.0482,
+      "B11": 0.048416,
+      "B12": 0.04568
+    },
+    "test": {
+      "B2": 0.021491,
+      "B3": 0.027429,
+      "B4": 0.039356,
+      "B8A": 0.033846,
+      "B11": 0.042532,
+      "B12": 0.045429
+    },
+    "train": {
+      "B2": 0.035675,
+      "B3": 0.045695,
+      "B4": 0.0595,
+      "B8A": 0.0468,
+      "B11": 0.053339,
+      "B12": 0.053721
+    },
+    "val": {
+      "B2": 0.019541,
+      "B3": 0.025537,
+      "B4": 0.040348,
+      "B8A": 0.039506,
+      "B11": 0.046036,
+      "B12": 0.043732
+    }
+  },
+  "test_region_breakdown": {
+    "DZ_neg": 80,
+    "DZ_pos": 37,
+    "EG_neg": 130,
+    "EG_pos": 9
+  },
+  "norm_stats_sha256": "15a3218949e381f73da9e23af99d538859f13c79fde1be968e6aa21a8a96c836",
+  "norm_stats_source_sha256": "06c34a5ca46844d4e3bb6e070614b3b648fb03d4d2956116cbc7185b90c595f2"
+}

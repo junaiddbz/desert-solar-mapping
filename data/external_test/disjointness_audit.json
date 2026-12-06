@@ -1,0 +1,194 @@
+{
+  "status": "PASS",
+  "min_disjoint_km_threshold": 10.0,
+  "n_external_sites": 16,
+  "external_countries": [
+    "ISR",
+    "MRT",
+    "NAM",
+    "OMN",
+    "PER",
+    "TUN"
+  ],
+  "min_clearance_km_observed": 58.917,
+  "n_violations": 0,
+  "violations": [],
+  "sites": [
+    {
+      "unique_id": "tzsam_10406",
+      "region": "ISR",
+      "country_name": "Israel",
+      "capacity_mw": 33.38812617539338,
+      "constructed_before": "2017-12-02 00:00:00",
+      "centroid_lat": 31.223794151416726,
+      "centroid_lon": 34.86585408217424,
+      "min_wgs84_km_to_benchmark": 58.917,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_11861",
+      "region": "ISR",
+      "country_name": "Israel",
+      "capacity_mw": 296.6812205277838,
+      "constructed_before": "2017-12-02 08:28:18.340000",
+      "centroid_lat": 30.968789558137875,
+      "centroid_lon": 34.6796592681972,
+      "min_wgs84_km_to_benchmark": 60.119,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_49806",
+      "region": "ISR",
+      "country_name": "Israel",
+      "capacity_mw": 85.07037612405513,
+      "constructed_before": "2018-12-25 08:41:12.520000",
+      "centroid_lat": 31.19252822431259,
+      "centroid_lon": 34.4988107615023,
+      "min_wgs84_km_to_benchmark": 87.646,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_23684",
+      "region": "MRT",
+      "country_name": "Mauritania",
+      "capacity_mw": 5.275556586264203,
+      "constructed_before": "2017-12-21 11:32:44.470000",
+      "centroid_lat": 22.72390393308093,
+      "centroid_lon": -12.45775882785553,
+      "min_wgs84_km_to_benchmark": 705.276,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_45131",
+      "region": "MRT",
+      "country_name": "Mauritania",
+      "capacity_mw": 32.66803299163365,
+      "constructed_before": "2017-12-29 11:44:50.350000",
+      "centroid_lat": 18.09297247326312,
+      "centroid_lon": -15.89036288380709,
+      "min_wgs84_km_to_benchmark": 1329.756,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_47399",
+      "region": "NAM",
+      "country_name": "Namibia",
+      "capacity_mw": 33.16008819712026,
+      "constructed_before": "2017-12-30 08:49:48.950000",
+      "centroid_lat": -26.434495704352415,
+      "centroid_lon": 18.292218281809248,
+      "min_wgs84_km_to_benchmark": 297.763,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_50281",
+      "region": "NAM",
+      "country_name": "Namibia",
+      "capacity_mw": 52.168223284371756,
+      "constructed_before": "2018-12-28 09:07:15.840000",
+      "centroid_lat": -24.66164251922655,
+      "centroid_lon": 18.031177998490907,
+      "min_wgs84_km_to_benchmark": 491.058,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_59110",
+      "region": "NAM",
+      "country_name": "Namibia",
+      "capacity_mw": 9.054101205196135,
+      "constructed_before": "2018-12-11 09:16:36.900000",
+      "centroid_lat": -22.156121674576944,
+      "centroid_lon": 14.806428695136036,
+      "min_wgs84_km_to_benchmark": 884.758,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_52820",
+      "region": "OMN",
+      "country_name": "Oman",
+      "capacity_mw": 43.72848284710736,
+      "constructed_before": "2017-12-30 06:55:04.730000",
+      "centroid_lat": 18.349167941766396,
+      "centroid_lon": 55.684449245279126,
+      "min_wgs84_km_to_benchmark": 629.621,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_57011",
+      "region": "OMN",
+      "country_name": "Oman",
+      "capacity_mw": 435.00572729248603,
+      "constructed_before": "2020-12-29 07:03:04.190000",
+      "centroid_lat": 23.368830030254305,
+      "centroid_lon": 56.23398543535842,
+      "min_wgs84_km_to_benchmark": 112.163,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_2384",
+      "region": "PER",
+      "country_name": "Peru",
+      "capacity_mw": 250.2171926664659,
+      "constructed_before": "2017-12-21 15:07:05.460000",
+      "centroid_lat": -17.247792924478784,
+      "centroid_lon": -71.18661379677155,
+      "min_wgs84_km_to_benchmark": 1014.925,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_15161",
+      "region": "PER",
+      "country_name": "Peru",
+      "capacity_mw": 114.61578477967369,
+      "constructed_before": "2017-12-23 14:47:19.460000",
+      "centroid_lat": -17.543693393041707,
+      "centroid_lon": -71.02850445119385,
+      "min_wgs84_km_to_benchmark": 981.567,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_19096",
+      "region": "PER",
+      "country_name": "Peru",
+      "capacity_mw": 57.119506853192554,
+      "constructed_before": "2017-12-21 15:07:05.460000",
+      "centroid_lat": -17.994492561620138,
+      "centroid_lon": -70.33556535278584,
+      "min_wgs84_km_to_benchmark": 927.141,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_23949",
+      "region": "PER",
+      "country_name": "Peru",
+      "capacity_mw": 41.27065419953575,
+      "constructed_before": "2017-12-21 15:07:05.460000",
+      "centroid_lat": -16.43523224082783,
+      "centroid_lon": -72.22198086218079,
+      "min_wgs84_km_to_benchmark": 1121.592,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_50059",
+      "region": "TUN",
+      "country_name": "Tunisia",
+      "capacity_mw": 22.832651417372066,
+      "constructed_before": "2019-12-25 10:21:24.242000",
+      "centroid_lat": 33.90849396383041,
+      "centroid_lon": 8.046444922282445,
+      "min_wgs84_km_to_benchmark": 166.023,
+      "passes_disjointness": true
+    },
+    {
+      "unique_id": "tzsam_76481",
+      "region": "TUN",
+      "country_name": "Tunisia",
+      "capacity_mw": 5.8386860245172985,
+      "constructed_before": "2019-12-27 10:12:07.746000",
+      "centroid_lat": 31.388888905139474,
+      "centroid_lon": 10.042542320826435,
+      "min_wgs84_km_to_benchmark": 140.596,
+      "passes_disjointness": true
+    }
+  ]
+}

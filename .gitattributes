@@ -1,0 +1,6 @@
+# Preserve exact byte-for-byte line endings for SHA-256-locked JSON/GeoJSON artifacts across OSes
+*.json -text
+*.geojson -text
+*.png binary
+*.pdf binary
+*.ipynb text eol=lf

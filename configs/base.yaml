@@ -1,0 +1,49 @@
+# Base configuration — override per experiment
+project_name: "desert-solar-mapping"
+seed: 42
+device: "cuda"
+
+data:
+  chip_size: 256
+  stride_train: 256
+  stride_infer: 192
+  positive_fraction: 0.70
+  min_panel_pixel_fraction: 0.001  # Keep utility sections with >= 65 panel pixels per 256x256 chip
+  negative_fraction: 0.30
+  negative_strategy: "hard"
+  hard_negative_radius_km: 10
+  bands_s2: ["B2", "B3", "B4", "B8A", "B11", "B12"]
+  bands_rgb: ["B4", "B3", "B2"]
+
+split:
+  method: "country"
+  buffer_km: 5
+  mena_test_countries: ["Egypt", "EG", "Algeria", "DZ"]
+  mena_val_countries: ["Morocco", "MA"]
+  mena_train_countries: ["UAE", "United Arab Emirates", "AE", "Saudi Arabia", "SA", "Jordan", "JO", "Oman", "OM", "Tunisia", "TN", "Kuwait", "KW", "Qatar", "QA", "Bahrain", "BH"]
+
+training:
+  epochs: 50  # default U-Net epochs (ViT adaptation sweeps override via --epochs 30)
+  batch_size: 16
+  optimizer: "adamw"
+  lr: 3e-4
+  weight_decay: 1e-4
+  loss: "dice_bce"
+  mixed_precision: true
+  checkpoint_every_epoch: true
+
+evaluation:
+  metrics: ["iou", "f1", "precision", "recall"]
+  bootstrap_n: 1000
+  bootstrap_ci: 95
+
+adaptation:
+  protocol: "A"
+  lora_ranks: [8, 16]
+  lora_alpha_multiplier: 2
+  lora_dropout: 0.1
+  lora_target_modules: ["query", "value"]
+
+label_sweep:
+  site_counts: [5, 20, "all"]
+  seeds: [42, 7, 2024]

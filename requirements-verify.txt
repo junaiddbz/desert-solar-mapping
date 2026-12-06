@@ -1,0 +1,14 @@
+# Lightweight CPU-only environment for reproducing audited tables, 300-DPI
+# figures, external disjointness verification, and unit/provenance tests
+# directly from the tracked JSON logs and GeoJSON locks (no GPU/PyTorch needed).
+numpy>=1.26.4,<3.0
+scipy>=1.11.3
+pandas>=2.2.2
+scikit-learn>=1.4.2
+matplotlib>=3.8.4
+Pillow>=10.0.0
+PyYAML>=6.0
+geopandas>=0.14.4
+pyogrio>=0.7.0
+shapely>=2.0.4
+pyproj>=3.6.1

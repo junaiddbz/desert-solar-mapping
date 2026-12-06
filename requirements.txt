@@ -1,0 +1,35 @@
+# ==============================================================================
+# Full Environment Requirements (Verification + GEE Export + GPU Retraining)
+# For lightweight CPU-only verification, tables, figures, and tests, use:
+#   pip install -r requirements-verify.txt
+# ==============================================================================
+
+# --- Core Scientific, Plotting & Verification ---
+numpy>=1.26.4,<3.0
+scipy>=1.11.3
+pandas>=2.2.2
+scikit-learn>=1.4.2
+scikit-image>=0.22.0
+matplotlib>=3.8.4
+Pillow>=10.0.0
+PyYAML>=6.0
+tqdm>=4.66.4
+pytest>=8.2.0
+
+# --- Geospatial & Google Earth Engine Data Pipeline ---
+geopandas>=0.14.4
+pyogrio>=0.7.0
+shapely>=2.0.4
+pyproj>=3.6.1
+rasterio>=1.3.10
+earthengine-api>=0.1.390
+
+# --- Deep Learning & Foundation Models (GPU Retraining) ---
+torch>=2.1.2
+torchvision>=0.16.2
+transformers>=4.40.0
+peft>=0.10.0
+huggingface-hub>=0.22.2
+segmentation-models-pytorch==0.3.3
+# Note: On Google Colab runtimes, also upgrade torchao>=0.10.0 (handled in notebooks/colab_runner.ipynb)
+# to avoid transitive peft/transformers import mismatches with Colab's preinstalled torchao wheel.

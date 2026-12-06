@@ -1,0 +1,15 @@
+defaults:
+  - base
+
+model:
+  name: "dinov2"
+  variant: "dinov2_lora"
+  backbone: "facebook/dinov2-base"
+  revision: "f9e44c814b77203eaa57a6bdbbd535f21ede1415"
+  input_bands: "rgb"
+  lora_rank: 8
+  resize_strategy: "pad_252"
+
+adaptation:
+  protocol: "A"
+  probe_only: false

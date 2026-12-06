@@ -1,0 +1,734 @@
+\documentclass[journal,twoside]{IEEEtran}
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{stfloats}
+\usepackage{placeins}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\raggedbottom
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{14pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\renewcommand{\footnoterule}{\kern-3pt\hrule width 0.45\columnwidth\kern 2.6pt}
+\renewcommand{\dbltopfraction}{0.88}
+\renewcommand{\dblfloatpagefraction}{0.80}
+\renewcommand{\textfraction}{0.12}
+\setlength{\dbltextfloatsep}{8.5pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{6.5pt plus 2pt minus 2pt}
+\graphicspath{{figures/}{../figures/}}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Mapping Desert Solar Farms with Sentinel-2: Radiometric Shift, False Alarms, and Foundation-Model Adaptation},
+  pdfauthor={Junaid Ahmed}
+}
+
+\begin{document}
+
+\title{Mapping Desert Solar Farms with Sentinel-2: Radiometric Shift, False Alarms, and Foundation-Model Adaptation}
+
+\author{Junaid~Ahmed%
+\thanks{J.~Ahmed is an independent researcher (e-mail: \href{mailto:junaiddbz01@gmail.com}{junaiddbz01@gmail.com}). Code, SHA-256 locks, and all experiment JSON logs are publicly available at \url{https://github.com/junaiddbz/desert-solar-mapping} (MIT License); raw Sentinel-2 chips and prediction archives are archived on Zenodo (\href{https://doi.org/10.5281/zenodo.24894723}{doi:10.5281/zenodo.24894723}).}}
+
+\markboth{Preprint --- Mapping Desert Solar Farms with Sentinel-2}%
+{Ahmed: Mapping Desert Solar Farms with Sentinel-2}
+
+\maketitle
+
+\begin{abstract}
+Automated solar photovoltaic (PV) mapping across hyper-arid deserts faces severe radiometric shift, bright mineral false alarms, and confounding evaluation protocols. We audit these failure modes on a country-isolated 1,629-chip Sentinel-2 L2A benchmark spanning temperate pretraining, Gulf adaptation (5--113 sites), darker semi-arid Morocco validation, and held-out Egypt and Algeria testing with 210 stratified desert controls. Three core findings emerge. First, across three temperate ResNet-50 U-Net seeds, zero-shot desert transfer drops 23 percentage points (pp) to 0.52 intersection-over-union (IoU). Zero-step target Welford alignment is seed-sensitive (0.57 IoU), whereas unsupervised AdaBN and TENT reliably recover 0.73 IoU and improve threshold-free ranking (0.84 all-chip average precision, All-AP), yet at the default 0.50 cutoff inflate desert false alarms roughly fourfold (9\%--10\% under target Welford). Second, without temperate source weights, DINOv2-LoRA shows no detectable IoU gap relative to scratch U-Nets at 113 sites (0.61 vs.\ 0.62) while cutting 20-site desert false alarms nearly five- to eightfold (2.8\%--4.5\% vs.\ 21.5\%). Its fixed-0.50 lead over single-date Prithvi-100M ($+21$\,pp) narrows on positive-chip AP ($+5$\,pp) because 57\% of Prithvi foreground probabilities fall below 0.50, explaining part of the gap. Third, evaluation hygiene governs rankings: darker Morocco validation inflates false alarms under checkpoint selection, preliminary Gulf cross-validation toward conservative fine-tuning ($1{\times}10^{-4}$) may mitigate worst-case seed drift without eliminating cross-seed variance, and an exploratory 73-chip six-country desert check is directionally consistent with these trends.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Remote sensing, photovoltaic solar mapping, Sentinel-2, domain shift, BatchNorm adaptation, LoRA, DINOv2, Prithvi-100M, desert false-alarm audit.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\label{sec:intro}
+
+Utility-scale solar photovoltaic (PV) deployment is expanding rapidly across the Middle East and North Africa (MENA), motivating automated satellite inventories \cite{kruitwagen2021global,dunnett2020harmonised,yang2024glosofarid}. Convolutional segmenters achieve high intersection-over-union (IoU) within temperate training domains \cite{yu2018deepsolar,malof2016deep}, yet direct deployment over hyper-arid deserts encounters severe radiometric shift \cite{tuia2016domain}: bright quartz sand, limestone hamada, and evaporitic sabkha crusts reflect far more visible and short-wave infrared (SWIR) energy than temperate soils.
+
+In parallel, generalist self-supervised vision foundation models such as DINOv2 \cite{oquab2023dinov2} and geospatial masked autoencoders such as Prithvi-100M \cite{jakubik2023foundation} (and its Prithvi-EO-2.0 successor \cite{szwarcman2024prithvi}) are increasingly adapted to Earth observation (EO) via Low-Rank Adaptation (LoRA) \cite{hu2022lora,martiescofet2025peft}. However, empirical remote-sensing comparisons are easily distorted when label curation artifacts, unsupervised BatchNorm adaptation shortcuts \cite{li2018adaptive,wang2021tent}, or mismatched validation geographies, source pretraining availability, and learning-rate schedules confound model rankings \cite{marsocci2024pangaea}.
+
+We disentangle these factors on a frozen, strictly country-isolated 1,629-chip Sentinel-2 L2A benchmark spanning 21 countries and six desert background strata (210 zero-panel controls). Specifically, we evaluate four explicit hypotheses:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{H1 (Radiometric Shift):} Zero-shot transfer of a temperate-trained ResNet-50 U-Net to held-out desert imagery degrades test IoU by at least 15\,pp relative to temperate validation.
+    \item \textbf{H2 (LoRA vs.\ Frozen Probing):} LoRA outperforms frozen convolutional probing at low and medium target budgets ($\le 20$ sites), with the gap narrowing at 113 sites.
+    \item \textbf{H3 (Prithvi Spectral Bands, Exploratory):} Under matched target Welford standardization, single-date ($T{=}1$) 6-band Prithvi-100M measurably improves test IoU or pixel average precision over RGB-masked Prithvi.
+    \item \textbf{H4 (Non-Neural Spectral Floor):} Classical spectral-index rules or target-trained pixel Random Forests exceed 0.30 held-out desert IoU.
+\end{itemize}
+
+Three central findings emerge from this audit (detailed quantitatively in Section~\ref{sec:results}). First, across multiple temperate initializations, zero-step target Welford standardization alone is seed-sensitive, while unsupervised BatchNorm and entropy adaptation (AdaBN and TENT) reliably recover overlap and threshold-free ranking at the cost of a multi-fold jump in desert false alarms at the default 0.50 operating point. Default-LR ($3{\times}10^{-4}$) fine-tuning can destabilize warm-started U-Nets on individual seeds and constant-LR schedules, whereas preliminary country-disjoint Gulf cross-validation toward a conservative learning rate ($1{\times}10^{-4}$) may mitigate worst-case seed drift and achieves comparable overlap to unsupervised adaptation with low desert false alarms once $\ge 20$ target sites are labeled.
+
+Second, when temperate PV source weights are unavailable, DINOv2-LoRA's clearest operational advantage over a from-scratch U-Net is not higher full-budget pixel overlap, but far fewer desert false alarms at low-to-moderate label budgets. Moreover, DINOv2-LoRA's large fixed-0.50 IoU lead over static ($T{=}1$) Prithvi-100M narrows substantially under threshold-free positive-chip average precision, showing that operating-point under-prediction accounts for a sizable share---though not all---of the fixed-threshold deficit.
+
+Third, validation geography, stopping rules, and external normalization choices strongly govern rankings. Radiometrically darker semi-arid Morocco validation shows no detectable rank correlation across 10-seed ensembles and inflates desert false alarms under checkpoint selection (while affecting IoU inconsistently across model families), motivating fixed-final-epoch primary evaluation alongside secondary Morocco-selected references; learning-rate schedules, uncalibrated BatchNorm freezing, and external normalization controls further shape out-of-region transfer across six additional arid countries (Appendix~\ref{app:external}).
+
+\section{Related Work}
+\label{sec:related}
+
+\textbf{Overhead PV Mapping and Cross-Region Generalization.} Large-scale solar inventories commonly pair convolutional segmenters---most often ResNet-50 U-Nets \cite{ronneberger2015u,he2016deep}---with aerial or Sentinel-2 imagery across regional and national footprints \cite{malof2016deep,yu2018deepsolar,dunnett2020harmonised,kruitwagen2021global,plakman2022solar,dui2023automatic,zhang2023mapping,feng2024national,yang2024glosofarid}. Multi-region audits, however, show that detectors trained on temperate or single-provider imagery lose reliability across new geographies, resolutions, and land covers \cite{kasmi2023crowdsourced,garcia2024generalized,kasmi2025spacescale}. Moving from humid temperate terrain into hyper-arid deserts compounds this shift: bright sand, hamada, and sabkha introduce multi-sigma visible and SWIR reflectance offsets \cite{tuia2016domain}, yet prior PV benchmarks rarely combine cross-biome transfer with stratified zero-panel false-alarm audits.
+
+\textbf{Unsupervised Test-Time Adaptation Under Background-Heavy Shift.} When target labels are absent, Adaptive Batch Normalization (AdaBN) \cite{li2018adaptive} recalculates BatchNorm running moments on target data, while TENT \cite{wang2021tent} further updates BatchNorm affine weights via entropy minimization. Open-world studies show that both methods can destabilize under heavy class imbalance, correlated streams, or non-target backgrounds, motivating filtered and sharpness-aware variants such as EATA \cite{niu2022eata} and SAR \cite{niu2023sar}. Desert PV mapping is an extreme background-heavy regime---more than 99\% of regional area contains no panels---where re-centering BatchNorm statistics or sharpening predictions over barren terrain can boost recall while silently inflating false-positive area.
+
+\textbf{Discriminative ViTs vs.\ Geospatial MAE Foundation Models.} Vision Transformers (ViTs) \cite{dosovitskiy2020image} adapted with LoRA \cite{hu2022lora,zhong2024convlora} provide a lightweight alternative to full convolutional neural network (CNN) retraining, spanning generalist self-supervised models such as DINOv2 \cite{oquab2023dinov2} and geospatial masked autoencoders (MAE) \cite{he2022mae} such as Prithvi-100M \cite{jakubik2023foundation,szwarcman2024prithvi}, SatMAE \cite{cong2022satmae}, Clay \cite{clay2024foundation}, and DOFA \cite{xiong2024dofa}. Whereas discriminative self-distillation (DINOv2) encourages linearly separable foreground semantics, pixel-reconstruction MAE pretraining (Prithvi-100M) targets multi-temporal spectral reconstruction and can require stronger adaptation or threshold recalibration for static ($T{=}1$) dense segmentation \cite{marsocci2024pangaea,martiescofet2025peft}. Plain single-scale stride-14/16 ViT decoders also lack the high-resolution skip connections of U-Nets or multi-scale heads \cite{ranftl2021dpt}, hindering small-array delineation. We complement existing EO foundation benchmarks by auditing static composites, stratified desert false alarms, warm-started CNNs, probability calibration, and unsupervised adaptation under unified cluster-robust statistics.
+
+\section{Dataset, Radiometric Shift, and Protocol}
+\label{sec:data_method}
+
+\subsection{Country-Isolated Split, Test Curation, and Site Accounting}
+We construct 256$\times$256 annual median composites from 2022 harmonized Sentinel-2 L2A surface reflectance at 10\,m ground sampling distance across six bands (B2, B3, B4, B8A, B11, and B12). Selecting 20\,m narrow near-infrared (NIR, B8A) over 10\,m B8 matches Prithvi-100M's 6-band Harmonized Landsat and Sentinel-2 (HLS) input specification, with 20\,m bands bilinearly resampled per scene before compositing. Composites are paired with ground-truth PV polygons from Kruitwagen et al.~\cite{kruitwagen2021global} (predominantly 2016--2018; dated test installations through July 2018), yielding 1,629 SHA-256-locked chips (Table~\ref{tab:dataset_splits}). Using Google Earth Engine's (GEE) harmonized 2022 Sentinel-2 L2A collection ensures full global operational coverage while harmonizing the January 2022 ESA Processing Baseline 04.00 reflectance-offset shift back to the pre-2022 scale. In GEE, up to 25 scenes per site with under 30\% cloud cover are masked pixelwise using the Scene Classification Layer---explicitly retaining bare soil (class 5) so bright desert surfaces are not discarded as clouds---and chips with under 80\% valid pixels are dropped.
+
+Countries are strictly disjoint across all four splits (Table~\ref{tab:dataset_splits}). Multi-chip installations contributing both positive chips and nearby background chips cause unique site totals to be smaller than the sum of positive and negative site counts:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{Temperate Source (847 chips):} Ten non-MENA countries (482 unique sites), split 80/20 on a site-disjoint basis (657--687 training and 160--190 validation chips across the three source seeds).
+    \item \textbf{MENA Adaptation (267 chips):} 120 unique sites (113 positive) across eight Gulf and North African countries led by Jordan (179 chips) and the UAE (49 chips). Nested budgets sample 5 sites (9 chips), 20 sites (36--51 chips), and all 113 sites (267 chips).
+    \item \textbf{Morocco Validation (259 chips):} 44 Moroccan sites used for checkpointing and threshold tuning. Because 40 of 44 sites carry confidence-B labels dominated by large facilities (up to 391\,ha), median panel pixel prevalence is 4.6$\times$ higher than on the test split and 5.6$\times$ higher than on MENA training.
+    \item \textbf{Held-Out Test (256 chips):} 46 positive chips spanning 39 curated sites in Algeria and Egypt (33 spatial clusters under 2.5\,km; 1,277.7\,ha ground-truth PV) paired with 210 zero-panel controls (60 site-adjacent controls across 12 anchors plus 150 pure negatives over 5\,km from any known array across five desert strata). Pooled test IoU evaluates the 46 positive chips, with all-256-chip overlap and average precision reported alongside.
+\end{itemize}
+
+\textbf{Test Curation and Regional Composition.} Before freezing the manifest, we screened the 54 initial test polygons under four deterministic rules: deduplicating six co-located Siwa polygons into one site, removing one non-PV wetland and one incomplete post-2018 parcel, and retaining 39 arrays covering at least 0.1\% of a chip (65 pixels) while routing 12 sub-threshold anchors to the 60 adjacent buffer controls. Re-scoring 12 archived checkpoints on the uncurated 54-polygon masks lowers pooled IoU by 5--18\,pp while preserving overall rank order (Spearman $\rho{=}0.909$; 113-site $\rho{=}1.000$; Appendix~\ref{app:audits}).
+
+Algeria accounts for 96.8\% of held-out PV area (1,236\,ha across 30 utility sites, median 22.1\,ha), while Egypt contributes four utility desert arrays (2.4\% of area) and five small confidence-B plots under 3.5\,ha (0.8\% of area). Because inventory polygons precede the 2022 imagery by 4--6 years, we visually screened all 150 pure-negative tiles and all 60 blinded adjacent-control chips against 2022 composites (Appendix~\ref{app:audits}). Without altering the locked manifest, post-freeze adjudication defines primary clean controls ($n{=}209$, excluding one expanded Siwa buffer tile) and strict clean controls ($n{=}208$, also excluding one ambiguous Suez compound).
+
+To test generalization beyond Egypt and Algeria, we also assembled an exploratory 73-chip external desert partition (Appendix~\ref{app:external}) spanning 15 ML-derived TZ-SAM complexes \cite{tzsam2024} and 35 valid background controls across six countries (Israel, Mauritania, Namibia, Oman, Peru, and Tunisia). Every external complex lies at least 58.9\,km from all benchmark polygons, making the partition spatially disjoint rather than strictly country-held-out (Oman and Tunisia also appear in MENA training). Because one Oman site (8 chips, 32.5\% of external pixel mass) consists of enclosed solar-thermal glasshouses rather than open-rack PV, external summaries report the 14 open-rack complexes separately.
+
+\begin{table*}[t]
+\centering
+\caption{Frozen 1,629-Chip Country-Isolated Partition and Stratified Desert Controls (SHA-256 ee8a3c5d...)}
+\label{tab:dataset_splits}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llccccl}
+\toprule
+\textbf{Split} & \textbf{Regions / Strata} & \textbf{Total} & \textbf{Pos.} & \textbf{Neg.} & \textbf{Sites (Pos / Overlap)} & \textbf{Role in Protocol} \\
+\midrule
+Source & 10 Non-MENA countries (AU, CL, DE, ES, FR, IN, IT, JP, US, ZA) & 847 & 598 & 249 & 482 (464 / 91) & Source U-Net pretraining (80/20 site-disjoint; 687/160 at $s{=}42$) \\
+Train & JO (179), AE (49), SA (18), TN (8), KW (5), QA (4), BH (3), OM (1) & 267 & 173 & 94 & 120 (113 / 31) & Nested $\{5,20,113\}$-site sweeps; unlabeled AdaBN/TENT pool \\
+Val & Morocco (MA; 40/44 conf=B) & 259 & 168 & 91 & 44 (42 / 37) & Validation checkpointing (MA-Val) and threshold tuning \\
+Test & Egypt (9 pos / 130 neg) + Algeria (37 pos / 80 neg) & 256 & 46 & 210 & 196 (39 / 5) & Evaluation (33 clusters $<$2.5\,km; 1,277.68\,ha; 210 controls) \\
+\midrule
+\textbf{Total} & \textbf{21 Countries (644 negative / 985 positive chips)} & \textbf{1,629} & \textbf{985} & \textbf{644} & \textbf{842 (658 / 164)} & \textbf{SHA-256 locked manifest + Welford stats} \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright Zero-panel test controls ($n{=}210$, 162 spatial clusters, 6.5536\,km$^2$/tile): quartz sand dunes (32: 16 EG, 16 DZ), rocky hamada (32: 16 EG, 16 DZ), salt flats / sabkha (30: 16 EG, 14 DZ), desert agriculture (28: 14 EG, 14 DZ), arid settlements and roads (28: 14 EG, 14 DZ), and site-adjacent hard negatives (60 across 12 anchors: 54 EG from 7 anchors, 6 DZ from 5 anchors). Polygon confidence tiers (conf=A/B/C) follow Kruitwagen et al.~\cite{kruitwagen2021global}.}
+\end{table*}
+
+\subsection{Radiometric Shift and Morocco Validation Diagnosis}
+Channel-wise Welford moments \cite{welford1962note} reveal large positive reflectance shifts from temperate source training to MENA desert training across all six bands ($+2.2\sigma$ to $+4.1\sigma$; Fig.~\ref{fig:contrast_inversion}a). Blue reflectance (B2) triples from 0.060 to 0.180, Red (B4) rises from 0.102 to 0.347, and SWIR-2 (B12) climbs from 0.175 to 0.428. Semi-arid Moroccan validation imagery, however, is substantially darker across every band (means 0.109--0.331) than either Gulf training (0.180--0.487) or Egypt/Algeria testing (0.170--0.585), even though raster audits confirm intact 20\,m spatial variance across all 259 validation chips.
+
+Standardizing darker Moroccan scenes with Gulf target moments shifts their inputs by $-1.5\sigma$ to $-2.5\sigma$, collapsing zero-step validation IoU to 0.009. Consequently, Morocco validation shows no detectable rank correlation across the seven 10-seed ensembles ($\rho{=}{-}0.071, n{=}7, p{=}0.91$) and inflates desert false alarms on most schedules under checkpoint selection (e.g., 23.65\% vs.\ 3.02\% on 5-site Frozen-BN and 11.43\% vs.\ 5.87\% on 30-ep Source-FT across all 210 controls in Table~\ref{tab:extended_controls}, and on 6 of 7 ten-seed ensembles in Table~\ref{tab:ten_seed_summary})---degrading IoU on DINOv2 and Target U-Net while acting as accidental early stopping on drifting Source-FT schedules. On the held-out Sahara test set, global target Welford alignment recovers substantial overlap on individual source checkpoints (Fig.~\ref{fig:contrast_inversion}b), whereas zeroing the Blue channel collapses predictions completely (0.000 IoU), confirming strong blue-band dependence.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.88\textwidth]{fig6_radiometric_shift_v2.png}
+\caption{Observed cross-biome radiometric shift and zero-label utility recovery. (a) Welford reflectance mean $\pm 1$\,SD across 687 temperate source-train vs.\ 267 MENA-train chips ($+2.2\sigma$ to $+4.1\sigma$ shifts across B2--B12). (b) Regional Fixed-Final pooled IoU (seed=42 source bars; 3-seed pooled Sahara means for SrcW, TgtW, SrcW+AdaBN/TENT, and TgtW+AdaBN/TENT shown in inset) across Algeria (30 utility sites, 96.8\% GT area) and Egypt utility arrays (4 conf=A/C sites, descriptive only) comparing zero-step normalization and source-Welford AdaBN/TENT against the 113-site Source-FT 6B ($3{\times}10^{-4}$, $s{=}42$, 3s) supervised reference (full 113-site cross-architecture comparisons including source-paired CV $1{\times}10^{-4}$ appear in Appendix Fig.~\ref{fig:generalization_gap} and Table~\ref{tab:mechanisms_regional}).}
+\label{fig:contrast_inversion}
+\end{figure*}
+
+\subsection{Architectures and Statistical Evaluation Protocol}
+\textbf{Training Setup and Architecture Details.} All neural segmenters optimize an equal-weighted Soft-Dice plus binary cross-entropy loss \cite{milletari2016vnet} (batch-aggregated in FP32 to stabilize empty negative chips) using AdamW \cite{loshchilov2019decoupled} (default learning rate $3{\times}10^{-4}$, weight decay $10^{-4}$, batch size 16) with random flips and $90^\circ$ rotations. Unless noted, every model shares target Welford standardization computed over all 267 unlabeled MENA training chips (Table~\ref{tab:architectures}). Default schedules use constant LR for 30-epoch pretrained ViT adapters and cosine decay for 50-epoch full-backbone U-Nets, supplemented by epoch-matched 50- and 80-epoch 10-seed controls (Appendix~\ref{app:ten_seed_summary}).
+
+DINOv2 receives Welford-standardized linear Sentinel-2 RGB resized to $252{\times}252$ ($18{\times}18$ tokens) and upsampled back to $256{\times}256$; Prithvi-100M interpolates positional embeddings to $16{\times}16$ ($256{\times}256$), zeroing masked bands and their input projection weights after standardization for RGB and 4-band No-SWIR ablations. Both ViTs decode single-scale stride-14/16 final-layer tokens through a 3-layer convolutional head ($768{\to}256{\to}64{\to}1$) rather than a multi-scale pyramid decoder \cite{ranftl2021dpt}, with LoRA ($r{=}8, \alpha{=}16$, dropout 0.1) applied to query/value projections (\texttt{q, v}) in DINOv2 and fused query/key/value projections (\texttt{qkv}) in Prithvi-100M (identical 0.295M adapter parameter count). Six-channel ResNet-50 U-Nets initialize input convolutions by repeating 3-channel ImageNet weights scaled by 0.5.
+
+\textbf{Source Initialization, Checkpoint Rule, and Primary Cohort.} To separate initialization variance from transfer mechanisms, our core temperate Source U-Net 6B models, zero-step and AdaBN/TENT evaluations, and Gulf cross-validation (CV) source-paired Source-FT runs span three independent temperate source seeds ($\{42, 7, 2024\}$, paired one-to-one during fine-tuning). Earlier diagnostic ablations (RGB U-Nets, frozen-BN variants, exploratory $5{\times}10^{-5}$ sweeps, low-shot controls, and warm-started DINOv2) branch from seed 42 (Appendix~\ref{app:ablations}). Because Morocco validation suffers from a $-1.5\sigma$ to $-2.5\sigma$ radiometric mismatch that inflates desert false alarms, we adopted fixed-final-epoch evaluation as the primary diagnostic protocol while retaining Morocco-selected checkpoints alongside it in Appendices~\ref{app:ablations} and~\ref{app:ten_seed_summary} for transparency. All mechanism isolations, replications, and external evaluations run inside one unified FP32 evaluator agreeing within 0.0003 IoU of native mixed-precision logs. For 113-site scratch DINOv2-LoRA, we anchor primary contrasts on the three-seed FP32 checkpoint cohort (0.614 IoU) rather than pooling runs that share seeds, while archiving the original 3-seed cohort (0.639) and 6-run replicate mean (0.627) in Table~\ref{tab:master_results}.
+
+\textbf{Cluster-Robust Inference and False-Alarm Metrics.} Because Algeria supplies nearly 97\% of test PV area, we pair area-weighted pooled IoU with equal-weight 33-cluster mean IoU, unweighted 39-site mean IoU (SiteMn), threshold-free pixel average precision (Pos-AP), and regional breakdowns across Algeria, Egypt utility arrays, and small Egyptian plots. Multi-seed contrasts use a two-level percentile hierarchical bootstrap ($B{=}2{,}000$; 33 spatial clusters outer $\times$ $N$ seeds inner; Phipson--Smyth floor 0.001 \cite{phipson2010permutation}) with Holm multiplicity correction \cite{holm1979simple}, while single-run site-level uncertainty bands (Fig.~\ref{fig:scaling_curves}) use bias-corrected and accelerated (BCa) bootstrap intervals \cite{efron1987better,efron1994introduction}. With three seeds, near-floor $p$-values reflect strong spatial sign consistency rather than low seed variance, so Table~\ref{tab:paired_tests} pairs bootstrap intervals with cluster win/loss/tie counts, median cluster shifts, Wilcoxon $p_W$, minimum detectable effects (MDE$_{80\%}$), and threshold-free Pos-AP contrasts. Intervals spanning zero indicate no detectable difference rather than formal equivalence. Zero-panel control audits report chip-level false-positive rates at a $\ge 5$-pixel floor (FPR@5, $\ge 500$\,m$^2$), 162-cluster confidence intervals, clean-control and pure-barren subsets, chip-level Top5 ROC-AUC (scoring each chip by the mean of its five highest predicted pixel probabilities), and areal false-positive density.
+
+\begin{table*}[t]
+\centering
+\caption{Model Specifications, Trainable Parameter Budgets, and Schedule Configurations}
+\label{tab:architectures}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllcl}
+\toprule
+\textbf{Model Family} & \textbf{Backbone / Init} & \textbf{Inputs / Norm} & \textbf{Adaptation / Head} & \textbf{Trainable / Total} & \textbf{Schedule (Epochs, LR, Opt)} \\
+\midrule
+DINOv2-LoRA & ViT-B/14 (RGB) & Linear RGB $252{\times}252$, target Welford & LoRA ($r{=}8,\alpha{=}16$) q,v + 3-layer Conv & 2.21M / 88.8M (2.5\%) & 30/50/80\,ep const (50\,ep cos), $3{\times}10^{-4}$ ($5{\times}10^{-5}$ expl.) \\
+DINOv2 Probe / Full-FT & ViT-B/14 (RGB) & Linear RGB $252{\times}252$, target Welford & Frozen + Conv / Unfrozen ViT-B/14 & 1.92M (2.2\%) / 88.5M (100\%) & 30\,ep const, $3{\times}10^{-4}$ / $10^{-3}$ (Full-FT $5{\times}10^{-5}$) \\
+Prithvi-100M LoRA & Prithvi-100M ($T{=}1$) & 6B, 4B (No-SWIR), or RGB $256{\times}256$; Welf / HLS & LoRA ($r{=}8,\alpha{=}16$) qkv + 3-layer Conv & 2.21M / 88.6M (2.5\%) & 30\,ep const, AdamW $3{\times}10^{-4}$ \\
+Prithvi-100M ConvProbe & Prithvi-100M ($T{=}1$) & 6B $256{\times}256$, target Welford & Frozen + 3-layer Conv & 1.92M / 88.4M (2.2\%) & 30\,ep const, AdamW $3{\times}10^{-4}$ / $10^{-3}$ \\
+Source / Target U-Net & ResNet-50 U-Net & 6B (repeat$\times 0.5$) or RGB $256{\times}256$ & Full supervised (source / ImageNet) & 32.5M (100\%) & Src 80\,ep cos (3 seeds); Tgt 50\,ep cos $3{\times}10^{-4}$ \\
+Source-FT U-Net & Warm-start ResNet-50 & 6B or RGB $256{\times}256$, target Welford & Full FT (plus Frozen-BN / AdaBN-Init) & 32.5M (100\%) & 30/50\,ep cos (50\,ep const), $3{\times}10^{-4}$, CV $10^{-4}$, or $5{\times}10^{-5}$ \\
+Non-Neural Baselines & RF ($n{=}30,d{=}10$) / Rule & 6B + spectral indices (raw / Welf / z) & Pixel RF / MA grid search & Non-neural / 0 params & Fit on 267 train / tuned on 259 MA val \\
+\bottomrule
+\end{tabular}}}
+\end{table*}
+
+\section{Experimental Results and False-Alarm Audits}
+\label{sec:results}
+
+\subsection{Zero-Label Recovery, Default-LR Weight Drift, and Core Scaling}
+Primary Sahara results are summarized in Tables~\ref{tab:master_results} and~\ref{tab:zero_train_tta} and plotted across site budgets in Fig.~\ref{fig:scaling_curves}. Both non-neural baselines fall well short of the 0.30 floor (rejecting H4): raw spectral-index thresholding collapses completely (0.001 IoU), and a target-trained pixel Random Forest reaches only 0.24 IoU while flagging nearly three-quarters of desert control tiles. By contrast, temperate Source U-Net 6B models achieve 0.75 mean validation IoU across three independent seeds, but direct zero-shot desert transfer under source standardization drops 23\,pp to 0.52 IoU (2.2\% false-alarm rate), confirming H1 on every seed.
+
+\textbf{Zero-Step Variance vs.\ Unsupervised TTA Precision Cost.} Simply swapping in unlabeled Gulf target Welford moments at inference time initially appeared promising on a single seed (0.67 IoU on seed 42), but multi-seed testing exposes high initialization variance: across all three temperate source seeds, zero-step alignment averages 0.57 $\pm$ 0.09 IoU ($p{=}0.70$ vs.\ source standardization; Table~\ref{tab:zero_train_tta}) because input re-centering leaves internal BatchNorm layers anchored to temperate activations. Re-estimating BatchNorm statistics (AdaBN) or minimizing prediction entropy (TENT) over the 267 unlabeled MENA training chips eliminates this variance and lifts three-seed IoU to 0.73 ($p_{\mathrm{H}}{\le}0.045$). Notably, threshold-free ranking also improves under AdaBN/TENT (256-chip All-AP climbs from 0.743 to 0.841--0.842 and chip-level Top5 ROC from 0.895 to 0.914--0.918; Table~\ref{tab:zero_train_tta}), showing that the sharp rise in fixed-0.50 false alarms---nearly fourfold relative to target Welford, to 9.1\%--9.8\% (81--97\,ha per seed across 210 controls, or 5.9--7.0\,ha/100\,km$^2$; 11.0\%--12.7\% under source Welford)---reflects an operating-point calibration shift rather than collapsed discriminability. In zero-label deployment, however, no target labels exist to recalibrate $\tau$ safely (Morocco-tuned thresholds fail, raising TgtW+AdaBN/TENT FPR@5 to 12.4\%--13.7\%), making out-of-the-box false alarms a real operational hazard. Per-chip z-scoring with AdaBN or TENT pushes false alarms above 50\%, even though darker Moroccan validation erroneously ranks it highest among zero-label controls.
+
+\textbf{Default-LR Instability vs.\ Exploratory Gulf CV Selection.} Fine-tuning warm-started weights at the default scratch learning rate ($3{\times}10^{-4}$) can destabilize transfer on individual seeds and schedules. Source-paired across all three temperate source seeds at 113 sites, default-LR Source-FT U-Net averages 0.68 $\pm$ 0.07 IoU (dipping to 0.61 on seed 7), while warm-started DINOv2-LoRA dips noticeably at 20 sites both in-region (Fig.~\ref{fig:scaling_curves}) and externally (Table~\ref{tab:external_eval}). Separating normalization from target supervision on zero-shot temperate DINOv2-LoRA ($s{=}42$, final epoch) clarifies its false-alarm drop: under source Welford standardization it incurs 25.7\% FPR@5 (25.8\% Clean-209, 0.72 IoU), swapping in unlabeled target Welford alone removes 72\% of those false alarms (7.1\% final; 2.4\% at best source-val with 0.73 IoU; Table~\ref{tab:master_results}), and subsequent 113-site Src$\to$Tgt fine-tuning lowers Fixed-Final Clean-209 FPR further to 2.6\% (3.0\% All-210) while retaining 0.70 IoU.
+
+To test conservative step sizes without touching the Sahara test set, we ran grouped 3-fold country-disjoint cross-validation inside the 267-chip MENA training pool on temperate seed 42 (holding out the UAE, remaining Gulf Cooperation Council [GCC]/Tunisia, and Jordan) under the pre-specified selection rule of maximum mean-fold Fixed-Final Pos-IoU (Table~\ref{tab:mechanisms_regional}, Panel~C). Default $3{\times}10^{-4}$ ranked worst (0.47 mean fold IoU, drifting sharply on UAE sites), and all three conservative step sizes improved, with $1{\times}10^{-4}$ edging out $2{\times}10^{-5}$ narrowly on mean fold IoU (0.518 vs.\ 0.514 against a 0.14 fold SD; $2{\times}10^{-5}$ had tighter SD and higher pooled IoU, and $1{\times}10^{-4}$ had the highest CV-fold FPR at 15.8\% vs.\ 11.0\% for $3{\times}10^{-4}$). Evaluated on held-out Egypt and Algeria across all three paired source seeds, CV-selected $1{\times}10^{-4}$ Source-FT reaches 0.73 IoU at 5 sites, 0.74 at 20 sites, and 0.72 at 113 sites---exceeding epoch-matched 50-ep $3{\times}10^{-4}$ by $+4.2$ and $+5.4$\,pp at 5 and 20 sites (winning all three seeds at 20 sites, though only $+2.0$--$3.1$\,pp above 30-ep $3{\times}10^{-4}$ with no formal 33-cluster IoU test). Relative to unsupervised AdaBN/TENT, CV $1{\times}10^{-4}$ achieves comparable overlap while cutting 20- and 113-site clean-control false alarms by 6.9--7.8\,pp down to 1.6\%--1.8\% ($p_{\mathrm{H}}{=}0.005$, 0.0\% on pure barren desert at 20 sites; Tables~\ref{tab:master_results} and~\ref{tab:mechanism_contrasts}). Relative to source-paired $3{\times}10^{-4}$ at 113 sites, however, evidence is more modest: the $+3.9$\,pp mean gain stems entirely from rescuing seed 7 ($+15.3$\,pp, cutting cross-seed SD from 0.067 to 0.043), whereas seed 42 trails by $-3.3$\,pp, seed 2024 ties ($-0.2$\,pp), and clean-control FPR shows no detectable change ($-0.64$\,pp, $p_{\mathrm{boot}}{=}0.254$; Table~\ref{tab:mechanism_contrasts}, Panel~C). At the minimal 5-site budget (9 chips), CV $1{\times}10^{-4}$ incurs higher mean false alarms (11.3\%) than seed-42 $3{\times}10^{-4}$ (4.8\%) because conservative updates preserve broader temperate recall on seeds 7 and 2024 (13.3\% and 16.7\% vs.\ 3.8\% on seed 42) under sparse negative supervision, a spillover that 20 labeled sites eliminate. Together with an exploratory $5{\times}10^{-5}$ sweep at 20 sites (0.79 IoU for Source-FT, $+10.5$\,pp, $p_{\mathrm{H}}{=}0.007$; 0.71 for warm-started DINOv2-LoRA; Table~\ref{tab:mechanism_contrasts}), these results motivate conservative fine-tuning rates as a promising drift-mitigation hypothesis warranting multi-seed CV validation.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.67\textwidth]{fig1_scaling_curves.png}
+\caption{Sample-efficiency scaling curves under Fixed-Final primary evaluation across 5, 20, and 113 (All) labeled MENA sites (95\% BCa mean bands on scratch DINOv2-LoRA [primary FP32 $N{=}3$ at 113 sites], Prithvi-6B LoRA, and Target U-Net), including 3-seed source-paired CV-selected $1{\times}10^{-4}$ Source-FT U-Net (0.727 / 0.741 / 0.722), default $3{\times}10^{-4}$ Source-FT U-Net (50\,ep, $s{=}42$, 3s), DINOv2-LoRA Src$\to$Tgt (30\,ep, 3s), 10-seed 20-site DINOv2 means (0.590 / 0.639), and 3-seed zero-shot Source U-Net reference lines (Src-Welf 0.520; 0-step Tgt-Welf 0.571).}
+\label{fig:scaling_curves}
+\end{figure*}
+
+\textbf{Zero-Source Scaling (Default LR).} Without temperate source weights, DINOv2-LoRA substantially outperforms from-scratch Target U-Net at 5 sites (0.49 vs.\ 0.24 IoU; 18.6\% vs.\ 71.8\% false alarms), largely because nine training chips underpower full U-Net optimization. By 20 sites, pooled IoU converges (0.56 vs.\ 0.57), yet DINOv2-LoRA cuts desert false alarms nearly ninefold (2.7\% vs.\ 24.1\%). Across ten seeds at 20 sites, this precision advantage remains robust across four training schedules, lowering false alarms nearly five- to eightfold (2.8\%--4.5\% vs.\ 21.5\%; paired 50-epoch Wilcoxon $p_{\mathrm{H}}{=}0.022$ and 80-epoch unadjusted $p_W{=}0.002$; Table~\ref{tab:ten_seed_summary}). At 113 sites, primary FP32 DINOv2-LoRA and primary archive Target U-Net show no detectable difference in pooled IoU (0.61 vs.\ 0.62, $p_{\mathrm{cl}}{=}0.79$; Table~\ref{tab:paired_tests}), while DINOv2-LoRA records fewer clean-control false alarms (1.0\% vs.\ 3.3\%, $p_{\mathrm{H}}{=}0.087$ in Table~\ref{tab:mechanism_contrasts}, Panel~B; Fig.~\ref{fig:false_alarm_audit}; Checkpointed FP32 Target U-Net reaches 0.63 IoU at 2.4\% Clean-209) and higher chip-level Top5 ROC-AUC (0.94 vs.\ 0.85; Table~\ref{tab:master_results}).
+
+\begin{table*}[t]
+\centering
+\caption{Primary Protocol-Matched Sahara Benchmark Under Fixed-Final Evaluation (Mean $\pm$ SD, ddof=1)}
+\label{tab:master_results}
+{\footnotesize\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{0.95}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Model \& Variant} & \textbf{Budget} & \textbf{Pos-IoU $\pm$ SD} & \textbf{SiteMn} & \textbf{Pos-AP} & \textbf{FPR@5 [k/n]} & \textbf{Top5 ROC} \\
+\midrule
+\multicolumn{7}{l}{\emph{Epoch-Free Baselines (Direct Evaluation; No Target-Epoch Selection)}} \\
+\midrule
+Spectral Threshold (raw) & 0 sites & 0.0010 $\pm$ --- & 0.001 & --- & 21.43\% [45/210] & --- \\
+Pixel Random Forest (raw) & 267 ch. & 0.2365 $\pm$ --- & 0.308 & 0.333 & 72.86\% [153/210] & 0.816 \\
+\textbf{Source U-Net 6B} (Src-Welf, 3 seeds) & 0 sites & 0.5201 $\pm$ 0.0085 & 0.399 & 0.725 & 2.22\% [14/630] & 0.844 \\
+\midrule
+\multicolumn{7}{l}{\emph{Warm-Started \& Scratch U-Nets (ResNet-50 6B, 50\,ep Cosine, 3 Seeds)}} \\
+\midrule
+\textbf{Source-FT U-Net 6B} (CV $10^{-4}$, src-paired) & 5 sites & 0.7268 $\pm$ 0.0407 & \textbf{0.591} & 0.884 & 11.27\% [71/630] & 0.917 \\
+\textbf{Source-FT U-Net 6B} (CV $10^{-4}$, src-paired) & 20 sites & \textbf{0.7409 $\pm$ 0.0199} & 0.564 & \textbf{0.911} & 1.75\% [11/630] & 0.929 \\
+\textbf{Source-FT U-Net 6B} (CV $10^{-4}$, src-paired) & All (113) & 0.7216 $\pm$ 0.0433 & 0.579 & 0.886 & 1.59\% [10/630] & 0.913 \\
+Source-FT U-Net 6B ($3{\times}10^{-4}$, src-paired) & All (113) & 0.6822 $\pm$ 0.0673 & 0.525 & 0.867 & 2.22\% [14/630] & 0.932 \\
+Source-FT U-Net 6B ($3{\times}10^{-4}$, $s{=}42$ init) & 5 sites & 0.6847 $\pm$ 0.0094 & 0.540 & 0.845 & 4.76\% [30/630] & 0.892 \\
+Source-FT U-Net 6B ($3{\times}10^{-4}$, $s{=}42$ init) & 20 sites & 0.6871 $\pm$ 0.0177 & 0.491 & 0.885 & 1.90\% [12/630] & 0.897 \\
+Source-FT U-Net 6B ($3{\times}10^{-4}$, $s{=}42$ init) & All (113) & 0.6885 $\pm$ 0.0487 & 0.538 & 0.864 & 1.90\% [12/630] & 0.876 \\
+\textbf{Target U-Net 6B} (ImageNet init) & 5 sites & 0.2419 $\pm$ 0.0509 & 0.186 & 0.400 & 71.75\% [452/630] & 0.711 \\
+\textbf{Target U-Net 6B} (ImageNet init) & 20 sites & 0.5713 $\pm$ 0.0588 & 0.391 & 0.765 & 24.13\% [152/630] & 0.831 \\
+\textbf{Target U-Net 6B} (ImageNet init) & All (113) & 0.6228 $\pm$ 0.0219 & 0.475 & 0.803 & 3.33\% [21/630] & 0.851 \\
+\midrule
+\multicolumn{7}{l}{\emph{Foundation-Model Adapters \& Frozen Probes (30\,ep AdamW $3{\times}10^{-4}$, 3 Seeds)}} \\
+\midrule
+\textbf{DINOv2 (RGB) + LoRA} (Scratch) & 5 sites & 0.4871 $\pm$ 0.0602 & 0.345 & 0.800 & 18.57\% [117/630] & 0.874 \\
+\textbf{DINOv2 (RGB) + LoRA} (Scratch) & 20 sites & 0.5610 $\pm$ 0.0489 & 0.394 & 0.824 & 2.70\% [17/630] & 0.917 \\
+\textbf{DINOv2 (RGB) + LoRA} (Scratch, FP32 primary) & All (113) & 0.6142 $\pm$ 0.0498 & 0.458 & 0.777 & 1.43\% [9/630] & 0.941 \\
+DINOv2-LoRA Src (687 src, Src-Welf, $s{=}42$) & 0 sites & \textit{0.7184} $\pm$ --- & 0.527 & 0.867 & 25.71\% [54/210] & 0.870 \\
+DINOv2-LoRA Src (687 src, Tgt-Welf, $s{=}42$) & 0 sites & \textit{0.7282} $\pm$ --- & 0.559 & 0.889 & 7.14\% [15/210] & 0.946 \\
+DINOv2-LoRA Src$\to$Tgt & 5 sites & 0.7021 $\pm$ 0.0360 & 0.547 & 0.840 & 4.76\% [30/630] & 0.938 \\
+DINOv2-LoRA Src$\to$Tgt & 20 sites & 0.6252 $\pm$ 0.0894 & 0.489 & 0.841 & 3.17\% [20/630] & \textbf{0.958} \\
+DINOv2-LoRA Src$\to$Tgt & All (113) & 0.7045 $\pm$ 0.0186 & 0.575 & 0.848 & 3.02\% [19/630] & 0.932 \\
+DINOv2 + ConvProbe & 5 sites & 0.2757 $\pm$ 0.1261 & 0.228 & 0.800 & 62.22\% [392/630] & 0.870 \\
+DINOv2 + ConvProbe & 20 sites & 0.4839 $\pm$ 0.0596 & 0.345 & 0.782 & 22.22\% [140/630] & 0.876 \\
+DINOv2 + ConvProbe & All (113) & 0.5879 $\pm$ 0.0574 & 0.404 & 0.805 & \textbf{0.63\%} [4/630] & 0.938 \\
+\textbf{Prithvi-100M (6B) + LoRA} (Welford) & 5 sites & 0.1795 $\pm$ 0.0726 & 0.238 & 0.323 & 34.76\% [219/630] & 0.753 \\
+\textbf{Prithvi-100M (6B) + LoRA} (Welford) & 20 sites & 0.2960 $\pm$ 0.0628 & 0.233 & 0.544 & 14.13\% [89/630] & 0.798 \\
+\textbf{Prithvi-100M (6B) + LoRA} (Welford) & All (113) & 0.4056 $\pm$ 0.1078 & 0.211 & 0.733 & 4.60\% [29/630] & 0.827 \\
+Prithvi-100M (RGB) + LoRA (Welford) & 5 sites & 0.1644 $\pm$ 0.1546 & 0.126 & 0.244 & 24.13\% [152/630] & 0.663 \\
+Prithvi-100M (RGB) + LoRA (Welford) & 20 sites & 0.2693 $\pm$ 0.0988 & 0.165 & 0.427 & 20.16\% [127/630] & 0.656 \\
+Prithvi-100M (RGB) + LoRA (Welford) & All (113) & 0.3980 $\pm$ 0.0679 & 0.198 & 0.685 & 8.10\% [51/630] & 0.713 \\
+Prithvi-100M (6B) + ConvProbe & 5 sites & 0.1977 $\pm$ 0.0646 & 0.251 & 0.353 & 40.00\% [252/630] & 0.763 \\
+Prithvi-100M (6B) + ConvProbe & 20 sites & 0.2443 $\pm$ 0.0729 & 0.270 & 0.460 & 23.97\% [151/630] & 0.804 \\
+Prithvi-100M (6B) + ConvProbe & All (113) & 0.3550 $\pm$ 0.0566 & 0.198 & 0.699 & 6.19\% [39/630] & 0.816 \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Protocol \& traceability:} Best 3-seed adapted value per column in bold. Columns report pooled positive-chip IoU (Pos-IoU), unweighted 39-site mean IoU (SiteMn), positive-chip pixel average precision (Pos-AP), all-210-control false-positive rate at $\ge 5$\,px (FPR@5 [$k/n$]), and chip-level Top5 ROC-AUC. Zero-shot DINOv2-LoRA Src rows report final epoch 30 (best source-val epoch 28 under Tgt-Welf reaches 0.7292 IoU, 0.541 SiteMn, 0.892 Pos-AP, 2.38\% [5/210] FPR@5, and 0.966 Top5 ROC). Source-paired CV $10^{-4}$ Source-FT pairs each target seed 1-to-1 with its temperate source seed ($\{42,7,2024\}$); 30-ep $3{\times}10^{-4}$ Source-FT reaches 0.7070 (5 sites) / 0.7103 (20 sites; Table~\ref{tab:extended_controls}). Checkpointed FP32 Target U-Net 6B (All) reproduces 0.6314 $\pm$ 0.0095 (2.38\% FPR@5; Table~\ref{tab:mechanisms_regional}). For 113-site DINOv2-LoRA, the original archive scores 0.6393 $\pm$ 0.0505 (1.59\% FPR@5), yielding a 6-run / 3-shared-seed replicate mean of 0.6268 $\pm$ 0.0469. Secondary Morocco-selected (Test@MA) comparisons appear in Appendix Tables~\ref{tab:extended_controls} and~\ref{tab:ten_seed_summary}.}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Three-Seed Zero-Label Normalization and Inductive AdaBN/TENT Audit (Source U-Net 6B, 267 Unlabeled MENA Chips)}
+\label{tab:zero_train_tta}
+{\footnotesize\setlength{\tabcolsep}{3.6pt}\renewcommand{\arraystretch}{0.95}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Condition (3 Temperate Source Seeds)} & \textbf{Pos-IoU $\pm$ SD [33-Cl $\times$ 3s CI]} & \textbf{SiteMn / Pos-AP} & \textbf{All-IoU / All-AP} & \textbf{FPR@5 [k/630] (Bar94)} & \textbf{FP Area ha (/100\,km$^2$)} & \textbf{Paired $\Delta$ vs.\ Base ($p$ / $p_{\mathrm{H}}$)} \\
+\midrule
+Source-Welford (0 steps) & 0.5201 $\pm$ 0.0085 [0.272, 0.718] & 0.399 / 0.725 & 0.517 / 0.667 & \textbf{2.22\%} [14/630] (\textbf{0.71\%}) & \textbf{7.0 (0.51)} & Reference (SrcW) \\
+Target-Welford (0 steps) & 0.5713 $\pm$ 0.0884 [0.357, 0.757] & 0.438 / 0.811 & 0.566 / 0.743 & 2.54\% [16/630] (\textbf{0.71\%}) & 12.8 (0.93) & $+0.0511$ (0.697 / 0.697) vs.\ SrcW \\
+\midrule
+Source-Welford + AdaBN & 0.7149 $\pm$ 0.0657 [0.519, 0.846] & 0.582 / 0.875 & 0.668 / 0.816 & 12.70\% [80/630] (8.87\%) & 97.0 (7.04) & $+0.1947$ (0.010 / \textbf{0.045}) vs.\ SrcW \\
+Source-Welford + TENT (3\,ep) & 0.7181 $\pm$ 0.0676 [0.520, 0.850] & 0.580 / 0.873 & 0.684 / 0.818 & 10.95\% [69/630] (6.38\%) & 69.2 (5.03) & $+0.1980$ (0.011 / \textbf{0.045}) vs.\ SrcW \\
+Target-Welford + AdaBN & 0.7327 $\pm$ 0.0322 [0.540, 0.849] & \textbf{0.617} / \textbf{0.892} & 0.685 / \textbf{0.842} & 9.84\% [62/630] (4.96\%) & 96.9 (7.04) & $+0.1614$ (0.009 / \textbf{0.045}) vs.\ TgtW \\
+Target-Welford + TENT (3\,ep) & \textbf{0.7329 $\pm$ 0.0343} [0.538, 0.850] & 0.612 / 0.888 & \textbf{0.693} / 0.841 & 9.05\% [57/630] (5.32\%) & 81.4 (5.91) & $+0.1617$ (0.005 / \textbf{0.030}) vs.\ TgtW \\
+\midrule
+Per-Chip Z-Score (0 steps) & 0.2324 $\pm$ 0.1169 [0.086, 0.424] & 0.222 / 0.467 & 0.179 / 0.248 & 32.86\% [207/630] (32.62\%) & 381.4 (27.7) & $-0.2878$ (0.119 / 0.238) vs.\ SrcW \\
+Per-Chip Z-Score + AdaBN & 0.5488 $\pm$ 0.0999 [0.389, 0.676] & 0.473 / 0.749 & 0.295 / 0.480 & 60.00\% [378/630] (54.61\%) & 1,362.1 (99.0) & --- \\
+Per-Chip Z-Score + TENT (3\,ep) & 0.5165 $\pm$ 0.1619 [0.318, 0.679] & 0.442 / 0.728 & 0.309 / 0.484 & 50.63\% [319/630] (46.45\%) & 986.5 (71.7) & --- \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Multi-seed \& diagnostic controls:} Averages three independent temperate Source U-Net 6B seeds ($\{42, 7, 2024\}$; source-val mean $0.7460 \pm 0.0439$). SiteMn is unweighted 39-site mean IoU; Bar94 is FPR@5 over 94 pure-barren controls (282 chip-runs across 3 seeds). FP Area reports the \emph{per-seed mean} false-positive area across the 210 control tiles ($1{,}376.3$\,km$^2$), with areal density ($\text{ha}/100\,\text{km}^2$) in parentheses. Paired $\Delta$ reports two-level percentile hierarchical 33-cluster $\times$ 3-seed bootstrap contrasts ($B{=}2{,}000$; 6-row Holm $p_{\mathrm{H}}$). Applying Morocco-tuned thresholds ($\tau_{\mathrm{MA}}{=}0.10$ on all three seeds) further raises TgtW+AdaBN / TENT FPR@5 to 13.65\% / 12.38\% (vs.\ 9.84\% / 9.05\% at $\tau{=}0.50$). On seed 42 alone, zero-step Target-Welford reaches 0.6728 (vs.\ 0.5297 / 0.5113 on seeds 7 / 2024), zeroing the Blue band (B2) collapses predictions to 0.0000 IoU, and Morocco validation erroneously selects Per-Chip Z + AdaBN highest (0.4422 IoU vs.\ 0.0091 for Target-Welford). Top5 ROC rises from 0.844 (SrcW) to 0.895 (TgtW) and 0.914--0.918 (TgtW+AdaBN/TENT).}
+\end{table*}
+
+\subsection{Paired 113-Site Contrasts, Calibration, and Optimizer Regimes}
+At the default 0.50 cutoff, primary FP32 DINOv2-LoRA significantly outperforms all three Prithvi-100M variants by 21--26\,pp ($p_{\mathrm{H}}{\le}0.020$; Table~\ref{tab:paired_tests}). Under threshold-free positive-chip pixel average precision (Pos-AP), those margins narrow substantially ($+5.1$ to $+9.9$\,pp) and lose Holm significance ($p_{\mathrm{H}}{\ge}0.480$) under wide three-seed intervals (IoU MDE$_{80\%}$ of 20--27\,pp), whereas 256-chip All-AP---which pools all 210 zero-panel controls with the 46 positive chips and therefore blends foreground ranking with false-alarm suppression---still retains a 27--39\,pp gap (0.737 vs.\ 0.343--0.468 across Prithvi-6B Probe, 6B LoRA, and RGB LoRA; Table~\ref{tab:mechanisms_regional}).
+
+\textbf{Mechanistic Calibration Diagnosis on Prithvi-100M.} Foreground probability distributions and full 210-control threshold sweeps (Appendix Fig.~\ref{fig:prithvi_calibration}) clarify how much of the fixed-0.50 gap stems from under-calibration. DINOv2-LoRA outputs sharply confident foreground probabilities (median 0.99; predicted-to-true area ratio 0.94), placing its optimal threshold near $\tau^*{=}0.55$. In contrast, 57\% of Prithvi-6B LoRA foreground pixels (median 0.38) and 63\% of Prithvi-6B Probe foreground pixels (median 0.24) sit below 0.50, shrinking predicted footprints to under half of ground-truth area. Specifically, 17\% of Prithvi-6B LoRA foreground pixels sit in the under-confident $[0.10, 0.50)$ band (vs.\ 7\% for DINOv2-LoRA) while 40\% fall below 0.10 (vs.\ 20\% for DINOv2-LoRA), explaining why lowering the cutoff to the in-sample test-sweep optimum $\tau^*{=}0.10$ (an oracle upper bound) lifts Prithvi-6B LoRA and Probe by $+7.4$ and $+12.4$\,pp to 0.48 IoU---recovering only one-third to one-half of the fixed-0.50 deficit while still trailing DINOv2-LoRA (0.61) by $\sim$13.5\,pp and elevating desert false alarms to 16\%--25\%. Under severe regional background sparsity ($>99\%$ non-PV), static ($T{=}1$) MAE-pretrained Prithvi features are thus systematically under-calibrated at 0.50, which accounts for a substantial share---but not all---of their fixed-threshold lag behind DINOv2-LoRA.
+
+Under exploratory H3, adding NIR and SWIR bands to static Prithvi-100M yields no detectable IoU advantage over RGB-masked Prithvi ($+0.8$\,pp, $p_{\mathrm{cl}}{=}0.80$; 4-band No-SWIR at 0.35 in Table~\ref{tab:extended_controls}), though Pos-AP trends modestly upward ($+4.9$\,pp, $p{=}0.071$). Under H2, LoRA beats frozen probing on DINOv2 at default $3{\times}10^{-4}$ across 5 and 20 sites ($+21$ and $+8$\,pp) and narrows to $+2.6$\,pp ($p_{\mathrm{H}}{=}1.000$) at 113 sites, whereas raising the probe learning rate to $10^{-3}$ eliminates the 20-site gap on DINOv2 (0.56 vs.\ 0.56) and flips Prithvi-6B in favor of frozen probing (0.31 vs.\ 0.30; frozen probing also edges out Prithvi-6B LoRA at 5 sites [0.20 vs.\ 0.18, Table~\ref{tab:master_results}] and externally [0.19 vs.\ 0.14, Table~\ref{tab:external_eval}]). Full ViT fine-tuning ($5{\times}10^{-5}$) severely overfits across every budget (0.15--0.36 IoU; Table~\ref{tab:extended_controls}).
+
+\begin{table*}[t]
+\centering
+\caption{Primary Fixed-Final 113-Site Paired Contrasts (Hierarchical 33 Clusters $\times$ 3 Seeds, FP32 Primary DINOv2-LoRA)}
+\label{tab:paired_tests}
+{\footnotesize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{0.95}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Paired 113-Site Contrast} & \textbf{IoU@0.50 $\Delta$ [95\% CI] ($p_{\mathrm{cl}}$ / $p_{\mathrm{H}}$)} & \textbf{Pos-AP $\Delta$ [95\% CI] ($p_{\mathrm{ap}}$ / $p_{\mathrm{H}}$)} & \textbf{Clean-209 $\Delta$ ($p_{\mathrm{boot}}$)} & \textbf{Clusters ($+$/$-$/$0$) / Med ($p_W$)} & \textbf{MDE$_{80\%}$} \\
+\midrule
+DINOv2-LoRA vs.\ Prithvi-6B LoRA & \textbf{$+0.2087$} [$+0.046, +0.418$] (0.005 / \textbf{0.020}) & $+0.0507$ [$-0.079, +0.206$] (0.449 / 1.000) & \textbf{$-3.67$\,pp} (0.011) & 24/2/7 / $+0.193$ (0.0001) & 27.2\,pp \\
+DINOv2-LoRA vs.\ Prithvi-RGB LoRA & \textbf{$+0.2163$} [$+0.090, +0.362$] (0.001 / \textbf{0.006}) & $+0.0994$ [$-0.021, +0.253$] (0.096 / 0.480) & \textbf{$-7.18$\,pp} (0.001) & 26/0/7 / $+0.267$ (0.0001) & 19.7\,pp \\
+DINOv2-LoRA vs.\ DINOv2-Probe & $+0.0263$ [$-0.084, +0.118$] (0.458 / 1.000) & $-0.0273$ [$-0.152, +0.056$] (0.646 / 1.000) & $+0.64$\,pp (0.472) & 19/8/6 / $+0.017$ (0.0200) & 13.6\,pp \\
+DINOv2-LoRA vs.\ Prithvi-6B Probe & \textbf{$+0.2593$} [$+0.108, +0.411$] (0.001 / \textbf{0.006}) & $+0.0805$ [$-0.053, +0.260$] (0.291 / 1.000) & \textbf{$-5.26$\,pp} (0.001) & 23/3/7 / $+0.193$ (0.0001) & 22.0\,pp \\
+DINOv2-LoRA vs.\ Target U-Net 6B (arch.) & $-0.0086$ [$-0.122, +0.134$] (0.794 / 1.000) & $+0.0212$ [$-0.171, +0.224$] (0.881 / 1.000) & $-2.39$\,pp (0.017) & 9/19/5 / $-0.053$ (0.3620) & 18.6\,pp \\
+Prithvi-RGB vs.\ Prithvi-6B LoRA & $-0.0077$ [$-0.163, +0.156$] (0.801 / 1.000) & $-0.0488$ [$-0.109, +0.007$] (0.071 / 0.426) & $+3.51$\,pp (0.081) & 7/9/17 / $0.000$ (0.2114) & 22.2\,pp \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Inference \& traceability:} Two-level percentile hierarchical bootstrap (33 clusters $\times$ 3 seeds, $B{=}2{,}000$, floor $0.001$) with separate 6-row Holm families for IoU@0.50 and equal-weight 33-cluster Pos-AP (which differs slightly from area-weighted pooled Pos-AP in Table~\ref{tab:master_results}). Clean-209 $\Delta$ compares FPR@5 on 209 adjudicated controls via spatial-only 162-cluster paired bootstrap ($B{=}3{,}000$, fixed seeds); Med ($p_W$) reports median cluster shift and Wilcoxon $p$; MDE$_{80\%}$ is approximate 80\%-power minimum detectable effect. Anchored on Checkpointed FP32 $N{=}3$ DINOv2-LoRA (0.6142); the 6-run / 3-shared-seed pool (0.6268) shifts contrasts by $+0.0125$ (e.g., $+0.0040$ vs.\ Target U-Net). The Target U-Net 6B contrast pairs against the primary archive (0.6228 IoU, 3.35\% Clean-209) on which per-site pixel archives were frozen; Checkpointed FP32 Target U-Net 6B reaches 0.6314 IoU and 2.39\% Clean-209 (Table~\ref{tab:mechanisms_regional}), narrowing the nominal Clean-209 gap from $-2.39$ to $-1.43$\,pp. Single-seed ($s{=}42$) supplemental checks: DINOv2-LoRA vs.\ Prithvi-6B HLS $+0.1921$ [$+0.091, +0.300$] ($p{=}0.002$, Clean-209 $-4.78$\,pp) and vs.\ zero-step Target-Welford Source U-Net $-0.0611$ [$-0.247, +0.106$] ($p{=}0.524$). Mechanism and schedule Holm families appear in Appendix Table~\ref{tab:mechanism_contrasts}.}
+\end{table*}
+
+\subsection{Warm-Starting, Mechanism Isolations, and External Generalization}
+Controlled ablations clarify how pretraining, schedules, BatchNorm handling, and spectral inputs shape desert deployment (full breakdowns in Appendices~\ref{app:ablations}--\ref{app:ten_seed_summary}).
+
+\textbf{Matched Source Pretraining and Schedule Stability.} Giving DINOv2-LoRA the same temperate pretraining as Source-FT U-Net lifts its 113-site Sahara IoU by 9\,pp to 0.70 ($p_{\mathrm{cl}}{=}0.004$), leaving no detectable difference between warm-started DINOv2 and default-LR Source-FT at full budget (Tables~\ref{tab:mechanisms_regional}--\ref{tab:mechanism_contrasts}). Across ten seeds at 20 sites (Table~\ref{tab:ten_seed_summary}), learning-rate decay is decisive for CNNs: constant $3{\times}10^{-4}$ drives Source-FT down by 16\,pp between best validation and final epochs (to 0.57), whereas cosine decay stabilizes it at 0.69 IoU ($p_t{=}0.008$) and 1.8\% false alarms. Conversely, extending constant-LR DINOv2-LoRA to 80 rather than 50 epochs lifts IoU from 0.59 to 0.64 ($p_t{=}0.002$), narrowing its overlap and false-alarm gap to 50-epoch cosine Source-FT (an unmatched post-hoc schedule) while still trailing on pixel average precision ($p_W{=}0.002$).
+
+\textbf{BatchNorm Freezing and Spectral Band Isolation.} Freezing uncalibrated temperate BatchNorm statistics during 5-site fine-tuning collapses Source-FT to 0.43 IoU (Table~\ref{tab:extended_controls}). Re-initializing those frozen layers with unlabeled MENA moments recovers about 41\% of the drop (0.53 IoU; Table~\ref{tab:mechanisms_regional}), yet leaving BatchNorm unfrozen remains both stronger (0.68) and far more consistent. Isolating input bands at 113 sites shows no detectable pooled IoU difference between 3-band RGB and 6-band U-Nets ($p_{\mathrm{cl}}{\ge}0.66$), though SWIR/NIR bands cut 20-site Source-FT clean false alarms fourfold (1.9\% vs.\ 7.7\%, $p_{\mathrm{boot}}{=}0.001$; Table~\ref{tab:mechanisms_regional}).
+
+\textbf{Out-of-Region External Transfer.} Across the 14 open-rack external desert complexes in six additional countries (Appendix~\ref{app:external}; Table~\ref{tab:external_eval}), conservative Gulf-CV fine-tuning tracks above default $3{\times}10^{-4}$ under locked normalization with wide overlapping 14-complex CIs (0.33 vs.\ 0.26 IoU at 113 sites; checkpointed Target U-Net 6B at 0.24). Inference-only adaptation over unlabeled external imagery lifts three-seed zero-shot Source U-Net 6B to 0.40--0.41 IoU under strictly inductive leave-one-country-out AdaBN/TENT (0.45--0.47 transductively without glasshouses), narrowing---though not fully closing---the gap to zero-shot temperate DINOv2 (0.58--0.60, which also outscores all MENA-fine-tuned DINOv2 checkpoints at 0.43--0.53).
+
+\textbf{Qualitative Morphology and Control Screening.} Qualitative overlays (Appendix Fig.~\ref{fig:qualitative_predictions}) link decoder resolution to regional performance: DINOv2-LoRA renders utility arrays as rounded blobs reflecting its stride-14 token grid (140\,m/token) upsampled via a shallow head, whereas U-Nets retain sharp rectilinear edges through multi-scale skip connections. This mirrors DINOv2's steeper drop on compact Egyptian arrays relative to 113-site Source-FT 6B (0.32 vs.\ 0.79 IoU [$s{=}42$], 0.67 [src-paired], and 0.81 [CV $10^{-4}$] on the four descriptive utility sites, and 0.03 vs.\ 0.28 / 0.16 / 0.22 on sub-3.5\,ha plots, where urban roofs spill over; Table~\ref{tab:mechanisms_regional}). Visual screening of all 150 pure negatives uncovered zero utility arrays, and blinded checks of all 60 adjacent controls confirmed clean 2022 alignment outside one expanded Siwa tile (excluded from Clean-209) and two ambiguous compounds (Appendix~\ref{app:audits}; cluster design effects up to 3.8).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{fig5_false_alarm_audit.png}
+\caption{Stratified Fixed-Final zero-panel FPR@5 ($\ge 5$\,px floor, All = 113 sites) across 210 held-out test controls: (a) six land-cover strata for Fixed-Final FP32 neural checkpoints (Source-FT 6B = $3{\times}10^{-4}$, $s{=}42$; Target U-Net 6B = Checkpointed FP32) on a clean linear 0--22\% axis (non-neural Pixel RF omitted for scale: 15.6\%--93.3\% across strata, 72.9\% overall); (b) adjudicated control tiers (Pure Barren 94, Pure Anthro 56, Adjacent 60, Clean-209) pairing FP32 runs (DINOv2-LoRA, DINOv2-Probe, Prithvi-6B LoRA, and source-paired CV $1{\times}10^{-4}$ Source-FT 6B) with Fixed-Final 3-seed archives ($3{\times}10^{-4}$ $s{=}42$ Source-FT 6B, DINOv2 Src$\to$Tgt, Target U-Net 6B archive; Table~\ref{tab:mechanisms_regional}).}
+\label{fig:false_alarm_audit}
+\end{figure*}
+
+\section{Hypothesis Outcomes, Limitations, and Conclusion}
+\label{sec:limitations}
+
+\noindent\textbf{Hypothesis Outcomes.}\nopagebreak
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{H1 (Supported):} Zero-shot transfer of Source U-Net 6B drops 23\,pp across three temperate seeds (0.75 to 0.52; RGB drops 56\,pp), exceeding the 15\,pp threshold on every seed.
+    \item \textbf{H2 (Protocol-Dependent):} LoRA beats frozen probing on DINOv2 at default $3{\times}10^{-4}$ across 5 and 20 sites before narrowing at 113 sites ($+2.6$\,pp, $p_{\mathrm{cl}}{=}0.46$), but raising the probe learning rate to $10^{-3}$ removes the 20-site gap on DINOv2 and flips Prithvi-6B in favor of frozen probing (which also edges out Prithvi-6B LoRA at 5 sites and externally).
+    \item \textbf{H3 (Exploratory --- No Detectable Gain):} Static 6-band Prithvi-100M shows no detectable IoU advantage over RGB-masked Prithvi at 113 sites ($+0.8$\,pp, $p_{\mathrm{cl}}{=}0.80$; Pos-AP $+4.9$\,pp, $p{=}0.071$).
+    \item \textbf{H4 (Rejected):} Both non-neural baselines fall below 0.30 IoU (0.001 and 0.24).
+\end{itemize}
+
+\textbf{Limitations and Scope Boundaries.} Three practical constraints bound our findings. First, statistical power and factorial coverage remain finite: while core Source U-Net, AdaBN/TENT, and Gulf-CV Source-FT suites span three paired temperate source seeds, warm-started DINOv2 and earlier diagnostic ablations branch from seed 42, Gulf CV ran on seed 42 alone with 113-site CV gains resting on rescuing one seed (and no 33-cluster IoU test on CV $1{\times}10^{-4}$), exploratory $5{\times}10^{-5}$ sweeps cover 20 sites, 80-epoch constant-LR DINOv2 lacks an 80-epoch cosine U-Net match, and three-seed hierarchical minimum detectable effects (9--27\,pp across Tables~\ref{tab:paired_tests} and~\ref{tab:mechanism_contrasts}; up to 38\,pp for zero-step Welford in Table~\ref{tab:zero_train_tta}) preclude formal equivalence claims.
+
+Second, evaluation protocol, calibration, and geography affect absolute margins. Fixed-final evaluation was elevated to primary diagnostically after observing Morocco's $-1.5\sigma$ to $-2.5\sigma$ radiometric mismatch (with secondary Morocco-selected checkpoints preserved in Tables~\ref{tab:extended_controls} and~\ref{tab:ten_seed_summary}); Prithvi's $\tau^*{=}0.10$ sweep is an in-sample upper bound, and AdaBN/TENT false alarms are evaluated at fixed 0.50 rather than an out-of-sample matched-FPR threshold. Algeria supplies 97\% of held-out PV area, Egypt utility ($n{=}4$) and Morocco correlation ($n{=}7$) diagnostics remain small-sample, the 4--6 year gap between 2016--2018 polygons and 2022 imagery introduces temporal drift (audited via 210-control visual checks and 54-polygon sensitivity in Appendix~\ref{app:audits}), and single-scale stride-14/16 ViT decoders disadvantage compact arrays \cite{ranftl2021dpt}.
+
+Third, our external check is exploratory across 14 post-hoc ex-glasshouse TZ-SAM complexes (133-contrast Holm $p_{\mathrm{H}}{=}0.133$, capped by the $B{=}2{,}000$ floor; overlapping fine-tuned CIs without formal tests), Prithvi-100M is evaluated strictly on single-date composites rather than multi-temporal stacks, and 10\,m visual screening cannot rule out sub-2\,ha installations inside negative controls.
+
+\textbf{Practical Recommendations for Operational Mapping.} Four actionable guidelines emerge for desert solar inventories:
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \emph{Calibrate thresholds or filter false alarms before deploying unsupervised TTA:} Regional Welford alignment alone is seed-sensitive, while AdaBN and TENT improve both overlap and threshold-free ranking (All-AP 0.84) yet incur a roughly fourfold fixed-0.50 false-alarm penalty under target Welford unless paired with desert threshold calibration or negative-control filtering.
+    \item \emph{Use cosine decay, keep BatchNorm unfrozen, and test conservative fine-tuning rates via regional CV:} Cosine decay prevents constant-LR collapse (verified across 10 target seeds on the seed-42 source initialization) and unfrozen BatchNorm avoids low-shot failure, while conservative step sizes ($1{\times}10^{-4}$) show promise for mitigating worst-case seed drift with under 1.8\% false alarms at $\ge 20$ sites (warranting multi-seed CV validation).
+    \item \emph{Favor DINOv2-LoRA in zero-source, low-budget regimes:} Without temperate PV weights, generalist ViT adapters cut desert false alarms nearly five- to eightfold at 20 sites, though multi-scale decoders are recommended when mapping sub-5\,ha facilities.
+    \item \emph{Match validation geography and separate ranking from fixed 0.50 cutoffs:} Avoid radiometrically mismatched validation regions (such as darker semi-arid Morocco for hyper-arid testing) that inflate desert false alarms under checkpoint selection, and pair fixed-0.50 IoU with threshold-free AP or out-of-sample threshold calibration when auditing MAE-pretrained EO backbones.
+\end{enumerate}
+
+\textbf{Conclusion.} Cross-biome desert solar mapping is governed as much by radiometric normalization, operating-point calibration, and evaluation hygiene as by backbone architecture. Across three temperate initializations, zero-shot CNN transfer drops sharply in hyper-arid deserts, while unsupervised test-time adaptation recovers overlap and ranking at the expense of a substantial fixed-0.50 false-alarm surge. Warm-started supervised CNNs eliminate that false-alarm penalty once $\ge 20$ target sites are labeled---with cosine decay (evaluated on the seed-42 source initialization) and preliminary conservative step sizes emerging as promising stabilizers against worst-case drift---whereas in zero-source regimes, generalist ViT adapters excel primarily by suppressing desert false alarms rather than dominating full-budget overlap. Rigorous negative-control audits, radiometrically matched validation sets, and threshold-aware metrics are therefore essential before drawing architectural conclusions from cross-biome Earth-observation benchmarks. Full ablations, calibration diagnostics, external controls, ten-seed tests, and reproducibility checks appear in Appendices~\ref{app:ablations}--\ref{app:audits}.
+
+\vspace{1pt}\noindent\textbf{AI Assistance Disclosure.} All GEE exports, GPU training runs, negative-control visual audits, and statistical validations were executed and verified directly by the author. AI coding assistants were used under author verification only to refactor Python evaluation/plotting scripts, draft provenance tests, and cross-check manuscript tables against logged JSON outputs.
+
+\IEEEtriggeratref{26}
+{\interlinepenalty=10000
+\renewcommand{\IEEEbibitemsep}{1.4pt plus 0.4pt}
+\renewcommand{\footnotesize}{\fontsize{7.9pt}{9.1pt}\selectfont}
+\bibliographystyle{IEEEtran}
+\bibliography{references}}
+
+\clearpage
+\appendices
+\onecolumn
+
+\section{Controlled Sahara Mechanism Isolations, Prithvi Details, and Extended Sensitivity}
+\label{app:ablations}
+
+This appendix collects the controlled Sahara ablations underlying Section~\ref{sec:results}: cross-regional performance gaps (Fig.~\ref{fig:generalization_gap}), qualitative prediction morphology (Fig.~\ref{fig:qualitative_predictions}), the Prithvi vs.\ DINOv2 probability-calibration audit (Fig.~\ref{fig:prithvi_calibration}), mechanism isolations and stratified control exclusions (Table~\ref{tab:mechanisms_regional}), hierarchical cluster-robust contrasts (Table~\ref{tab:mechanism_contrasts}), and extended optimizer, spectral, and low-shot controls (Table~\ref{tab:extended_controls}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.96\textwidth]{fig2_generalization_gap.png}
+\caption{Cross-regional Fixed-Final pooled IoU across Morocco validation (final-epoch training logs, 259 chips), Algeria test (30 utility sites, 96.8\% GT area), Egypt utility arrays (4 conf=A/C sites, descriptive only), and Egypt small plots (5 conf=B sites) at All = 113 sites (DINOv2-LoRA shows Checkpointed FP32 $N{=}3$ means 0.312 / 0.630 / 0.319 / 0.032; Checkpointed FP32 Target U-Net 6B [0.010 / 0.637 / 0.627 / 0.091] and matched source-paired $3{\times}10^{-4}$ [0.086 / 0.688 / 0.672 / 0.161] vs.\ CV $1{\times}10^{-4}$ [0.156 / 0.725 / 0.810 / 0.221] Source-FT 6B are shown alongside other 3-seed architectures).}
+\label{fig:generalization_gap}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Sahara Mechanism Isolations, Control Exclusions, and Preliminary Zero-Leakage Gulf CV Protocol (Fixed-Final FP32 Evaluator)}
+\label{tab:mechanisms_regional}
+{\scriptsize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{0.92}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+\multicolumn{6}{l}{\emph{Panel A: Mechanism Isolations, Checkpointed Replications, and Regional Breakdown (DZ 30 / Egypt Utility 4 / Egypt Small 5)}} \\
+\midrule
+\textbf{Experiment \& Condition} & \textbf{Budget / Seeds} & \textbf{Pos-IoU $\pm$ SD} & \textbf{SiteMn / All-AP} & \textbf{DZ / EGu / EGs IoU} & \textbf{Clean-209 FPR@5 (210 / Bar94)} \\
+\midrule
+Source U-Net RGB (SrcW) & 0 / 1s & 0.2126 $\pm$ --- & 0.219 / 0.323 & 0.2113 / 0.3839 / 0.0837 & 6.22\% (6.19\% / 1.06\%) \\
+Source U-Net RGB (TgtW) & 0 / 1s & 0.5329 $\pm$ --- & 0.350 / 0.601 & 0.5446 / 0.3773 / 0.0000 & 6.70\% (7.14\% / 1.06\%) \\
+Target U-Net RGB (50\,ep) & 5 / 3s & 0.3955 $\pm$ 0.2053 & 0.313 / 0.433 & 0.4239 / 0.2598 / 0.0045 & 63.80\% (63.97\% / 57.80\%) \\
+Target U-Net RGB (50\,ep) & 20 / 3s & 0.6022 $\pm$ 0.0463 & 0.436 / 0.732 & 0.6210 / 0.3751 / 0.0078 & 16.43\% (16.35\% / 15.96\%) \\
+Target U-Net RGB (50\,ep) & All / 3s & 0.6332 $\pm$ 0.0106 & 0.495 / 0.734 & 0.6370 / 0.6916 / 0.0000 & 2.39\% (2.38\% / 1.06\%) \\
+Source-FT U-Net RGB (50\,ep) & 5 / 3s & 0.6140 $\pm$ 0.0372 & 0.539 / 0.720 & 0.6354 / 0.5099 / 0.0244 & 15.79\% (15.71\% / 10.99\%) \\
+Source-FT U-Net RGB (50\,ep) & 20 / 3s & 0.7211 $\pm$ 0.0438 & 0.573 / 0.809 & 0.7333 / 0.6581 / 0.0600 & 7.66\% (7.62\% / 4.26\%) \\
+Source-FT U-Net RGB (50\,ep) & All / 3s & 0.6757 $\pm$ 0.0032 & 0.568 / 0.798 & 0.6793 / 0.7198 / 0.2047 & 4.31\% (4.29\% / 0.71\%) \\
+\midrule
+AdaBN-Init+Frozen-BN Source-FT & 5 / 3s & 0.5345 $\pm$ 0.1520 & 0.490 / 0.647 & 0.5377 / 0.6444 / 0.1166 & 6.70\% (6.83\% / 5.32\%) \\
+AdaBN-Init+Frozen-BN Source-FT & 20 / 3s & 0.6793 $\pm$ 0.0962 & 0.486 / 0.802 & 0.6881 / 0.6453 / 0.1477 & 2.39\% (2.38\% / 1.77\%) \\
+AdaBN-Init+Frozen-BN Source-FT & All / 3s & 0.6694 $\pm$ 0.0082 & 0.530 / 0.836 & 0.6766 / 0.7059 / 0.0871 & 1.12\% (1.11\% / 1.06\%) \\
+\midrule
+Source-FT 6B (src-paired, CV $10^{-4}$) & 5 / 3s & 0.7268 $\pm$ 0.0407 & 0.591 / 0.806 & 0.7463 / 0.4897 / 0.0971 & 11.16\% (11.27\% / 5.67\%) \\
+Source-FT 6B (src-paired, CV $10^{-4}$) & 20 / 3s & 0.7409 $\pm$ 0.0199 & 0.564 / 0.883 & 0.7461 / 0.7679 / 0.0956 & 1.75\% (1.75\% / \textbf{0.00\%}) \\
+Source-FT 6B (src-paired, CV $10^{-4}$) & All / 3s & 0.7216 $\pm$ 0.0433 & 0.579 / 0.862 & 0.7249 / \textbf{0.8104} / 0.2212 & 1.59\% (1.59\% / 0.71\%) \\
+Source-FT 6B (src-paired, $3{\times}10^{-4}$) & All / 3s & 0.6822 $\pm$ 0.0673 & 0.525 / 0.838 & 0.6877 / 0.6723 / 0.1609 & 2.23\% (2.22\% / 0.71\%) \\
+Source-FT 6B ($s{=}42$ init, $3{\times}10^{-4}$) & All / 3s & 0.6885 $\pm$ 0.0487 & 0.538 / 0.845 & 0.6900 / 0.7917 / 0.2754 & 1.91\% (1.90\% / 1.42\%) \\
+Source-FT 6B ($lr{=}5{\times}10^{-5}$)* & 20 / 3s & \textbf{0.7921 $\pm$ 0.0102} & \textbf{0.631} / \textbf{0.896} & \textbf{0.8017} / 0.6892 / \textbf{0.2428} & 4.15\% (4.44\% / 0.71\%) \\
+DINOv2-LoRA Src$\to$Tgt ($lr{=}5{\times}10^{-5}$)* & 20 / 3s & 0.7050 $\pm$ 0.0441 & 0.553 / 0.801 & 0.7184 / 0.4898 / 0.1071 & 3.83\% (4.29\% / 1.06\%) \\
+\midrule
+Checkpointed Target U-Net 6B (FP32) & All / 3s & 0.6314 $\pm$ 0.0095 & 0.464 / 0.724 & 0.6365 / 0.6274 / 0.0913 & 2.39\% (2.38\% / 1.42\%) \\
+Checkpointed DINOv2-LoRA (FP32) & All / 3s & 0.6142 $\pm$ 0.0498 & 0.458 / 0.737 & 0.6299 / 0.3194 / 0.0322 & 0.96\% (1.43\% / \textbf{0.00\%}) \\
+Checkpointed DINOv2-Probe (FP32) & All / 3s & 0.5878 $\pm$ 0.0571 & 0.404 / 0.775 & 0.6011 / 0.3390 / 0.0000 & \textbf{0.32\%} (\textbf{0.63\%} / 0.35\%) \\
+Checkpointed Prithvi-6B LoRA (FP32) & All / 3s & 0.4057 $\pm$ 0.1077 & 0.211 / 0.432 & 0.4177 / 0.0272 / 0.0000 & 4.63\% (4.60\% / 1.77\%) \\
+Checkpointed Prithvi-RGB LoRA (FP32) & All / 3s & 0.3980 $\pm$ 0.0678 & 0.198 / 0.468 & 0.4090 / 0.0429 / 0.0000 & 8.13\% (8.10\% / 2.48\%) \\
+Checkpointed Prithvi-6B Probe (FP32) & All / 3s & 0.3550 $\pm$ 0.0566 & 0.198 / 0.343 & 0.3637 / 0.1129 / 0.0000 & 6.22\% (6.19\% / 3.90\%) \\
+DINOv2-LoRA Src$\to$Tgt (30\,ep) & All / 3s & 0.7045 $\pm$ 0.0186 & 0.575 / 0.819 & 0.7183 / 0.4635 / 0.1662 & 2.55\% (3.02\% / 1.42\%) \\
+Source-FT U-Net 6B (50\,ep cos, 10s) & 20 / 10s & 0.6926 $\pm$ 0.0900 & 0.515 / --- & 0.7000 / 0.6122 / 0.1772 & 1.72\% (1.81\% / 1.17\%) \\
+DINOv2-LoRA (80\,ep const, 10s)* & 20 / 10s & 0.6392 $\pm$ 0.0299 & 0.469 / --- & 0.6581 / 0.3698 / 0.0250 & 2.44\% (2.81\% / 0.74\%) \\
+DINOv2-LoRA (50\,ep const, 10s) & 20 / 10s & 0.5903 $\pm$ 0.0445 & 0.423 / --- & 0.6110 / 0.3085 / 0.0086 & 3.78\% (4.19\% / 1.91\%) \\
+Target U-Net 6B (50\,ep cos, 10s) & 20 / 10s & 0.5566 $\pm$ 0.0560 & 0.381 / --- & 0.5738 / 0.3011 / 0.0448 & 21.48\% (21.52\% / 14.57\%) \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{5pt}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{0.90}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\multicolumn{8}{l}{\emph{Panel B: Stratified Control Exclusion Sensitivity (All-210 $\to$ Clean-209 $\to$ Strict-208 and Land-Cover Tiers, Fixed-Final FPR@5)}} \\
+\midrule
+\textbf{Model Ensemble ($N$, Fixed-Final)} & \textbf{All-210} & \textbf{Clean-209} & \textbf{Strict-208} & \textbf{60 Adj.\ Neg.} & \textbf{150 Pure Neg.} & \textbf{94 Pure Barren} & \textbf{56 Pure Anthro.} \\
+\midrule
+DINOv2-LoRA (All, FP32 3s) & 1.43\% & 0.96\% & 0.48\% & 5.00\% & \textbf{0.00\%} & \textbf{0.00\%} & \textbf{0.00\%} \\
+DINOv2-Probe (All, FP32 3s) & \textbf{0.63\%} & \textbf{0.32\%} & \textbf{0.32\%} & 1.11\% & 0.44\% & 0.35\% & 0.60\% \\
+Source-FT U-Net 6B (All, $3{\times}10^{-4}$, $s{=}42$ init, 3s) & 1.90\% & 1.91\% & 1.92\% & 1.11\% & 2.22\% & 1.42\% & 3.57\% \\
+AdaBN-Init+Frozen-BN (All, 3s) & 1.11\% & 1.12\% & 1.12\% & \textbf{0.00\%} & 1.56\% & 1.06\% & 2.38\% \\
+DINOv2 Src$\to$Tgt (All, 3s) & 3.02\% & 2.55\% & 2.56\% & 2.22\% & 3.33\% & 1.42\% & 6.55\% \\
+Target U-Net 6B (All, archive 3s) & 3.33\% & 3.35\% & 3.21\% & 5.00\% & 2.67\% & 1.06\% & 5.36\% \\
+Checkpointed Target U-Net 6B (All, FP32 3s) & 2.38\% & 2.39\% & 2.40\% & 3.89\% & 1.78\% & 1.42\% & 2.38\% \\
+Prithvi-6B LoRA (All, 3s) & 4.60\% & 4.63\% & 4.65\% & 7.78\% & 3.33\% & 1.77\% & 5.95\% \\
+DINOv2-LoRA (20, 80\,ep const, 10s)* & 2.81\% & 2.44\% & 2.02\% & 7.00\% & 1.13\% & 0.74\% & 1.79\% \\
+Source-FT U-Net 6B (20, 50\,ep cos, 10s) & 1.81\% & 1.72\% & 1.73\% & 1.67\% & 1.87\% & 1.17\% & 3.04\% \\
+Target U-Net 6B (20, 50\,ep cos, 10s) & 21.52\% & 21.48\% & 21.35\% & 36.67\% & 15.47\% & 14.57\% & 16.96\% \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{5pt}
+{\scriptsize\setlength{\tabcolsep}{4.2pt}\renewcommand{\arraystretch}{0.92}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+\multicolumn{7}{l}{\emph{Panel C: Zero-Leakage 3-Fold Country-Disjoint Gulf CV Sweep Inside MENA Train (Seed 42 Source U-Net 6B; 50\,ep Cosine)}} \\
+\midrule
+\textbf{Candidate LR} & \textbf{Fold 1: AE IoU} & \textbf{Fold 2: GCC+TN IoU} & \textbf{Fold 3: JO IoU} & \textbf{Mean Fold IoU $\pm$ SD} & \textbf{Pooled 3-Fold IoU} & \textbf{Mean Fold FPR@5} \\
+\midrule
+$3{\times}10^{-4}$ (default) & 0.3222 & \textbf{0.6779} & 0.3985 & 0.4662 $\pm$ 0.1873 & 0.3639 & \textbf{10.98\%} \\
+\textbf{$1{\times}10^{-4}$ (selected by CV rule)} & 0.3947 & 0.6706 & 0.4888 & \textbf{0.5180 $\pm$ 0.1402} & 0.4413 & 15.84\% \\
+$5{\times}10^{-5}$ & 0.3528 & 0.6492 & 0.4885 & 0.4968 $\pm$ 0.1483 & 0.4194 & 13.98\% \\
+$2{\times}10^{-5}$ & \textbf{0.4493} & 0.5930 & \textbf{0.4991} & 0.5138 $\pm$ 0.0729 & \textbf{0.4737} & 13.41\% \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Gulf CV rule \& evaluator:} Panel~C ran strictly inside the 267-chip MENA training pool on temperate seed 42 under the pre-specified zero-leakage selection rule of maximum mean-fold Fixed-Final Pos-IoU (tie-break: minimum mean-fold FPR@5, then maximum pooled 3-fold Pos-IoU), selecting $1{\times}10^{-4}$ before any held-out Egypt/Algeria evaluation ($2{\times}10^{-5}$ had tighter fold SD and higher pooled IoU but trailed on mean-fold IoU). All CV folds shared the locked 267-chip MENA target-Welford statistics (zero test leakage); Fold 2 (GCC+TN) contributes $\sim$3\% of CV union pixels yet receives equal weight under mean-fold IoU, driving the narrow 0.518 vs.\ 0.514 edge over $2{\times}10^{-5}$. Panel~A regional columns report pooled IoU over Algeria (DZ, 30 utility sites), Egypt utility (EGu, 4 sites, descriptive), and Egypt small plots (EGs, 5 conf=B sites); Bar94 is FPR@5 on 94 pure-barren controls. Fixed-Final 256-chip All-AP is not stored for the 10-seed prediction archives (indicated by `---'; Fixed-Final Pos-AP is 0.878 / 0.821 / 0.826 / 0.739 in Table~\ref{tab:ten_seed_summary}). *Exploratory post-hoc $lr{=}5{\times}10^{-5}$ sweeps ($s{=}42$ source) and 80-ep DINOv2 (no 80-ep U-Net counterpart). All Panel~A FP32 re-evaluations of the same checkpoint agree within $\le 0.0003$ IoU with native automatic mixed precision (AMP) logs. Removing the expanded Siwa buffer tile (Clean-209) and ambiguous Suez compound (Strict-208) shrinks denominators ($630 \to 627 \to 624$) with negligible impact on unflagged ensembles ($+0.01$--$0.03$\,pp); exact excluded chip IDs appear in Appendix~\ref{app:audits}.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Fixed-Final Mechanism and Schedule Hierarchical Contrasts (33 Clusters $\times$ $N$ Seeds \& 162-Cluster Clean-209)}
+\label{tab:mechanism_contrasts}
+{\scriptsize\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{0.92}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\multicolumn{5}{l}{\emph{Panel A: Mechanism Family Contrasts (7-Row Holm Family, 33 Clusters $\times$ 3 Seeds)}} \\
+\midrule
+\textbf{Paired Contrast} & \textbf{Pooled $\Delta$ [95\% CI] ($p_{\mathrm{cl}}$ / $p_{\mathrm{H}}$)} & \textbf{ClusterMn (33) $\Delta$ ($p_{\mathrm{cl}}$ / $p_{\mathrm{H}}$)} & \textbf{Cl.\ ($+$/$-$/$0$) / Med ($p_W$)} & \textbf{MDE$_{80\%}$ / Clean-209 $\Delta$ ($p_{\mathrm{boot}}$ / $p_{\mathrm{H}}$)} \\
+\midrule
+Source-FT vs.\ Target U-Net (5\,st.) & \textbf{$+0.4428$} [$+0.287, +0.577$] (0.001 / \textbf{0.007}) & \textbf{$+0.3572$} (0.001 / \textbf{0.007}) & 27/4/2 / $+0.407$ (0.0001) & 21.1\,pp / \textbf{$-66.99$\,pp} (0.001 / \textbf{0.005}) \\
+DINOv2 Src$\to$Tgt vs.\ Scratch (5\,st.) & \textbf{$+0.2150$} [$+0.088, +0.327$] (0.001 / \textbf{0.007}) & \textbf{$+0.2113$} (0.001 / \textbf{0.007}) & 25/4/4 / $+0.216$ (0.0001) & 17.0\,pp / \textbf{$-13.88$\,pp} (0.001 / \textbf{0.005}) \\
+DINOv2 Src$\to$Tgt vs.\ Scratch (All)$^{\dagger}$ & $+0.0652$ [$+0.005, +0.195$] (0.039 / 0.117) & \textbf{$+0.1013$} (0.001 / \textbf{0.007}) & 22/5/6 / $+0.042$ (0.0003) & 14.0\,pp / $+1.44$\,pp (0.312 / 0.936) \\
+DINOv2 Src$\to$Tgt vs.\ Source-FT ($3{\times}10^{-4}$, $s{=}42$, All) & $+0.0159$ [$-0.123, +0.201$] (0.950 / 1.000) & $+0.0124$ (0.850 / 0.850) & 11/18/4 / $-0.034$ (0.7983) & 23.5\,pp / $+0.64$\,pp (0.614 / 1.000) \\
+Source-FT RGB vs.\ Source-FT 6B ($3{\times}10^{-4}$, $s{=}42$, All) & $-0.0128$ [$-0.130, +0.066$] (0.958 / 1.000) & $+0.0496$ (0.288 / 0.576) & 16/12/5 / $0.000$ (0.2545) & 14.0\,pp / $+2.39$\,pp (0.128 / 0.512) \\
+Source-FT ($5{\times}10^{-5}$) vs.\ ($3{\times}10^{-4}$) (20\,st.)* & \textbf{$+0.1050$} [$+0.021, +0.221$] (0.001 / \textbf{0.007}) & \textbf{$+0.1413$} (0.002 / \textbf{0.010}) & 24/5/4 / $+0.037$ (0.0001) & 14.8\,pp / $+2.23$\,pp (0.024 / 0.120) \\
+DINOv2 Src$\to$Tgt vs.\ Source-FT ($5{\times}10^{-5}$, 20)* & \textbf{$-0.0871$} [$-0.156, -0.030$] (0.001 / \textbf{0.007}) & $-0.0897$ (0.017 / 0.051) & 4/25/4 / $-0.046$ (0.0012) & 9.1\,pp / $-0.32$\,pp (0.875 / 1.000) \\
+\midrule
+\multicolumn{5}{l}{\emph{Panel B: Joint Schedule \& Architecture Contrasts (6-Row Holm Family; Source-FT = $3{\times}10^{-4}$, $s{=}42$ Init)}} \\
+\midrule
+\textbf{Paired Contrast (Budget, $N$ Seeds)} & \textbf{Pooled $\Delta$ [95\% CI] ($p$ / $p_{\mathrm{H}}$)} & \textbf{ClusterMn (33) $\Delta$ [95\% CI] ($p$ / $p_{\mathrm{H}}$)} & \textbf{Clean-209 $\Delta$ ($p_{\mathrm{boot}}$ / $p_{\mathrm{H}}$)} & \textbf{All-210 $\Delta$FPR ($p$)} \\
+\midrule
+DINOv2-50 vs.\ Source-FT-cos (20, 10s) & $-0.1023$ [$-0.212, +0.014$] (0.080 / 0.400) & $-0.1136$ [$-0.216, -0.011$] (0.034 / 0.170) & $+2.06$\,pp (0.020 / 0.087) & $+2.38$\,pp (0.026) \\
+DINOv2-80 vs.\ Source-FT-cos (20, 10s)* & $-0.0534$ [$-0.147, +0.051$] (0.258 / 0.774) & $-0.0625$ [$-0.158, +0.035$] (0.182 / 0.546) & $+0.72$\,pp (0.431 / 1.000) & $+1.00$\,pp (0.368) \\
+Source-FT-cos vs.\ Target (20, 10s) & \textbf{$+0.1360$} [$+0.024, +0.285$] (0.007 / \textbf{0.042}) & \textbf{$+0.1281$} [$+0.050, +0.209$] (0.002 / \textbf{0.012}) & \textbf{$-19.76$\,pp} (0.001 / \textbf{0.006}) & \textbf{$-19.71$\,pp} (0.0002) \\
+DINOv2 (FP32) vs.\ Target (arch., All, 3s) & $-0.0086$ [$-0.122, +0.134$] (0.794 / 1.000) & $-0.0375$ [$-0.129, +0.064$] (0.409 / 0.818) & $-2.39$\,pp (0.017 / 0.087) & $-1.90$\,pp (0.115) \\
+Source-FT vs.\ DINOv2 (FP32, All, 3s) & $+0.0742$ [$-0.064, +0.175$] (0.185 / 0.740) & $+0.0983$ [$-0.011, +0.211$] (0.072 / 0.288) & $+0.96$\,pp (0.399 / 1.000) & $+0.48$\,pp (0.720) \\
+DINOv2 Src$\to$Tgt vs.\ Source-FT (All, 3s) & $+0.0159$ [$-0.123, +0.201$] (0.950 / 1.000) & $+0.0124$ [$-0.100, +0.124$] (0.850 / 0.850) & $+0.64$\,pp (0.614 / 1.000) & $+1.11$\,pp (0.448) \\
+\midrule
+\multicolumn{5}{l}{\emph{Panel C: Source-Paired CV $1{\times}10^{-4}$ vs.\ Default $3{\times}10^{-4}$ \& Unsupervised TTA (3 Seeds; Exact 162-Cluster Paired Control FPR@5, 5-Row Holm)}} \\
+\midrule
+\textbf{Paired Contrast (3 Source-Paired Seeds)} & \textbf{3-Seed Pooled $\Delta$IoU (Per-Seed Diffs)} & \textbf{Clean-209 $\Delta$ [162-Cl.\ 95\% CI]} & \textbf{Clean-209 ($p_{\mathrm{boot}}$ / $p_{\mathrm{perm}}$ / $p_{\mathrm{H}}$)} & \textbf{All-210 $\Delta$FPR ($p_{\mathrm{boot}}$)} \\
+\midrule
+CV $10^{-4}$ (All) vs.\ Default $3{\times}10^{-4}$ (All) & $+0.0393$ ($-0.033$ / $+0.153$ / $-0.002$) & $-0.64$\,pp [$-1.55, +0.34$] & 0.254 / 0.352 / 0.254 & $-0.63$\,pp (0.254) \\
+CV $10^{-4}$ (All) vs.\ TgtW + AdaBN & $-0.0112$ ($-0.043$ / $+0.070$ / $-0.061$) & \textbf{$-7.81$\,pp} [$-10.87, -4.42$] & 0.001 / 0.0004 / \textbf{0.005} & \textbf{$-8.25$\,pp} (0.001) \\
+CV $10^{-4}$ (All) vs.\ TgtW + TENT & $-0.0114$ ($-0.045$ / $+0.072$ / $-0.062$) & \textbf{$-7.02$\,pp} [$-10.13, -3.78$] & 0.001 / 0.0004 / \textbf{0.005} & \textbf{$-7.46$\,pp} (0.001) \\
+CV $10^{-4}$ (20\,st.) vs.\ TgtW + AdaBN & $+0.0082$ ($-0.016$ / $+0.023$ / $+0.018$) & \textbf{$-7.66$\,pp} [$-10.26, -5.09$] & 0.001 / 0.0002 / \textbf{0.005} & \textbf{$-8.10$\,pp} (0.001) \\
+CV $10^{-4}$ (20\,st.) vs.\ TgtW + TENT & $+0.0079$ ($-0.018$ / $+0.025$ / $+0.017$) & \textbf{$-6.86$\,pp} [$-9.42, -4.27$] & 0.001 / 0.0002 / \textbf{0.005} & \textbf{$-7.30$\,pp} (0.001) \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Inference:} Panels~A--B use two-level percentile hierarchical bootstrap ($B{=}2{,}000$, floor $0.0010$) for positive-chip IoU and spatial-only 162-cluster paired bootstrap ($B{=}3{,}000$, fixed seeds on equal-seed pairings) for Clean-209/All-210 control FPR, with scoped Holm adjustment ($p_{\mathrm{H}}$) per panel column; Cl.\ ($+$/$-$/$0$) reports 33-cluster wins/losses/ties, Med is median cluster shift, and $p_W$ is Wilcoxon signed-rank $p$. Panel~C reports exact 162-cluster paired control-FPR bootstrap ($B{=}2{,}000$, fixed seeds) and sign-flip permutation ($5{,}000$ draws, 5-row Holm) directly from logged per-chip control flags alongside 3-seed point $\Delta$IoU and per-seed diffs ($\{42, 7, 2024\}$; 33-cluster IoU CIs require external pixel-mask archives). $^{\dagger}$Against Checkpointed FP32 $N{=}3$ DINOv2-LoRA (0.6142), DINOv2 Src$\to$Tgt gains $+0.0902$ [$+0.018, +0.204$] ($p_{\mathrm{cl}}{=}0.004$, 23/4/6 $+$/$-$/$0$, $p_W{=}0.0001$). *Exploratory post-hoc $lr{=}5{\times}10^{-5}$ and 80-ep controls.}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{fig4_qualitative_predictions.png}
+\caption{Qualitative 2022 test predictions under the primary \textbf{Fixed-Final} protocol (seed=42 checkpoints) across (1) an Egyptian utility site, (2) an Algerian utility site, (3) an Egyptian small conf=B urban/agricultural plot, and (4) an Algerian adjacent hard negative (exact chip IDs in Appendix~\ref{app:audits}). Panels plot raw binary pixel overlays ($\mathrm{sum} > 0$) without the $\ge 5$\,px chip-FPR floor, contrasting U-Net's rectilinear edges against DINOv2-LoRA's rounded stride-14 boundaries. In Row~1, adjacent array blocks visible in 2022 imagery lie outside the 2016--2018 ground-truth polygon mask (detected by DINOv2-LoRA and zero-shot Source U-Net); in Row~3, neural models miss the tiny red polygon while U-Nets fire on an adjacent urban roof.}
+\label{fig:qualitative_predictions}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.96\textwidth]{fig9_prithvi_calibration.png}
+\caption{Mechanistic probability-calibration audit of 113-site Fixed-Final DINOv2-LoRA vs.\ Prithvi-100M (6B LoRA, RGB LoRA, 6B Probe; 3-seed means over 46 positive Sahara test chips and 210 desert controls): (a) foreground predicted probability distribution (\% per bin) showing DINOv2-LoRA saturated near 1.0 (median 0.989; 26.4\% $<0.50$: 6.7\% in $[0.10, 0.50)$ and 19.8\% $<0.10$) vs.\ 56.1\%--62.9\% of Prithvi foreground pixels sitting below 0.50 (medians 0.236--0.384; for Prithvi-6B LoRA, 16.9\% sit in $[0.10, 0.50)$ and 39.8\% sit $<0.10$); (b) threshold sweep ($\tau \in [0.05, 0.95]$) showing DINOv2-LoRA peaking near $\tau^*{=}0.55$ (0.6148 at 1.27\% exact FPR@5) while Prithvi-6B LoRA/Probe peak at $\tau^*{=}0.10$ ($+7.37$ / $+12.37$\,pp IoU at 16.19\% / 25.24\% exact FPR@5).}
+\label{fig:prithvi_calibration}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Extended Sensitivity Sweeps and Three-Seed Low-Shot Controls (Fixed-Final Primary vs.\ Secondary Test@MA)}
+\label{tab:extended_controls}
+{\scriptsize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{0.92}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Model \& Control Variant} & \textbf{Budget} & \textbf{Fin IoU $\pm$ SD} & \textbf{Fin SiteMn / AP} & \textbf{Fin FPR@5 [k/n]} & \textbf{Test@MA IoU (FPR@5)} \\
+\midrule
+\multicolumn{6}{l}{\emph{Non-Neural Normalization Controls (Direct Evaluation)}} \\
+\midrule
+Spectral Threshold (Target-Welford) & 0 sites & 0.0079 $\pm$ --- & 0.011 / --- & 31.43\% [66/210] & --- \\
+Spectral Threshold (Per-Chip Z) & 0 sites & 0.1011 $\pm$ --- & 0.066 / --- & 98.57\% [207/210] & --- \\
+Pixel Random Forest (Target-Welford) & 267 ch. & 0.2295 $\pm$ --- & 0.300 / 0.339 & 72.86\% [153/210] & --- \\
+Pixel Random Forest (Per-Chip Z) & 267 ch. & 0.2151 $\pm$ --- & 0.220 / 0.368 & 100.0\% [210/210] & --- \\
+\midrule
+\multicolumn{6}{l}{\emph{Extended Optimizer, Full Fine-Tuning, and Prithvi Spectral / HLS Sweeps (3 Seeds)}} \\
+\midrule
+DINOv2 + ConvProbe ($lr{=}10^{-3}$) & 20 sites & \textbf{0.5621 $\pm$ 0.0436} & \textbf{0.372 / 0.793} & 6.67\% [42/630] & \textbf{0.5625} (4.76\%) \\
+DINOv2 Full Fine-Tuning ($5{\times}10^{-5}$) & 5 sites & 0.1458 $\pm$ 0.1502 & 0.089 / 0.254 & 56.98\% [359/630] & 0.1561 (77.30\%) \\
+DINOv2 Full Fine-Tuning ($5{\times}10^{-5}$) & 20 sites & 0.3273 $\pm$ 0.0435 & 0.184 / 0.466 & 5.08\% [32/630] & 0.3587 (12.54\%) \\
+DINOv2 Full Fine-Tuning ($5{\times}10^{-5}$) & All (113) & 0.3598 $\pm$ 0.0646 & 0.222 / 0.581 & \textbf{2.54\%} [16/630] & 0.4518 (7.78\%) \\
+Prithvi-6B LoRA (Pretrain HLS Norm) & All (113) & 0.4231 $\pm$ 0.0469 & 0.219 / 0.706 & 5.24\% [33/630] & 0.3836 (24.60\%) \\
+Prithvi-RGB LoRA (Pretrain HLS Norm) & All (113) & 0.2952 $\pm$ 0.1387 & 0.169 / 0.623 & 7.46\% [47/630] & 0.2738 (34.44\%) \\
+Prithvi 4B No-SWIR LoRA (Welford) & 5 sites & 0.1748 $\pm$ 0.1188 & 0.180 / 0.247 & 26.67\% [168/630] & 0.1597 (51.27\%) \\
+Prithvi 4B No-SWIR LoRA (Welford) & 20 sites & 0.3653 $\pm$ 0.0059 & 0.221 / 0.538 & 15.24\% [96/630] & 0.3686 (26.51\%) \\
+Prithvi 4B No-SWIR LoRA (Welford) & All (113) & 0.3463 $\pm$ 0.0706 & 0.194 / 0.676 & 4.60\% [29/630] & 0.4286 (12.86\%) \\
+Prithvi-6B ConvProbe ($3{\times}10^{-4}$) & 20 sites & 0.2443 $\pm$ 0.0729 & 0.270 / 0.460 & 23.97\% [151/630] & 0.2328 (35.08\%) \\
+Prithvi-6B ConvProbe ($10^{-3}$) & 20 sites & 0.3102 $\pm$ 0.0249 & 0.267 / 0.555 & 12.54\% [79/630] & 0.2408 (28.25\%) \\
+\midrule
+\multicolumn{6}{l}{\emph{Three-Seed Low-Shot Controls: Schedule, Frozen-BN, Balanced-5, and BrightAug (5 and 20 Sites; 50-ep Standard in Table~\ref{tab:master_results})}} \\
+\midrule
+Source-FT U-Net (30\,ep, $3{\times}10^{-4}$) & 5 sites & \textbf{0.7070 $\pm$ 0.0204} & \textbf{0.564 / 0.860} & 5.87\% [37/630] & \textbf{0.7341} (11.43\%) \\
+Frozen-BN Source-FT U-Net (50\,ep) & 5 sites & 0.4302 $\pm$ 0.0055 & 0.428 / 0.651 & 3.02\% [19/630] & 0.7036 (23.65\%) \\
+Balanced-5 Source-FT U-Net (50\,ep) & 5 sites & 0.6945 $\pm$ 0.0139 & 0.558 / 0.857 & \textbf{1.59\%} [10/630] & 0.6635 (5.71\%) \\
+Balanced-5 DINOv2-LoRA (30\,ep) & 5 sites & 0.4243 $\pm$ 0.1321 & 0.298 / 0.783 & 25.40\% [160/630] & 0.4730 (20.16\%) \\
+Balanced-5 Target U-Net (50\,ep) & 5 sites & 0.0726 $\pm$ 0.0689 & 0.058 / 0.166 & 62.06\% [391/630] & 0.1065 (100.0\%) \\
+BrightAug Source-FT U-Net (50\,ep) & 5 sites & 0.6256 $\pm$ 0.0468 & 0.505 / 0.819 & 3.33\% [21/630] & 0.6556 (24.92\%) \\
+BrightAug Target U-Net (50\,ep) & 5 sites & 0.2763 $\pm$ 0.2025 & 0.181 / 0.472 & 61.90\% [390/630] & 0.2056 (82.70\%) \\
+Source-FT U-Net (30\,ep, $3{\times}10^{-4}$) & 20 sites & 0.7103 $\pm$ 0.0299 & 0.541 / 0.898 & 2.54\% [16/630] & 0.7071 (10.00\%) \\
+Frozen-BN Source-FT U-Net (50\,ep) & 20 sites & 0.6813 $\pm$ 0.1010 & 0.501 / 0.828 & 3.33\% [21/630] & 0.6354 (6.83\%) \\
+BrightAug Source-FT U-Net (50\,ep) & 20 sites & \textbf{0.7564 $\pm$ 0.0225} & \textbf{0.567 / 0.899} & \textbf{1.90\%} [12/630] & 0.6891 (\textbf{2.38\%}) \\
+BrightAug Target U-Net (50\,ep) & 20 sites & 0.5892 $\pm$ 0.0482 & 0.424 / 0.772 & 20.95\% [132/630] & 0.4301 (35.87\%) \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Control definitions:} Balanced-5 augments the 5-site training subset with additional desert negative chips sampled from the MENA training pool to raise negative coverage. BrightAug applies random global gain ($\mathcal{U}[0.85, 1.15]$), global bias ($\mathcal{U}[-0.25, 0.25]$), per-channel gain ($\mathcal{U}[0.85, 1.15]$), and per-channel Gaussian bias ($\mathcal{N}(0, 0.15)$) to standardized chips. An earlier 30-ep DINOv2-LoRA control sweep at 113 sites scored 0.6264 $\pm$ 0.0380 (1.59\% FPR@5). Full multi-column breakdowns appear in the repository certified reference tables.}
+\end{table}
+
+\FloatBarrier
+\section{Exploratory Out-of-Region External Desert Check and Normalization Controls}
+\label{app:external}
+
+To test out-of-region generalization without retraining, we evaluate locked checkpoints on an exploratory 73-chip 2022 Sentinel-2 L2A partition (SHA-256 lock details and site identifiers in Appendix~\ref{app:audits}) using both fixed 0.50 and out-of-sample leave-one-complex-out (LCO-Th) thresholds. The partition spans 15 ML-derived TZ-SAM complexes \cite{tzsam2024} (38 positive chips, 3,908\,ha; 12 of 15 built before 2019) and 35 valid background controls covering sand dunes, gravel and sabkha, bare rock, and urban terrain. All complexes sit at least 58.9\,km from every benchmark polygon; because Oman and Tunisia also appear in MENA training, the split is spatially disjoint rather than strictly country-held-out.
+
+Four factors shape external transfer across Table~\ref{tab:external_eval} and Figs.~\ref{fig:option_a_external}--\ref{fig:external_heatmap} (Table~\ref{tab:external_eval} also reports Israel AP separately as the largest single external positive slice, $n{=}11$ chips). First, one Oman complex (8 chips, 32.5\% of external pixel mass) depicts enclosed bright-white solar-thermal glasshouses rather than open-rack PV; excluding it post hoc retains 14 open-rack PV complexes (Ex-GH), evaluated against all 35 controls (F35) and the 32 non-Oman controls (F32). Second, TZ-SAM masks are ML-derived and exhibit strong threshold sensitivity: under out-of-sample LCO-Th calibration, Prithvi-6B LoRA climbs from 0.14 to 0.37 IoU and DINOv2-Probe rises from 0.40 to 0.63. Third, 14-complex confidence intervals remain wide, leaving no detectable gap among locked Source-FT RGB (0.47), warm-started DINOv2-LoRA (0.45), and scratch DINOv2-LoRA (0.43) ($p{\ge}0.71$); notably, zero-shot temperate DINOv2-LoRA (0.58 GulfW / 0.60 ExtW) outscores all MENA-fine-tuned DINOv2 checkpoints (0.43--0.53), suggesting that full-budget Jordan/UAE fine-tuning specializes representations toward Gulf desert backgrounds at some cost to broader out-of-region transfer. Fourth, inference-only normalization and AdaBN/TENT controls (Table~\ref{tab:external_eval}, Panel~B) are directionally consistent with our Sahara findings: across three temperate source seeds, strictly inductive leave-one-country-out AdaBN and TENT lift zero-shot Source U-Net 6B to 0.40--0.41 IoU ($+14$ to $+15$\,pp, winning 13 of 14 complexes), though across the exploratory 133-contrast grid, $B{=}2{,}000$ caps the minimum achievable Holm $p$-value at $133/1000.5{=}0.133$ (zero power at $\alpha{=}0.05$, making all external contrasts strictly descriptive). Inference-only AdaBN does not significantly alter fine-tuned models ($p{\ge}0.14$), and conservative Gulf-CV $1{\times}10^{-4}$ Source-FT tracks above default $3{\times}10^{-4}$ with overlapping 14-complex CIs (0.33 [0.16, 0.59] vs.\ 0.26 [0.13, 0.52] locked; 0.40 vs.\ 0.32 under inductive AdaBN).
+
+\begin{table}[!htbp]
+\centering
+\caption{Exploratory Locked 6-Country External Desert Check and Inference-Only Normalization Controls (14 Open-Rack Complexes)}
+\label{tab:external_eval}
+{\scriptsize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{0.92}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+\multicolumn{7}{l}{\emph{Panel A: Locked GulfW / SrcW External Evaluation (14 Open-Rack Complexes; Per-Country Heatmap in Fig.~\ref{fig:external_heatmap})}} \\
+\midrule
+\textbf{Model \& Variant} & \textbf{Ckpt / Norm} & \textbf{Ex-GH Pos-IoU [14-Cplx CI]} & \textbf{LCO-Th IoU} & \textbf{Ex-GH AP [95\% CI]} & \textbf{ISR AP} & \textbf{Ex-GH M6 / F35} \\
+\midrule
+DINOv2-LoRA Src (Zero, 1s) & Fin / SrcW & 0.4959 [0.390, 0.660] & 0.6019 & 0.783 [0.707, 0.865] & 0.804 & 0.498 / 8.6\% \\
+DINOv2-LoRA Src (Zero, 1s) & Fin / GulfW & \textbf{0.5755} [0.457, 0.702] & \textbf{0.6672} & \textbf{0.831} [0.745, 0.895] & 0.868 & 0.617 / 2.9\% \\
+DINOv2-LoRA Src$\to$Tgt (5, 3s) & Fin / GulfW & 0.5198 [0.369, 0.680] & 0.6083 & 0.767 [0.678, 0.851] & 0.825 & \textbf{0.621} / \textbf{0.0\%} \\
+DINOv2-LoRA Src$\to$Tgt (20, $3{\times}10^{-4}$, 3s) & Fin / GulfW & 0.3884 [0.215, 0.627] & 0.4922 & 0.712 [0.574, 0.858] & 0.789 & 0.456 / \textbf{0.0\%} \\
+DINOv2-LoRA Src$\to$Tgt (20, $5{\times}10^{-5}$, 3s)* & Fin / GulfW & 0.5304 [0.387, 0.706] & 0.6255 & 0.804 [0.701, 0.892] & 0.866 & 0.589 / \textbf{0.0\%} \\
+DINOv2-LoRA Src$\to$Tgt (All, 3s) & Fin / GulfW & 0.4526 [0.308, 0.657] & 0.5914 & 0.796 [0.674, 0.875] & \textbf{0.873} & 0.556 / 1.0\% \\
+DINOv2-LoRA (All, Scratch, 3s) & Fin / GulfW & 0.4287 [0.295, 0.619] & 0.5660 & 0.754 [0.629, 0.873] & 0.739 & 0.572 / \textbf{0.0\%} \\
+DINOv2 + ConvProbe (All, 3s) & Fin / GulfW & 0.4010 [0.275, 0.580] & 0.6300 & 0.826 [0.751, 0.877] & 0.831 & 0.536 / \textbf{0.0\%} \\
+\midrule
+Source U-Net 6B (Zero, 3s) & Best / SrcW & 0.3050 [0.146, 0.514] & 0.3376 & 0.619 [0.372, 0.714] & 0.498 & 0.348 / 3.8\% \\
+Source U-Net 6B (Zero, 3s) & Best / GulfW & 0.2592 [0.091, 0.446] & 0.3029 & 0.557 [0.273, 0.662] & 0.744 & 0.310 / 1.0\% \\
+Target U-Net 6B (All, 3s) & Fin / GulfW & 0.2446 [0.117, 0.540] & 0.2914 & 0.564 [0.368, 0.761] & 0.643 & 0.427 / \textbf{0.0\%} \\
+Target U-Net RGB (All, 3s) & Fin / GulfW & 0.4364 [0.250, 0.633] & 0.4700 & 0.703 [0.565, 0.827] & 0.647 & 0.526 / \textbf{0.0\%} \\
+Source-FT U-Net RGB (All, 3s) & Fin / GulfW & 0.4730 [0.328, 0.595] & 0.5150 & 0.774 [0.673, 0.879] & 0.776 & 0.572 / 1.9\% \\
+Source-FT 6B (src-paired, CV $10^{-4}$, 5, 3s) & Fin / GulfW & 0.3963 [0.172, 0.641] & 0.4255 & 0.662 [0.383, 0.796] & 0.819 & 0.546 / 14.3\% \\
+Source-FT 6B (src-paired, CV $10^{-4}$, 20, 3s) & Fin / GulfW & 0.3519 [0.157, 0.581] & 0.3811 & 0.651 [0.366, 0.804] & 0.828 & 0.505 / 4.8\% \\
+Source-FT 6B (src-paired, CV $10^{-4}$, All, 3s) & Fin / GulfW & 0.3250 [0.164, 0.588] & 0.3601 & 0.692 [0.459, 0.828] & 0.774 & 0.501 / 1.0\% \\
+Source-FT 6B (src-paired, $3{\times}10^{-4}$, All, 3s) & Fin / GulfW & 0.2596 [0.129, 0.522] & 0.2987 & 0.609 [0.379, 0.791] & 0.754 & 0.478 / 3.8\% \\
+Source-FT 6B (20, $5{\times}10^{-5}$, 3s)* & Fin / GulfW & 0.4047 [0.190, 0.616] & 0.4384 & 0.662 [0.377, 0.817] & 0.841 & 0.553 / 1.9\% \\
+Source-FT 6B ($s{=}42$ init, All, 3s) & Fin / GulfW & 0.2219 [0.097, 0.508] & 0.2618 & 0.632 [0.372, 0.792] & 0.794 & 0.451 / \textbf{0.0\%} \\
+AdaBN-Init+Frozen-BN (All, 3s) & Fin / GulfW & 0.3221 [0.167, 0.611] & 0.3558 & 0.703 [0.465, 0.853] & 0.749 & 0.525 / \textbf{0.0\%} \\
+\midrule
+Prithvi-6B LoRA (All, 3s) & Fin / GulfW & 0.1405 [0.035, 0.376] & 0.3720 & 0.618 [0.488, 0.761] & 0.734 & 0.241 / 1.9\% \\
+Prithvi-RGB LoRA (All, 3s) & Fin / GulfW & 0.1431 [0.034, 0.367] & 0.2466 & 0.401 [0.236, 0.684] & 0.475 & 0.275 / 4.8\% \\
+Prithvi-6B ConvProbe (All, 3s) & Fin / GulfW & 0.1913 [0.075, 0.418] & 0.3489 & 0.561 [0.365, 0.766] & 0.765 & 0.280 / 9.5\% \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{5pt}
+{\scriptsize\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{0.92}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllccccc}
+\toprule
+\multicolumn{8}{l}{\emph{Panel B: Inference-Only External Normalization and Unsupervised AdaBN/TENT Controls (Descriptive Raw $p$ vs.\ Locked GulfW)}} \\
+\midrule
+\textbf{Model / Cohort} & \textbf{Control} & \textbf{Pool / Protocol} & \textbf{Ex-GH IoU [14-Cplx CI]} & \textbf{LCO-Th} & \textbf{Ex-GH AP} & \textbf{F35 / F32} & \textbf{Paired $\Delta$ vs.\ GulfW (raw $p$, $+$/$-$/$0$)} \\
+\midrule
+\multicolumn{8}{l}{\emph{Zero-Shot Source U-Net 6B (3 Temperate Seeds; Locked GulfW Reference = 0.2592 IoU)}} \\
+\quad (Zero, 3s) & ExtW & Transd.\ 73 & 0.3273 [0.147, 0.528] & 0.3569 & 0.602 & 0.0\% / 0.0\% & $+6.8$\,pp (0.018, 9/4/1) \\
+\quad (Zero, 3s) & ExtW+AdaBN & Transd.\ 73 & 0.3980 [0.196, 0.598] & 0.4352 & 0.648 & 4.8\% / 5.2\% & $+13.9$\,pp (0.003, 14/0/0) \\
+\quad (Zero, 3s) & ExtW+TENT & Transd.\ 73 & 0.3905 [0.189, 0.586] & 0.4232 & 0.643 & 1.0\% / 1.0\% & $+13.1$\,pp (0.003, 14/0/0) \\
+\quad (Zero, 3s) & ExtW+AdaBN & Transd.\ Ex-GH 65 & 0.4653 [0.272, 0.654] & 0.5019 & 0.709 & 8.6\% / 9.4\% & $+20.6$\,pp (0.001, 14/0/0) \\
+\quad (Zero, 3s) & ExtW+TENT & Transd.\ Ex-GH 65 & 0.4457 [0.248, 0.642] & 0.4820 & 0.701 & 1.9\% / 2.1\% & $+18.7$\,pp (0.001, 14/0/0) \\
+\quad (Zero, 3s) & LOCO-ExtW & Inductive LOCO & 0.3036 [0.124, 0.500] & 0.3329 & 0.572 & 1.9\% / 0.0\% & $+4.4$\,pp (0.074, 7/5/2) \\
+\quad (Zero, 3s) & LOCO+AdaBN & Inductive LOCO & 0.4101 [0.213, 0.610] & 0.4500 & 0.659 & 7.6\% / 8.3\% & $+15.1$\,pp (0.001, 13/1/0) \\
+\quad (Zero, 3s) & LOCO+TENT & Inductive LOCO & 0.3962 [0.186, 0.598] & 0.4289 & 0.639 & 1.9\% / 1.0\% & $+13.7$\,pp (0.001, 13/1/0) \\
+\quad (Zero, 3s) & PerChipZ & Per-Chip & 0.2097 [0.090, 0.420] & 0.2472 & 0.499 & 11.4\% / 12.5\% & $-4.9$\,pp (0.746, 7/7/0) \\
+\midrule
+Target U-Net 6B (All, 3s) & ExtW+AdaBN / LOCO+AdaBN & Transd.\ / LOCO & 0.4185 / 0.3094 & 0.4761 / 0.3651 & 0.720 / 0.631 & 1.0\% / 2.1\% F32 & $+17.4$ / $+6.5$\,pp ($p{=}0.138$ / $0.414$) \\
+Source-FT 6B (CV $10^{-4}$, All, 3s) & ExtW+AdaBN / LOCO+AdaBN & Transd.\ / LOCO & 0.3991 / 0.4030 & 0.4422 / 0.4447 & 0.766 / 0.733 & 0.0\% / 2.1\% F32 & $+7.4$ / $+7.8$\,pp ($p{=}0.325$ / $0.459$) \\
+Source-FT 6B ($3{\times}10^{-4}$, All, 3s) & ExtW+AdaBN / LOCO+AdaBN & Transd.\ / LOCO & 0.3490 / 0.3228 & 0.4109 / 0.3723 & 0.756 / 0.683 & 2.1\% / 5.2\% F32 & $+8.9$ / $+6.3$\,pp ($p{=}0.351$ / $0.555$) \\
+Source-FT 6B (20, $5{\times}10^{-5}$, 3s)* & ExtW / LOCO+TENT & Transd.\ / LOCO & 0.4855 / 0.4764 & 0.5217 / 0.5197 & 0.769 / 0.747 & 2.1\% / 6.2\% F32 & $+8.1$ / $+7.2$\,pp ($p{=}0.345$ / $0.448$) \\
+Source-FT RGB (All, 3s) & ExtW / GulfW+AdaBN & Transd.\ 73 & 0.3677 / 0.4011 & 0.4131 / 0.4497 & 0.721 / 0.725 & 0.0\% / 0.0\% F32 & $-10.5$ / $-7.2$\,pp ($p{=}0.045$ / $0.396$) \\
+\midrule
+DINOv2-LoRA Src (Zero, 1s) & ExtW / LOCO-ExtW & Transd.\ / LOCO & \textbf{0.6029} / 0.5954 & \textbf{0.6776} / 0.6745 & \textbf{0.825} / \textbf{0.830} & 0.0\% / 0.0\% F32 & $+2.7$ / $+2.0$\,pp ($p{=}0.276$ / $0.408$) \\
+DINOv2-LoRA Src$\to$Tgt (All, 3s) & ExtW / LOCO-ExtW & Transd.\ / LOCO & 0.4742 / 0.4671 & 0.5821 / 0.5855 & 0.793 / 0.796 & 1.0\% / 1.0\% F32 & $+2.2$ / $+1.4$\,pp ($p{=}0.441$ / $0.600$) \\
+DINOv2-LoRA Scratch (All, 3s) & ExtW / LOCO-ExtW & Transd.\ / LOCO & 0.4591 / 0.4417 & 0.5669 / 0.5538 & 0.757 / 0.746 & 0.0\% / 0.0\% F32 & $+3.0$ / $+1.3$\,pp ($p{=}0.569$ / $0.820$) \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{3pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Protocols \& inference:} Ex-GH excludes the 8 Oman solar-thermal glasshouse chips and retains 14 open-rack complexes (30 positive chips; Ex-GH M6 averages ISR, TUN, MRT, NAM, PER, and open-rack OMN). Panel~B evaluates inference-only controls (0 target labels; TENT: 3 epochs, $lr{=}10^{-4}$ on BatchNorm affine parameters). Transd.\ 73 adapts over all 73 external chips; Transd.\ Ex-GH 65 excludes glasshouses; Inductive LOCO adapts each country solely on the other 5 countries' non-glasshouse chips. On dual-control rows (Ctrl1 / Ctrl2), F35/F32 reports F32 for each control. All Panel~B $p$-values are unadjusted descriptive two-sided bootstrap $p$ ($B{=}2{,}000$, floor $0.001$): across the full 133-contrast grid, the floor caps the minimum achievable Holm $p$-value at $p_{\mathrm{H}}^{(133)}{=}0.133$ (zero power at $\alpha{=}0.05$; all fine-tuned and DINOv2 rows yield $p_{\mathrm{H}}^{(133)}{=}1.000$), whereas the scoped 9-contrast Source U-Net 6B family gives $p_{\mathrm{H}}{=}0.009$ for the four floor-hitting AdaBN/TENT rows (13/1/0 to 14/0/0 complex wins). *Exploratory post-hoc $lr{=}5{\times}10^{-5}$ sweeps.}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig7_mechanisms_and_external.png}
+\caption{Exploratory mechanism and out-of-region synthesis: (a) In-region Sahara (EG+DZ) Fixed-Final mechanism isolations, including 3-seed source-paired CV-selected $1{\times}10^{-4}$ Source-FT (0.7409 at 20 sites, 0.7216 at All 113 sites) alongside matched source-paired $3{\times}10^{-4}$ (0.6822), $s{=}42$-init $3{\times}10^{-4}$, and exploratory *$lr{=}5{\times}10^{-5}$ (0.7921); and (b) Exploratory locked GulfW 14-complex ex-glasshouse external metrics with 95\% joint complex $\times$ seed CIs and threshold-free Ex-GH Pos-AP, comparing source-paired CV $1{\times}10^{-4}$ (0.325) directly against source-paired $3{\times}10^{-4}$ (0.260) (F32: 32 non-Oman controls; Table~\ref{tab:external_eval}).}
+\label{fig:option_a_external}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.78\textwidth]{fig8_external_country_heatmap.png}
+\caption{Out-of-region per-country test IoU breakdown across the six external desert countries (ISR, TUN, MRT, NAM, PER, and OMN*, where OMN* includes the 8 enclosed solar-thermal glasshouse chips representing 32.5\% of external pixel mass; summary metrics in Table~\ref{tab:external_eval}).}
+\label{fig:external_heatmap}
+\end{figure}
+
+\FloatBarrier
+\section{Ten-Seed 20-Site Ensembles and Paired Schedule Tests}
+\label{app:ten_seed_summary}
+
+Table~\ref{tab:ten_seed_summary} summarizes the seven 10-seed ensembles trained on 20 labeled MENA sites (seeds 7, 42, 101, 202, 303, 404, 505, 606, 707, and 2024) alongside their paired schedule contrasts. Under constant $3{\times}10^{-4}$, Source-FT degrades from Morocco-selected checkpoints to final epochs on 9 of 10 seeds (0.73 to 0.57 IoU; $p_t{=}0.008$ vs.\ cosine decay). Conversely, extending constant-LR DINOv2-LoRA to 80 epochs improves final IoU on all 10 seeds relative to 50 epochs (0.59 to 0.64). All 30 individual constant-LR 10-seed runs and all 72 individual 3-seed primary runs are archived verbatim in the repository's certified reference tables and JSON logs (see Appendix~\ref{app:audits}).
+
+\begin{table}[!htbp]
+\centering
+\vspace{-4pt}
+\caption{Ten-Seed 20-Site Ensembles (Fixed-Final Primary vs.\ Secondary Test@MA) and Paired Contrasts ($N{=}10$ Seeds)}
+\label{tab:ten_seed_summary}
+{\scriptsize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{0.84}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lccccc|c}
+\toprule
+\multicolumn{7}{l}{\emph{Panel A: Ten-Seed 20-Site Summary (Primary Fixed-Final and Secondary Morocco-Selected Test@MA)}} \\
+\midrule
+\textbf{Model (20 Sites, $N{=}10$ Seeds)} & \textbf{Fin IoU $\pm$ SD} & \textbf{Fin SiteMn} & \textbf{Fin AP} & \textbf{Fin FPR@5 [162-Cl.\ CI] (Med / IQR)} & \textbf{Fin ROC} & \textbf{Test@MA IoU (FPR@5)} \\
+\midrule
+DINOv2-LoRA (30\,ep, const) & 0.5406 $\pm$ 0.0588 & 0.369 & 0.808 & 4.52\% [0.86\%--10.46\%] (1.90\% / 1.67\%) & 0.905 & 0.5175 (5.33\%) \\
+DINOv2-LoRA (50\,ep, const) & 0.5903 $\pm$ 0.0445 & 0.423 & 0.826 & 4.19\% [1.32\%--7.94\%] (2.62\% / 2.50\%) & \textbf{0.926} & 0.5542 (\textbf{3.33\%}) \\
+DINOv2-LoRA (50\,ep, cosine) & 0.5457 $\pm$ 0.0444 & 0.373 & 0.819 & 3.24\% [0.94\%--6.60\%] (2.14\% / \textbf{1.67\%}) & 0.918 & 0.5193 (5.10\%) \\
+DINOv2-LoRA (80\,ep, const)* & 0.6392 $\pm$ 0.0299 & 0.469 & 0.821 & 2.81\% [0.92\%--5.02\%] (2.62\% / 2.02\%) & 0.921 & 0.5797 (5.14\%) \\
+Source-FT U-Net (50\,ep, cosine) & \textbf{0.6926 $\pm$ 0.0900} & \textbf{0.515} & \textbf{0.878} & \textbf{1.81\%} [\textbf{0.71\%--3.14\%}] (\textbf{1.90\%} / 1.79\%) & 0.889 & 0.7111 (6.48\%) \\
+Source-FT U-Net (50\,ep, const) & 0.5736 $\pm$ 0.1407 & 0.442 & 0.818 & 3.24\% [1.53\%--5.38\%] (2.86\% / 3.45\%) & 0.876 & \textbf{0.7333} (6.33\%) \\
+Target U-Net (50\,ep, cosine) & 0.5566 $\pm$ 0.0560 & 0.381 & 0.739 & 21.52\% [13.21\%--30.32\%] (21.67\% / 17.74\%) & 0.824 & 0.5089 (39.48\%) \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{1pt}
+{\scriptsize\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{0.83}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llccc}
+\toprule
+\multicolumn{5}{l}{\emph{Panel B: Ten-Seed Paired Contrasts Under Fixed-Final and Secondary Test@MA ($N{=}10$ Seeds, 11-Row Holm $p_{\mathrm{H}}^{(11)}$)}} \\
+\midrule
+\textbf{Paired 10-Seed Contrast} & \textbf{Protocol / Endpoint} & \textbf{Mean $\Delta$ (Wins)} & \textbf{Paired Tests ($p_t$, $p_W$; $p_{\mathrm{H}}^{(11)}$)} & \textbf{Secondary / FPR@5 Summary} \\
+\midrule
+Source-FT-50-const vs.\ Source-FT-50-cos & Fin / MA IoU & $-0.1190$ / $+0.0222$ & \textbf{$p_t{=}0.0084$}, $p_W{=}0.0039$ (\textbf{$p_{\mathrm{H}}{=}0.0273$}) / $p_t{=}0.343$ & Fin AP $-0.0603$, SiteMn $-0.0731$ \\
+DINOv2-80-const vs.\ DINOv2-50-const* & Fin / MA IoU & \textbf{$+0.0489$} / $+0.0255$ & \textbf{$p_t{=}0.0018$}, $p_W{=}0.0020$ (\textbf{$p_{\mathrm{H}}{=}0.0215$}) / $p_t{=}0.0441$ & Fin SiteMn $+0.0458$ ($p_W{=}0.0098$) \\
+DINOv2-80-const vs.\ Source-FT-50-const* & Fin IoU / SiteMn & $+0.0656$ / $+0.0264$ & $p_t{=}0.1735$, $p_W{=}0.2324$ ($p_{\mathrm{H}}{=}0.2324$) / $p_W{=}0.6250$ & Fin AP $+0.0030$ ($p_W{=}1.000$) \\
+DINOv2-50-const vs.\ Source-FT-50-cos & Fin IoU / SiteMn & $-0.1023$ (2/10) / $-0.0925$ (1/10) & $p_W{=}0.0195$ ($p_{\mathrm{H}}{=}0.0781$) / $p_W{=}0.0137$ & Fin AP: \textbf{$-0.0518$ (0/10, $p_W{=}0.0020$)} \\
+DINOv2-80-const vs.\ Source-FT-50-cos* & Fin IoU / SiteMn & $-0.0534$ (2/10) / $-0.0467$ (3/10) & $p_W{=}0.0840$ ($p_{\mathrm{H}}{=}0.1680$) / $p_W{=}0.0645$ & Fin AP: \textbf{$-0.0572$ (0/10, $p_W{=}0.0020$)} \\
+DINOv2-80-const vs.\ Source-FT-50-cos* & Fin FPR@5 / MA All-AP & $+1.00$\,pp (7/10) / $-0.0416$ & $p_W{=}0.0430$, $p_t{=}0.0376$ ($p_{\mathrm{H}}{=}0.1289$) / $p_W{=}0.1602$ & Test@MA IoU: $-0.1314$ ($p_W{=}0.0039$) \\
+DINOv2-50-const vs.\ Source-FT-50-cos & Fin Top5 ROC / MA FPR@5 & $+0.0367$ (9/10) / $-3.14$\,pp & $p_W{=}0.0059$ (\textbf{$p_{\mathrm{H}}{=}0.0352$}) / $p_W{=}0.2031$ & MA ROC CI: [$-0.027$, $+0.064$] (0.399) \\
+Source-FT-50-cos vs.\ Target-50-cos & Fin IoU / SiteMn / AP & \textbf{$+0.1360$ / $+0.1347$ / $+0.1396$} & \textbf{$p_W{=}0.0059$ ($p_{\mathrm{H}}{=}0.0352$)} / \textbf{$0.0039$ / $0.0020$} & Fin FPR@5 \textbf{$-19.71$\,pp} ($p_W{=}0.0020$) \\
+DINOv2-80-const vs.\ Target-50-cos* & Fin IoU / SiteMn / AP & \textbf{$+0.0826$ / $+0.0880$ / $+0.0823$} & \textbf{$p_W{=}0.0020$ ($p_{\mathrm{H}}{=}0.0215$)} / \textbf{$0.0020$ / $0.0020$} & Fin FPR@5 \textbf{$-18.71$\,pp} ($p_W{=}0.0020$) \\
+DINOv2-50-const vs.\ Target-50-cos & Fin AP / MA Top5 ROC & \textbf{$+0.0877$ (10/10) / $+0.1364$} & \textbf{$p_W{=}0.0020$ ($p_{\mathrm{H}}{=}0.0215$)} & ROC CI \textbf{[+0.071, +0.201]}; MA All-AP $+0.3048$ \\
+DINOv2-50-const vs.\ Target-50-cos & Fin / MA FPR@5 & \textbf{$-17.33$\,pp / $-36.14$\,pp} (10/10) & \textbf{$p_W{=}0.0020$ ($p_{\mathrm{H}}{=}0.0215$)} & McNemar $p{<}0.05$: 10/10 (MA), 8/10 (Fin) \\
+\bottomrule
+\end{tabular}}}
+\par\vspace{2pt}\noindent\parbox{\textwidth}{\footnotesize\raggedright \textbf{Notes:} 162-Cl.\ CI reports hierarchical 95\% bootstrap CIs over $n_{\mathrm{cl}}{=}162$ spatial control locations ($B{=}3{,}000$), paired with per-seed medians and IQRs ($Q_{75}{-}Q_{25}$) across $N{=}10$ seeds; both Fin FPR@5 and Test@MA FPR@5 use the matched 210-control denominator. In Panel~B, 11-row Holm $p_{\mathrm{H}}^{(11)}$ adjusts the primary Wilcoxon $p_W$ per row. *The 80-epoch DINOv2-LoRA schedule was added post hoc without an 80-epoch Target U-Net counterpart.}
+\vspace{-6pt}
+\end{table}
+
+\FloatBarrier
+\vspace{-6pt}
+\section{Test Curation, 54-Polygon \& Wetland Audits, Spatial Clustering, and Reproducibility}
+\label{app:audits}
+
+\textbf{Manifest Locking and Site Accounting.} Screening the initial 54 test polygons to \texttt{test\_\allowbreak curated\_\allowbreak 2022.geojson} (locked in \texttt{dataset\_\allowbreak lock.json}, SHA-256 \texttt{ee8a3c5d...}, with Welford moments in \texttt{norm\_\allowbreak stats.json} and unified FP32 evaluation in \texttt{eval\_\allowbreak saved\_\allowbreak checkpoints.py}) retains 39 positive sites: 30 in Algeria (1,236.34\,ha, 96.76\% GT area; all dated sites installed $\le$2018-07-30) and 9 in Egypt (4 utility arrays, 30.97\,ha; 5 small \texttt{conf=B} plots, 10.37\,ha). Spatial clustering ($<$2.5\,km centroid linkage) groups Algerian arrays into 24 clusters alongside 9 distinct Egyptian sites (33 clusters total). Qualitative panels in Fig.~\ref{fig:qualitative_predictions} depict \texttt{test\_10916} (EG utility), \texttt{test\_8113} (DZ utility), \texttt{test\_55520} (EG small \texttt{conf=B}), and \texttt{test\_8114} (DZ hard negative). Blinded visual screening of all 60 \texttt{hard\_negative\_adjacent} chips (\texttt{adj60\_2022\_blinded\_audit.png}) alongside all 150 pure-negative tiles confirmed 2022 alignment outside expanded Siwa PV (\texttt{test\_30042\_chip0001}, excluded in \texttt{clean-209}), Suez compound (\texttt{test\_55537\_chip0005}, excluded in \texttt{strict-208}), and adjacent Algerian compound \texttt{test\_8120\_chip0003} (116\,px DINOv2-All / 642\,px Target-20), alongside minor edge cases (\texttt{test\_30275} fencing and \texttt{test\_8119\_chip0001}). In Appendix~\ref{app:external}, the 73-chip external desert partition is locked in \texttt{external\_\allowbreak lock.json} (SHA-256 \texttt{e54094b2...}; unexported \texttt{tzsam\_45131}; excluded non-finite Atacama negative \texttt{ext\_neg\_0016}; Oman glasshouse \texttt{tzsam\_57011} vs.\ open-rack PV \texttt{tzsam\_52820}). Independent GPU replication ($s{=}42$) reproduces 20-site DINOv2-LoRA test IoU within $-0.0032$ (0.4953 vs.\ 0.4985).
+
+\textbf{54-Polygon Sensitivity and Wetland Control Audit.} Re-scoring 12 archived single-seed ($s{=}42$) checkpoints against the uncurated 54-polygon masks lowers pooled IoU by $-5.43$ to $-17.80$\,pp (all-12 Spearman $\rho{=}0.909$; 113-site $\rho{=}1.000$; full 12-checkpoint breakdown in \texttt{reports/paper\_draft/tables\_certified.md}, Table~M). Top-rank ordering is sensitive to curation artifacts: zero-shot DINOv2-LoRA Src (\texttt{Best Source-Val}) overtakes Source-FT 6B (0.6141 vs.\ 0.5717) because its broader recall (6.70\% vs.\ 1.91\% \texttt{c209}) overlaps more of the 7 duplicated Siwa footprints (0.1724 vs.\ 0.1360) with a smaller denominator penalty ($-10.12$ vs.\ $-17.20$\,pp), while zero-step Source U-Net 6B overtakes Source-FT RGB (0.5143 vs.\ 0.4964). Adding excluded wetland \texttt{test\_10942} as a hard negative (\texttt{c209 $\to$ c210}) leaves 113-site DINOv2-LoRA and Source-FT unflagged (0.0000) while adding $+0.41$--$0.47$\,pp to four other archived runs.
+
+\textbf{Artifact Reproducibility.} All scripts, SHA-256 locks, 65 top-level (66 total) JSON logs, contact sheets, and 8 figures (Figs.~\ref{fig:contrast_inversion}--\ref{fig:external_heatmap}) verify via:
+{\footnotesize\raggedright\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\topsep}{1pt}
+\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+    \item \verb|python reproduce.py --table| (multi-seed summary printer, mechanism isolations, external table, and hash verification);
+    \item \verb|python reproduce.py --figures --curves-only| (regenerates figures and verifies cached qualitative/calibration SHA-256 hashes);
+    \item \verb|python src/data/prepare_external_test.py --verify-only| (validates the 73-chip external lock SHA-256 and spatial disjointness);
+    \item \verb|python -m unittest discover -s tests -v| (validates configs, manifest SHA-256, markdown links, and provenance gates).
+\end{itemize}
+}
+
+\end{document}

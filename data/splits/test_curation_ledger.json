@@ -1,0 +1,1036 @@
+{
+  "source_geojson": "data/splits/test.geojson",
+  "draft_curated_geojson": "data/splits/test_curated_2022_draft.geojson",
+  "n_legacy_features": 54,
+  "n_draft_kept_features": 47,
+  "dropped_siwa_duplicates": [
+    "30045",
+    "30046",
+    "30048",
+    "30049",
+    "30051",
+    "30063"
+  ],
+  "excluded_non_pv_ids": [
+    "10942"
+  ],
+  "n_adjacent_hard_negatives": 52,
+  "contact_sheets": {
+    "adjacent_hard_negatives": "reports/test_curation_sheets/test_adj_hard_negatives_52.png",
+    "egypt_positive": "reports/test_curation_sheets/test_eg_positive_18.png"
+  },
+  "site_records": [
+    {
+      "unique_id": "26878",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 34.69274,
+      "centroid_lon": -0.59814,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "26883",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 34.69188,
+      "centroid_lon": -0.59906,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "26877",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 34.69054,
+      "centroid_lon": -0.60253,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30042",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.17846,
+      "centroid_lon": 25.51855,
+      "curation_action": "reannotate_2022_expansion",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30045",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.17848,
+      "centroid_lon": 25.51695,
+      "curation_action": "dedup_drop_siwa_repeat",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30046",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.1786,
+      "centroid_lon": 25.51561,
+      "curation_action": "dedup_drop_siwa_repeat",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30048",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.17753,
+      "centroid_lon": 25.51267,
+      "curation_action": "dedup_drop_siwa_repeat",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30049",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.17786,
+      "centroid_lon": 25.51433,
+      "curation_action": "dedup_drop_siwa_repeat",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30051",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.17838,
+      "centroid_lon": 25.51191,
+      "curation_action": "dedup_drop_siwa_repeat",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30063",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.17752,
+      "centroid_lon": 25.51579,
+      "curation_action": "dedup_drop_siwa_repeat",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55537",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 30.64215,
+      "centroid_lon": 32.20282,
+      "curation_action": "reannotate_2022_expansion",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55539",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 31.44958,
+      "centroid_lon": 31.47788,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30172",
+      "country": "DZ",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 35.67998,
+      "centroid_lon": 5.98614,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55519",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 30.15076,
+      "centroid_lon": 30.82727,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "10931",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 27.0467,
+      "centroid_lon": 27.96302,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55515",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 29.98973,
+      "centroid_lon": 31.43963,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "62848",
+      "country": "EG",
+      "install_da": "2017-01-31",
+      "confidence": "C",
+      "centroid_lat": 27.06077,
+      "centroid_lon": 33.88134,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8124",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 34.53238,
+      "centroid_lon": 0.80495,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30176",
+      "country": "DZ",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 34.86084,
+      "centroid_lon": 4.20251,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30275",
+      "country": "DZ",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 35.91899,
+      "centroid_lon": 7.87109,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8119",
+      "country": "DZ",
+      "install_da": "2018-05-23",
+      "confidence": "C",
+      "centroid_lat": 35.75085,
+      "centroid_lon": 0.08336,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "10942",
+      "country": "EG",
+      "install_da": "2017-05-04",
+      "confidence": "C",
+      "centroid_lat": 30.76383,
+      "centroid_lon": 32.35705,
+      "curation_action": "exclude_non_pv_wetlands",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8110",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 33.12557,
+      "centroid_lon": 3.35678,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8120",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 33.12718,
+      "centroid_lon": 3.35273,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8112",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 34.34135,
+      "centroid_lon": 3.16879,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "26879",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 27.24087,
+      "centroid_lon": -0.17369,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "26880",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 29.16989,
+      "centroid_lon": 0.24675,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "26881",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 27.18328,
+      "centroid_lon": 2.50421,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30168",
+      "country": "DZ",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 26.76824,
+      "centroid_lon": 0.13727,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "30443",
+      "country": "DZ",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 24.48899,
+      "centroid_lon": 9.46031,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55505",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 26.9498,
+      "centroid_lon": 28.29601,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55520",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 30.08443,
+      "centroid_lon": 31.40611,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55523",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 30.0588,
+      "centroid_lon": 30.91461,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55528",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 28.22973,
+      "centroid_lon": 28.90049,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55529",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 26.94001,
+      "centroid_lon": 28.27859,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55576",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 28.21509,
+      "centroid_lon": 28.93659,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "55587",
+      "country": "EG",
+      "install_da": "",
+      "confidence": "B",
+      "centroid_lat": 28.25316,
+      "centroid_lon": 29.1089,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "64566",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "D",
+      "centroid_lat": 28.45131,
+      "centroid_lon": -0.04681,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8109",
+      "country": "DZ",
+      "install_da": "2018-07-30",
+      "confidence": "C",
+      "centroid_lat": 31.21981,
+      "centroid_lon": 8.57486,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8111",
+      "country": "DZ",
+      "install_da": "2017-02-16",
+      "confidence": "C",
+      "centroid_lat": 33.13482,
+      "centroid_lon": 6.50772,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8116",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 26.99906,
+      "centroid_lon": 1.33501,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8118",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 33.12073,
+      "centroid_lon": 3.35987,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8121",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 22.84963,
+      "centroid_lon": 5.45024,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8122",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 27.90765,
+      "centroid_lon": -0.31744,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8123",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 27.75204,
+      "centroid_lon": -8.1539,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "10916",
+      "country": "EG",
+      "install_da": "2017-09-23",
+      "confidence": "A",
+      "centroid_lat": 27.93353,
+      "centroid_lon": 34.29855,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "10922",
+      "country": "EG",
+      "install_da": "2018-10-13",
+      "confidence": "C",
+      "centroid_lat": 24.4094,
+      "centroid_lon": 32.7081,
+      "curation_action": "reannotate_2022_expansion",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "10951",
+      "country": "EG",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 27.05754,
+      "centroid_lon": 28.19945,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8113",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 33.72994,
+      "centroid_lon": 2.81662,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8114",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 33.72528,
+      "centroid_lon": 2.80658,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8115",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 32.94471,
+      "centroid_lon": 0.55442,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8125",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 33.27383,
+      "centroid_lon": -0.37236,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8126",
+      "country": "DZ",
+      "install_da": "2018-01-21",
+      "confidence": "C",
+      "centroid_lat": 33.76017,
+      "centroid_lon": -0.74249,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    },
+    {
+      "unique_id": "8117",
+      "country": "DZ",
+      "install_da": "<2016-06",
+      "confidence": "A",
+      "centroid_lat": 34.34489,
+      "centroid_lon": 3.16379,
+      "curation_action": "verify_2022_geometry",
+      "annotator_a_status": "pending",
+      "annotator_b_status": "pending"
+    }
+  ],
+  "adjacent_hard_negative_reviews": [
+    {
+      "chip_id": "test_55505_chip0000",
+      "site_id": "test_55505",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55505_chip0001",
+      "site_id": "test_55505",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55505_chip0002",
+      "site_id": "test_55505",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55505_chip0003",
+      "site_id": "test_55505",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55505_chip0004",
+      "site_id": "test_55505",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55505_chip0005",
+      "site_id": "test_55505",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55505_chip0006",
+      "site_id": "test_55505",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0000",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0001",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0002",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0003",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0004",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0005",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0006",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55523_chip0007",
+      "site_id": "test_55523",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0000",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0001",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0002",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0003",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0004",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0005",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0006",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55528_chip0007",
+      "site_id": "test_55528",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55529_chip0000",
+      "site_id": "test_55529",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55529_chip0001",
+      "site_id": "test_55529",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55529_chip0002",
+      "site_id": "test_55529",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55529_chip0003",
+      "site_id": "test_55529",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55529_chip0004",
+      "site_id": "test_55529",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55529_chip0005",
+      "site_id": "test_55529",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55529_chip0006",
+      "site_id": "test_55529",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55537_chip0000",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55537_chip0001",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55537_chip0002",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55537_chip0003",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55537_chip0004",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55537_chip0005",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "exclude_from_negatives_if_pv_present"
+    },
+    {
+      "chip_id": "test_55537_chip0006",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55537_chip0007",
+      "site_id": "test_55537",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0000",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0001",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0002",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0003",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0004",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0005",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0006",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_55587_chip0007",
+      "site_id": "test_55587",
+      "region": "EG",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_8113_chip0000",
+      "site_id": "test_8113",
+      "region": "DZ",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_8114_chip0000",
+      "site_id": "test_8114",
+      "region": "DZ",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_8117_chip0000",
+      "site_id": "test_8117",
+      "region": "DZ",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_8119_chip0000",
+      "site_id": "test_8119",
+      "region": "DZ",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_8120_chip0003",
+      "site_id": "test_8120",
+      "region": "DZ",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    },
+    {
+      "chip_id": "test_8120_chip0005",
+      "site_id": "test_8120",
+      "region": "DZ",
+      "annotator_a_has_pv": null,
+      "annotator_b_has_pv": null,
+      "consensus_action": "pending"
+    }
+  ]
+}

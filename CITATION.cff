@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or audited experiment logs, please cite our preprint."
+type: software
+title: "Mapping Desert Solar Farms with Sentinel-2: Radiometric Shift, False Alarms, and Foundation-Model Adaptation"
+authors:
+  - family-names: Ahmed
+    given-names: Junaid
+    email: junaiddbz01@gmail.com
+license: MIT
+doi: "10.5281/zenodo.24894723"
+repository-code: "https://github.com/junaiddbz/desert-solar-mapping"
+url: "https://github.com/junaiddbz/desert-solar-mapping"
+keywords:
+  - remote-sensing
+  - sentinel-2
+  - solar-photovoltaic
+  - domain-shift
+  - dinov2
+  - prithvi-100m
+  - lora
+  - batch-normalization
+  - false-alarm-audit

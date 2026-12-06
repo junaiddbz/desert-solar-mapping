@@ -1,0 +1,8570 @@
+[
+  {
+    "cluster_id": 34,
+    "country": "United Arab Emirates",
+    "lat": 24.392774394605773,
+    "lon": 55.44043082281283,
+    "capacity_mw": 3.269643514155081
+  },
+  {
+    "cluster_id": 35,
+    "country": "United Arab Emirates",
+    "lat": 24.401068705276987,
+    "lon": 54.69047973,
+    "capacity_mw": 17.28881663406178
+  },
+  {
+    "cluster_id": 36,
+    "country": "United Arab Emirates",
+    "lat": 25.11732416,
+    "lon": 55.202203251336805,
+    "capacity_mw": 1.637543620430879
+  },
+  {
+    "cluster_id": 66,
+    "country": "United Arab Emirates",
+    "lat": 25.031575177741438,
+    "lon": 55.09607286654194,
+    "capacity_mw": 1.4188808796014878
+  },
+  {
+    "cluster_id": 67,
+    "country": "United Arab Emirates",
+    "lat": 25.130480102596128,
+    "lon": 55.449922054293296,
+    "capacity_mw": 4.000618873652731
+  },
+  {
+    "cluster_id": 91,
+    "country": "Botswana",
+    "lat": -21.67859379,
+    "lon": 25.837292188342936,
+    "capacity_mw": 2.638703517
+  },
+  {
+    "cluster_id": 92,
+    "country": "Botswana",
+    "lat": -24.30515479,
+    "lon": 24.922819106407424,
+    "capacity_mw": 11.251063901842004
+  },
+  {
+    "cluster_id": 96,
+    "country": "South Africa",
+    "lat": -28.6117496,
+    "lon": 24.752050132294062,
+    "capacity_mw": 46.27908826273178
+  },
+  {
+    "cluster_id": 109,
+    "country": "Chile",
+    "lat": -27.1180889,
+    "lon": -70.17131429,
+    "capacity_mw": 84.97213740494367
+  },
+  {
+    "cluster_id": 136,
+    "country": "Israel",
+    "lat": 31.61482559422113,
+    "lon": 34.681971859315205,
+    "capacity_mw": 7.892328716768301
+  },
+  {
+    "cluster_id": 304,
+    "country": "Israel",
+    "lat": 31.702660942256937,
+    "lon": 34.62380171102912,
+    "capacity_mw": 5.3581116359935805
+  },
+  {
+    "cluster_id": 337,
+    "country": "Egypt",
+    "lat": 27.046631045848496,
+    "lon": 27.963226293354964,
+    "capacity_mw": 6.840024456542042
+  },
+  {
+    "cluster_id": 350,
+    "country": "Chile",
+    "lat": -40.24709554,
+    "lon": -72.69233995,
+    "capacity_mw": 0.9014478526702454
+  },
+  {
+    "cluster_id": 357,
+    "country": "Israel",
+    "lat": 32.84977615639522,
+    "lon": 35.789081581204414,
+    "capacity_mw": 5.678595489028735
+  },
+  {
+    "cluster_id": 378,
+    "country": "Chile",
+    "lat": -34.05160464,
+    "lon": -70.7654334,
+    "capacity_mw": 8.226066978349849
+  },
+  {
+    "cluster_id": 385,
+    "country": "Chile",
+    "lat": -31.20237054,
+    "lon": -71.02933677,
+    "capacity_mw": 4.310902267965824
+  },
+  {
+    "cluster_id": 403,
+    "country": "Chile",
+    "lat": -30.04705538,
+    "lon": -70.7705555,
+    "capacity_mw": 3.5200269416927776
+  },
+  {
+    "cluster_id": 416,
+    "country": "Israel",
+    "lat": 29.964848838373573,
+    "lon": 35.05949486492837,
+    "capacity_mw": 6.396395445298083
+  },
+  {
+    "cluster_id": 422,
+    "country": "Chile",
+    "lat": -34.33778373,
+    "lon": -71.56516126,
+    "capacity_mw": 3.3438987189026466
+  },
+  {
+    "cluster_id": 773,
+    "country": "Namibia",
+    "lat": -22.43652032,
+    "lon": 18.97047785035818,
+    "capacity_mw": 16.183518856740562
+  },
+  {
+    "cluster_id": 774,
+    "country": "South Africa",
+    "lat": -32.64291041,
+    "lon": 18.503027918445937,
+    "capacity_mw": 10.024944389027356
+  },
+  {
+    "cluster_id": 811,
+    "country": "Israel",
+    "lat": 32.556009498748104,
+    "lon": 35.32080718472023,
+    "capacity_mw": 6.412519832
+  },
+  {
+    "cluster_id": 980,
+    "country": "Jordan",
+    "lat": 29.67636588,
+    "lon": 35.02476228746001,
+    "capacity_mw": 23.60800220311225
+  },
+  {
+    "cluster_id": 1102,
+    "country": "Chile",
+    "lat": -30.60917187,
+    "lon": -71.41610194,
+    "capacity_mw": 3.946571598180176
+  },
+  {
+    "cluster_id": 1172,
+    "country": "Chile",
+    "lat": -36.45233506,
+    "lon": -72.01819691,
+    "capacity_mw": 4.712249529
+  },
+  {
+    "cluster_id": 1190,
+    "country": "Israel",
+    "lat": 32.64017033538515,
+    "lon": 34.94134812240224,
+    "capacity_mw": 15.321105578566788
+  },
+  {
+    "cluster_id": 1284,
+    "country": "Chile",
+    "lat": -34.86927835,
+    "lon": -71.1479696,
+    "capacity_mw": 22.31781115254873
+  },
+  {
+    "cluster_id": 1285,
+    "country": "Chile",
+    "lat": -34.26987557,
+    "lon": -71.04653308,
+    "capacity_mw": 2.7128206052829205
+  },
+  {
+    "cluster_id": 1286,
+    "country": "Chile",
+    "lat": -33.02770237,
+    "lon": -70.69858783,
+    "capacity_mw": 2.470066319599757
+  },
+  {
+    "cluster_id": 1324,
+    "country": "Egypt",
+    "lat": 29.794542425500552,
+    "lon": 32.145888856133745,
+    "capacity_mw": 7.378272467966405
+  },
+  {
+    "cluster_id": 1327,
+    "country": "Israel",
+    "lat": 31.57073592522126,
+    "lon": 34.66872745641956,
+    "capacity_mw": 7.379721518508884
+  },
+  {
+    "cluster_id": 1329,
+    "country": "Israel",
+    "lat": 32.505739825457475,
+    "lon": 35.47008811842538,
+    "capacity_mw": 2.6376729946849053
+  },
+  {
+    "cluster_id": 1330,
+    "country": "Israel",
+    "lat": 33.02496950881257,
+    "lon": 35.62029080649552,
+    "capacity_mw": 11.662724648653656
+  },
+  {
+    "cluster_id": 1332,
+    "country": "Saudi Arabia",
+    "lat": 25.768710479652967,
+    "lon": 45.58640222183457,
+    "capacity_mw": 926.0186289029187
+  },
+  {
+    "cluster_id": 1415,
+    "country": "Algeria",
+    "lat": 26.768115498372897,
+    "lon": 0.137221083,
+    "capacity_mw": 5.957070544953086
+  },
+  {
+    "cluster_id": 1436,
+    "country": "Israel",
+    "lat": 33.02036621,
+    "lon": 35.69895568,
+    "capacity_mw": 4.902739493920952
+  },
+  {
+    "cluster_id": 1777,
+    "country": "Chile",
+    "lat": -36.45557148,
+    "lon": -71.96749708,
+    "capacity_mw": 2.7074645865355045
+  },
+  {
+    "cluster_id": 1797,
+    "country": "Chile",
+    "lat": -34.23532602,
+    "lon": -70.80198196,
+    "capacity_mw": 9.694403089
+  },
+  {
+    "cluster_id": 1845,
+    "country": "Chile",
+    "lat": -37.54072809,
+    "lon": -72.276281,
+    "capacity_mw": 9.868090091021417
+  },
+  {
+    "cluster_id": 1885,
+    "country": "Chile",
+    "lat": -33.96197611,
+    "lon": -71.56532843,
+    "capacity_mw": 4.133485708533229
+  },
+  {
+    "cluster_id": 1893,
+    "country": "Saudi Arabia",
+    "lat": 27.281851847039444,
+    "lon": 42.77526034303725,
+    "capacity_mw": 7.521929608712845
+  },
+  {
+    "cluster_id": 1981,
+    "country": "Chile",
+    "lat": -33.84160034,
+    "lon": -70.73445696,
+    "capacity_mw": 5.502107748344984
+  },
+  {
+    "cluster_id": 2080,
+    "country": "Chile",
+    "lat": -35.93883146,
+    "lon": -72.34564519,
+    "capacity_mw": 3.0040723572821437
+  },
+  {
+    "cluster_id": 2224,
+    "country": "Chile",
+    "lat": -31.72036819,
+    "lon": -71.12901873,
+    "capacity_mw": 3.986351417744791
+  },
+  {
+    "cluster_id": 2242,
+    "country": "Qatar",
+    "lat": 25.896612610646464,
+    "lon": 51.43778667641224,
+    "capacity_mw": 111.71333056713873
+  },
+  {
+    "cluster_id": 2322,
+    "country": "Morocco",
+    "lat": 31.01960781224375,
+    "lon": -6.830651102,
+    "capacity_mw": 62.72347194158947
+  },
+  {
+    "cluster_id": 2345,
+    "country": "Chile",
+    "lat": -33.98429986,
+    "lon": -71.3285835,
+    "capacity_mw": 2.836574492408948
+  },
+  {
+    "cluster_id": 2366,
+    "country": "Saudi Arabia",
+    "lat": 29.726810453353856,
+    "lon": 40.09649204540844,
+    "capacity_mw": 260.01066288690635
+  },
+  {
+    "cluster_id": 2384,
+    "country": "Peru",
+    "lat": -17.24779292,
+    "lon": -71.1866138,
+    "capacity_mw": 250.2171926664659
+  },
+  {
+    "cluster_id": 2399,
+    "country": "Chile",
+    "lat": -33.0403272,
+    "lon": -70.70389051,
+    "capacity_mw": 5.186503886899867
+  },
+  {
+    "cluster_id": 2416,
+    "country": "Qatar",
+    "lat": 25.238817074633463,
+    "lon": 51.01475471101524,
+    "capacity_mw": 393.14220305709335
+  },
+  {
+    "cluster_id": 2542,
+    "country": "Jordan",
+    "lat": 31.75053268549832,
+    "lon": 35.987286553303875,
+    "capacity_mw": 0.9929422491340932
+  },
+  {
+    "cluster_id": 2549,
+    "country": "Saudi Arabia",
+    "lat": 25.607464232728603,
+    "lon": 43.59681749395006,
+    "capacity_mw": 358.4387829859261
+  },
+  {
+    "cluster_id": 2558,
+    "country": "Chile",
+    "lat": -24.01595768,
+    "lon": -68.57400598,
+    "capacity_mw": 365.8442863065696
+  },
+  {
+    "cluster_id": 2667,
+    "country": "Israel",
+    "lat": 31.488650533686755,
+    "lon": 34.53395591381431,
+    "capacity_mw": 3.628982352398621
+  },
+  {
+    "cluster_id": 2757,
+    "country": "Algeria",
+    "lat": 35.751286755474524,
+    "lon": 0.08197342,
+    "capacity_mw": 42.83292135740271
+  },
+  {
+    "cluster_id": 2758,
+    "country": "Algeria",
+    "lat": 35.83845705257542,
+    "lon": 0.1371211462084705,
+    "capacity_mw": 1.5467647032477057
+  },
+  {
+    "cluster_id": 2807,
+    "country": "Israel",
+    "lat": 31.406191865690552,
+    "lon": 34.822058918905164,
+    "capacity_mw": 8.275162099488279
+  },
+  {
+    "cluster_id": 3071,
+    "country": "Chile",
+    "lat": -33.67732921,
+    "lon": -71.02136884,
+    "capacity_mw": 8.310880140979128
+  },
+  {
+    "cluster_id": 3255,
+    "country": "Israel",
+    "lat": 31.328377862575586,
+    "lon": 34.91833965523018,
+    "capacity_mw": 10.78143866885634
+  },
+  {
+    "cluster_id": 3443,
+    "country": "Jordan",
+    "lat": 32.05883140480038,
+    "lon": 36.15633620011931,
+    "capacity_mw": 5.255462280147143
+  },
+  {
+    "cluster_id": 3477,
+    "country": "South Africa",
+    "lat": -34.51562493,
+    "lon": 20.073998859795967,
+    "capacity_mw": 1.1886401484504496
+  },
+  {
+    "cluster_id": 3481,
+    "country": "Israel",
+    "lat": 31.476685211536296,
+    "lon": 34.54633690464012,
+    "capacity_mw": 16.814760120779724
+  },
+  {
+    "cluster_id": 3583,
+    "country": "United Arab Emirates",
+    "lat": 24.708340971697112,
+    "lon": 55.41474483316859,
+    "capacity_mw": 386.5168610127822
+  },
+  {
+    "cluster_id": 3598,
+    "country": "South Africa",
+    "lat": -28.29587453,
+    "lon": 23.371827169250185,
+    "capacity_mw": 21.10663444751725
+  },
+  {
+    "cluster_id": 3615,
+    "country": "Chile",
+    "lat": -34.82328512,
+    "lon": -70.96821439,
+    "capacity_mw": 4.778020917
+  },
+  {
+    "cluster_id": 3753,
+    "country": "Israel",
+    "lat": 30.80277140816041,
+    "lon": 35.297667563872714,
+    "capacity_mw": 3.5654784698111244
+  },
+  {
+    "cluster_id": 3897,
+    "country": "Chile",
+    "lat": -26.3819929,
+    "lon": -70.0202329,
+    "capacity_mw": 44.19053173860975
+  },
+  {
+    "cluster_id": 4129,
+    "country": "Chile",
+    "lat": -32.8531666,
+    "lon": -71.24397424,
+    "capacity_mw": 6.3135019294813945
+  },
+  {
+    "cluster_id": 4154,
+    "country": "Algeria",
+    "lat": 21.34909921526144,
+    "lon": 0.9206231624498534,
+    "capacity_mw": 12.610746523684414
+  },
+  {
+    "cluster_id": 4155,
+    "country": "Algeria",
+    "lat": 34.53224082248825,
+    "lon": 0.8048582367041507,
+    "capacity_mw": 20.759001859212702
+  },
+  {
+    "cluster_id": 4166,
+    "country": "Jordan",
+    "lat": 31.91259587583541,
+    "lon": 36.598228194007405,
+    "capacity_mw": 6.369545852571727
+  },
+  {
+    "cluster_id": 4301,
+    "country": "Chile",
+    "lat": -21.65616193,
+    "lon": -69.48669894,
+    "capacity_mw": 112.34470837914044
+  },
+  {
+    "cluster_id": 4359,
+    "country": "Israel",
+    "lat": 31.33936208664811,
+    "lon": 34.586113921910936,
+    "capacity_mw": 10.236015542521258
+  },
+  {
+    "cluster_id": 5035,
+    "country": "South Africa",
+    "lat": -25.72866452,
+    "lon": 28.34215734062169,
+    "capacity_mw": 3.600670058782126
+  },
+  {
+    "cluster_id": 5049,
+    "country": "Chile",
+    "lat": -22.77629289,
+    "lon": -69.48058145,
+    "capacity_mw": 397.06985448838304
+  },
+  {
+    "cluster_id": 5106,
+    "country": "South Africa",
+    "lat": -28.31605029,
+    "lon": 23.35032108645361,
+    "capacity_mw": 30.069161891339785
+  },
+  {
+    "cluster_id": 5221,
+    "country": "Chile",
+    "lat": -22.33330306,
+    "lon": -69.5780059,
+    "capacity_mw": 120.91300826147534
+  },
+  {
+    "cluster_id": 5265,
+    "country": "United Arab Emirates",
+    "lat": 24.747707526097702,
+    "lon": 55.4528994,
+    "capacity_mw": 1702.86405
+  },
+  {
+    "cluster_id": 5286,
+    "country": "Jordan",
+    "lat": 32.28036720144256,
+    "lon": 36.28263192978594,
+    "capacity_mw": 5.244084938
+  },
+  {
+    "cluster_id": 5297,
+    "country": "Algeria",
+    "lat": 26.99893417333817,
+    "lon": 1.3351030631009708,
+    "capacity_mw": 5.844817101013127
+  },
+  {
+    "cluster_id": 5448,
+    "country": "Algeria",
+    "lat": 19.98867583171756,
+    "lon": 2.971855881782736,
+    "capacity_mw": 3.220309398
+  },
+  {
+    "cluster_id": 5449,
+    "country": "Algeria",
+    "lat": 32.60143265088649,
+    "lon": 5.834103315580486,
+    "capacity_mw": 30.75633472530738
+  },
+  {
+    "cluster_id": 5517,
+    "country": "Algeria",
+    "lat": 32.60032100305165,
+    "lon": 3.700659847308816,
+    "capacity_mw": 5.334527118805594
+  },
+  {
+    "cluster_id": 5753,
+    "country": "Chile",
+    "lat": -30.51637628,
+    "lon": -71.11222223,
+    "capacity_mw": 3.828191352780396
+  },
+  {
+    "cluster_id": 5759,
+    "country": "Chile",
+    "lat": -34.48551285,
+    "lon": -71.08366103,
+    "capacity_mw": 6.215705256662011
+  },
+  {
+    "cluster_id": 5786,
+    "country": "Chile",
+    "lat": -18.88582938,
+    "lon": -70.1125132,
+    "capacity_mw": 11.08419365834603
+  },
+  {
+    "cluster_id": 5833,
+    "country": "Chile",
+    "lat": -36.78077577,
+    "lon": -72.20642533,
+    "capacity_mw": 5.061396189844535
+  },
+  {
+    "cluster_id": 5853,
+    "country": "Chile",
+    "lat": -34.03563485,
+    "lon": -71.38847089,
+    "capacity_mw": 13.41561619
+  },
+  {
+    "cluster_id": 5857,
+    "country": "Chile",
+    "lat": -27.49342871,
+    "lon": -70.38121117,
+    "capacity_mw": 8.784059778838454
+  },
+  {
+    "cluster_id": 5861,
+    "country": "Chile",
+    "lat": -34.40639909,
+    "lon": -71.66618987,
+    "capacity_mw": 11.89114134
+  },
+  {
+    "cluster_id": 5939,
+    "country": "Chile",
+    "lat": -26.3709116,
+    "lon": -70.0668179,
+    "capacity_mw": 17.953812664655988
+  },
+  {
+    "cluster_id": 5945,
+    "country": "Chile",
+    "lat": -33.99733882,
+    "lon": -70.63126887,
+    "capacity_mw": 8.383414091658379
+  },
+  {
+    "cluster_id": 5964,
+    "country": "Chile",
+    "lat": -22.22037341,
+    "lon": -69.57670014,
+    "capacity_mw": 76.06865140214308
+  },
+  {
+    "cluster_id": 6003,
+    "country": "Chile",
+    "lat": -30.67623692,
+    "lon": -71.22531825,
+    "capacity_mw": 2.242777436599633
+  },
+  {
+    "cluster_id": 6111,
+    "country": "Chile",
+    "lat": -33.10284906,
+    "lon": -70.65744661,
+    "capacity_mw": 113.6773337442642
+  },
+  {
+    "cluster_id": 6169,
+    "country": "Chile",
+    "lat": -20.27112876,
+    "lon": -69.75216088,
+    "capacity_mw": 43.86576622474714
+  },
+  {
+    "cluster_id": 6181,
+    "country": "Chile",
+    "lat": -32.39915617,
+    "lon": -71.03152648,
+    "capacity_mw": 5.829695673964437
+  },
+  {
+    "cluster_id": 6227,
+    "country": "Chile",
+    "lat": -33.80312921,
+    "lon": -71.28055662,
+    "capacity_mw": 4.249678225846092
+  },
+  {
+    "cluster_id": 6238,
+    "country": "Chile",
+    "lat": -21.13536992,
+    "lon": -69.46507346,
+    "capacity_mw": 55.754644167164685
+  },
+  {
+    "cluster_id": 6250,
+    "country": "Chile",
+    "lat": -34.09055481,
+    "lon": -70.78297487,
+    "capacity_mw": 6.686676070523523
+  },
+  {
+    "cluster_id": 6251,
+    "country": "Chile",
+    "lat": -34.09080678,
+    "lon": -70.82219474,
+    "capacity_mw": 3.236025918
+  },
+  {
+    "cluster_id": 6252,
+    "country": "Chile",
+    "lat": -35.97595744,
+    "lon": -71.69489059,
+    "capacity_mw": 4.694247796879227
+  },
+  {
+    "cluster_id": 6253,
+    "country": "Chile",
+    "lat": -34.82630235,
+    "lon": -71.76729808,
+    "capacity_mw": 5.240196276449442
+  },
+  {
+    "cluster_id": 6254,
+    "country": "Chile",
+    "lat": -33.56073085,
+    "lon": -71.21452642,
+    "capacity_mw": 4.560220834670473
+  },
+  {
+    "cluster_id": 6255,
+    "country": "Chile",
+    "lat": -33.28576887,
+    "lon": -70.84525398,
+    "capacity_mw": 3.768660404
+  },
+  {
+    "cluster_id": 6256,
+    "country": "Chile",
+    "lat": -32.89185493,
+    "lon": -70.68849391,
+    "capacity_mw": 3.6959954
+  },
+  {
+    "cluster_id": 6257,
+    "country": "Chile",
+    "lat": -33.09539701,
+    "lon": -70.86129569,
+    "capacity_mw": 73.65328655106028
+  },
+  {
+    "cluster_id": 6258,
+    "country": "Chile",
+    "lat": -34.45961771,
+    "lon": -71.10517945,
+    "capacity_mw": 0.9593157366295382
+  },
+  {
+    "cluster_id": 6259,
+    "country": "Chile",
+    "lat": -33.90177897,
+    "lon": -71.44173621,
+    "capacity_mw": 4.262590944
+  },
+  {
+    "cluster_id": 6261,
+    "country": "Chile",
+    "lat": -33.28958086,
+    "lon": -71.39216481,
+    "capacity_mw": 8.161387931537892
+  },
+  {
+    "cluster_id": 6262,
+    "country": "Chile",
+    "lat": -34.33545655,
+    "lon": -71.53846577,
+    "capacity_mw": 14.550942466139691
+  },
+  {
+    "cluster_id": 6263,
+    "country": "Chile",
+    "lat": -35.0367199,
+    "lon": -71.70967982,
+    "capacity_mw": 4.443195432777575
+  },
+  {
+    "cluster_id": 6264,
+    "country": "Chile",
+    "lat": -34.26919114,
+    "lon": -71.58078165,
+    "capacity_mw": 5.064346897144179
+  },
+  {
+    "cluster_id": 6265,
+    "country": "Chile",
+    "lat": -34.26497397,
+    "lon": -71.38611391,
+    "capacity_mw": 5.6226513106778695
+  },
+  {
+    "cluster_id": 6266,
+    "country": "Chile",
+    "lat": -31.66321157,
+    "lon": -71.21527324,
+    "capacity_mw": 3.538732282550415
+  },
+  {
+    "cluster_id": 6267,
+    "country": "Chile",
+    "lat": -20.43724015,
+    "lon": -69.54557517,
+    "capacity_mw": 2.919443230649237
+  },
+  {
+    "cluster_id": 6268,
+    "country": "Chile",
+    "lat": -25.11838994,
+    "lon": -70.30408452,
+    "capacity_mw": 69.28012700775493
+  },
+  {
+    "cluster_id": 6269,
+    "country": "Chile",
+    "lat": -30.50702748,
+    "lon": -71.11176667,
+    "capacity_mw": 3.768956406694105
+  },
+  {
+    "cluster_id": 6270,
+    "country": "Chile",
+    "lat": -27.25334483,
+    "lon": -70.11179048,
+    "capacity_mw": 53.23157316599205
+  },
+  {
+    "cluster_id": 6271,
+    "country": "Chile",
+    "lat": -26.37369531,
+    "lon": -70.08015144,
+    "capacity_mw": 29.845525427285523
+  },
+  {
+    "cluster_id": 6272,
+    "country": "Chile",
+    "lat": -20.45495559,
+    "lon": -69.53397368,
+    "capacity_mw": 23.18860232
+  },
+  {
+    "cluster_id": 6273,
+    "country": "Chile",
+    "lat": -26.30381599,
+    "lon": -70.22058821,
+    "capacity_mw": 64.93638363053671
+  },
+  {
+    "cluster_id": 6274,
+    "country": "Chile",
+    "lat": -33.899856,
+    "lon": -71.60240524,
+    "capacity_mw": 3.1101356095887542
+  },
+  {
+    "cluster_id": 6275,
+    "country": "Chile",
+    "lat": -33.96586104,
+    "lon": -70.64732873,
+    "capacity_mw": 6.869615898041441
+  },
+  {
+    "cluster_id": 6276,
+    "country": "Chile",
+    "lat": -32.71607374,
+    "lon": -70.72020594,
+    "capacity_mw": 2.653506175756302
+  },
+  {
+    "cluster_id": 6277,
+    "country": "Chile",
+    "lat": -32.48100892,
+    "lon": -71.250513,
+    "capacity_mw": 23.14547199904775
+  },
+  {
+    "cluster_id": 6278,
+    "country": "Chile",
+    "lat": -32.46734842,
+    "lon": -71.10307654,
+    "capacity_mw": 2.520929061201549
+  },
+  {
+    "cluster_id": 6279,
+    "country": "Chile",
+    "lat": -23.48341722,
+    "lon": -69.41346596,
+    "capacity_mw": 140.08830754767936
+  },
+  {
+    "cluster_id": 6280,
+    "country": "Chile",
+    "lat": -30.22708393,
+    "lon": -71.09241405,
+    "capacity_mw": 1.0210099160806412
+  },
+  {
+    "cluster_id": 6281,
+    "country": "Chile",
+    "lat": -30.56024166,
+    "lon": -71.25280707,
+    "capacity_mw": 5.351104435058068
+  },
+  {
+    "cluster_id": 6282,
+    "country": "Chile",
+    "lat": -25.51116428,
+    "lon": -70.16478923,
+    "capacity_mw": 108.24880397551688
+  },
+  {
+    "cluster_id": 6283,
+    "country": "Chile",
+    "lat": -27.6286709,
+    "lon": -70.34076995,
+    "capacity_mw": 4.507446410627915
+  },
+  {
+    "cluster_id": 6284,
+    "country": "Chile",
+    "lat": -31.74687982,
+    "lon": -71.07771078,
+    "capacity_mw": 2.2781587448193106
+  },
+  {
+    "cluster_id": 6285,
+    "country": "Chile",
+    "lat": -20.24879005,
+    "lon": -69.75022375,
+    "capacity_mw": 46.659207924725024
+  },
+  {
+    "cluster_id": 6286,
+    "country": "Chile",
+    "lat": -30.61242074,
+    "lon": -71.32880726,
+    "capacity_mw": 3.763674906605453
+  },
+  {
+    "cluster_id": 6287,
+    "country": "Chile",
+    "lat": -31.6654956,
+    "lon": -71.22193739,
+    "capacity_mw": 3.637669218842587
+  },
+  {
+    "cluster_id": 6288,
+    "country": "Chile",
+    "lat": -22.45576424,
+    "lon": -68.96132803,
+    "capacity_mw": 9.184482189965967
+  },
+  {
+    "cluster_id": 6289,
+    "country": "Chile",
+    "lat": -30.84585722,
+    "lon": -71.12802779,
+    "capacity_mw": 5.760334448730152
+  },
+  {
+    "cluster_id": 6290,
+    "country": "Chile",
+    "lat": -27.85620708,
+    "lon": -70.17315235,
+    "capacity_mw": 40.414634454544256
+  },
+  {
+    "cluster_id": 6293,
+    "country": "Chile",
+    "lat": -22.5769776,
+    "lon": -68.69459157,
+    "capacity_mw": 72.92020601609575
+  },
+  {
+    "cluster_id": 6294,
+    "country": "Chile",
+    "lat": -25.53529802,
+    "lon": -70.17793184,
+    "capacity_mw": 63.45584775058992
+  },
+  {
+    "cluster_id": 6295,
+    "country": "Chile",
+    "lat": -30.55320338,
+    "lon": -71.2415202,
+    "capacity_mw": 5.825322713924229
+  },
+  {
+    "cluster_id": 6296,
+    "country": "Chile",
+    "lat": -32.86419542,
+    "lon": -71.28552264,
+    "capacity_mw": 2.6099819366960197
+  },
+  {
+    "cluster_id": 6301,
+    "country": "Chile",
+    "lat": -19.7553641,
+    "lon": -69.9216354,
+    "capacity_mw": 3.153092938298236
+  },
+  {
+    "cluster_id": 8578,
+    "country": "Jordan",
+    "lat": 32.44035243987637,
+    "lon": 36.098114935082094,
+    "capacity_mw": 33.41370484
+  },
+  {
+    "cluster_id": 8789,
+    "country": "Algeria",
+    "lat": 31.21977799631672,
+    "lon": 8.575165614150997,
+    "capacity_mw": 8.684948316
+  },
+  {
+    "cluster_id": 8790,
+    "country": "Algeria",
+    "lat": 33.12418721982335,
+    "lon": 3.356633258037936,
+    "capacity_mw": 40.29815562054101
+  },
+  {
+    "cluster_id": 8792,
+    "country": "Algeria",
+    "lat": 33.13505345542321,
+    "lon": 6.507614559110459,
+    "capacity_mw": 2.371852273329424
+  },
+  {
+    "cluster_id": 8793,
+    "country": "Algeria",
+    "lat": 34.34336367,
+    "lon": 3.1671846031392867,
+    "capacity_mw": 50.79599729003904
+  },
+  {
+    "cluster_id": 8794,
+    "country": "Algeria",
+    "lat": 33.72659070632572,
+    "lon": 2.810206348799788,
+    "capacity_mw": 55.711694399700335
+  },
+  {
+    "cluster_id": 8795,
+    "country": "Algeria",
+    "lat": 32.944176986294515,
+    "lon": 0.5543478669257355,
+    "capacity_mw": 22.927539215958223
+  },
+  {
+    "cluster_id": 8797,
+    "country": "Algeria",
+    "lat": 22.84932486800578,
+    "lon": 5.4504545895132965,
+    "capacity_mw": 13.12453946114713
+  },
+  {
+    "cluster_id": 8799,
+    "country": "Algeria",
+    "lat": 27.90759860748976,
+    "lon": -0.317197626,
+    "capacity_mw": 20.958167385374637
+  },
+  {
+    "cluster_id": 8803,
+    "country": "Algeria",
+    "lat": 27.751865138584883,
+    "lon": -8.154280666,
+    "capacity_mw": 10.12924762791638
+  },
+  {
+    "cluster_id": 8804,
+    "country": "Algeria",
+    "lat": 33.27367130653388,
+    "lon": -0.371045756,
+    "capacity_mw": 20.57434901704905
+  },
+  {
+    "cluster_id": 8805,
+    "country": "Algeria",
+    "lat": 33.76035918,
+    "lon": -0.742028118,
+    "capacity_mw": 3.576700744154114
+  },
+  {
+    "cluster_id": 9191,
+    "country": "Egypt",
+    "lat": 27.933117828172637,
+    "lon": 34.295366939241624,
+    "capacity_mw": 20.55061560985817
+  },
+  {
+    "cluster_id": 9468,
+    "country": "Israel",
+    "lat": 31.215642186046203,
+    "lon": 34.453664392827626,
+    "capacity_mw": 10.08113995
+  },
+  {
+    "cluster_id": 9621,
+    "country": "Israel",
+    "lat": 31.61108093552224,
+    "lon": 34.72499284257546,
+    "capacity_mw": 7.82399486
+  },
+  {
+    "cluster_id": 9653,
+    "country": "Israel",
+    "lat": 31.343074010969985,
+    "lon": 34.64347743818831,
+    "capacity_mw": 9.583408177894675
+  },
+  {
+    "cluster_id": 9720,
+    "country": "Israel",
+    "lat": 31.46875695604531,
+    "lon": 34.493339288747194,
+    "capacity_mw": 7.907134631808241
+  },
+  {
+    "cluster_id": 9904,
+    "country": "Israel",
+    "lat": 30.750260646418027,
+    "lon": 34.67756370740372,
+    "capacity_mw": 6.551574514583586
+  },
+  {
+    "cluster_id": 10291,
+    "country": "Israel",
+    "lat": 31.010714522240544,
+    "lon": 34.75965118526799,
+    "capacity_mw": 42.88970565029779
+  },
+  {
+    "cluster_id": 10326,
+    "country": "Israel",
+    "lat": 31.318892117915546,
+    "lon": 34.56932038486826,
+    "capacity_mw": 9.196111965122194
+  },
+  {
+    "cluster_id": 10406,
+    "country": "Israel",
+    "lat": 31.22379415141673,
+    "lon": 34.86585408217424,
+    "capacity_mw": 33.38812617539338
+  },
+  {
+    "cluster_id": 10475,
+    "country": "Israel",
+    "lat": 31.227374628547288,
+    "lon": 34.28794839697104,
+    "capacity_mw": 9.589862208
+  },
+  {
+    "cluster_id": 10538,
+    "country": "Israel",
+    "lat": 31.39036014,
+    "lon": 34.610105832524305,
+    "capacity_mw": 9.115673620967897
+  },
+  {
+    "cluster_id": 10987,
+    "country": "Egypt",
+    "lat": 27.05757242914064,
+    "lon": 28.19925041496743,
+    "capacity_mw": 5.486040406896629
+  },
+  {
+    "cluster_id": 11023,
+    "country": "Egypt",
+    "lat": 24.424316884703934,
+    "lon": 32.71714730004095,
+    "capacity_mw": 1198.354929628851
+  },
+  {
+    "cluster_id": 11049,
+    "country": "Egypt",
+    "lat": 30.763114565455787,
+    "lon": 32.35729921732473,
+    "capacity_mw": 21.420658640009428
+  },
+  {
+    "cluster_id": 11784,
+    "country": "Israel",
+    "lat": 32.47241291076909,
+    "lon": 34.94522557469995,
+    "capacity_mw": 1.7838284973677745
+  },
+  {
+    "cluster_id": 11785,
+    "country": "Israel",
+    "lat": 31.405408781937016,
+    "lon": 34.73465484425797,
+    "capacity_mw": 15.122284606512538
+  },
+  {
+    "cluster_id": 11787,
+    "country": "Israel",
+    "lat": 31.242475306054693,
+    "lon": 34.809896408591385,
+    "capacity_mw": 8.301917975749607
+  },
+  {
+    "cluster_id": 11789,
+    "country": "Israel",
+    "lat": 31.37071051396272,
+    "lon": 34.716123484706834,
+    "capacity_mw": 8.050037578092468
+  },
+  {
+    "cluster_id": 11790,
+    "country": "Israel",
+    "lat": 31.37067299672191,
+    "lon": 34.61638775311348,
+    "capacity_mw": 7.915552475376269
+  },
+  {
+    "cluster_id": 11792,
+    "country": "Israel",
+    "lat": 31.55584628894974,
+    "lon": 34.654713287560625,
+    "capacity_mw": 8.052971685860713
+  },
+  {
+    "cluster_id": 11820,
+    "country": "Israel",
+    "lat": 32.566209189908726,
+    "lon": 35.391432335465986,
+    "capacity_mw": 0.8551698199557924
+  },
+  {
+    "cluster_id": 11821,
+    "country": "Israel",
+    "lat": 31.247296676162865,
+    "lon": 34.71045765342974,
+    "capacity_mw": 8.122671089
+  },
+  {
+    "cluster_id": 11838,
+    "country": "Israel",
+    "lat": 30.04848158,
+    "lon": 35.04630366535501,
+    "capacity_mw": 10.181285239795164
+  },
+  {
+    "cluster_id": 11850,
+    "country": "Israel",
+    "lat": 32.79224050418943,
+    "lon": 35.12522307259205,
+    "capacity_mw": 2.3679474637593976
+  },
+  {
+    "cluster_id": 11851,
+    "country": "Israel",
+    "lat": 31.23205261483468,
+    "lon": 34.45480420588479,
+    "capacity_mw": 59.97533888128842
+  },
+  {
+    "cluster_id": 11853,
+    "country": "Israel",
+    "lat": 31.25569419368042,
+    "lon": 34.846493660175014,
+    "capacity_mw": 7.624656705694837
+  },
+  {
+    "cluster_id": 11854,
+    "country": "Israel",
+    "lat": 29.75973705306204,
+    "lon": 34.98162899169509,
+    "capacity_mw": 7.479026895396081
+  },
+  {
+    "cluster_id": 11856,
+    "country": "Israel",
+    "lat": 31.19256553344954,
+    "lon": 34.36775171,
+    "capacity_mw": 13.005805417272397
+  },
+  {
+    "cluster_id": 11857,
+    "country": "Israel",
+    "lat": 32.561643657850084,
+    "lon": 34.91793353622833,
+    "capacity_mw": 1.3812636718707527
+  },
+  {
+    "cluster_id": 11858,
+    "country": "Israel",
+    "lat": 31.14550700358447,
+    "lon": 34.755233380705135,
+    "capacity_mw": 32.94153129627543
+  },
+  {
+    "cluster_id": 11859,
+    "country": "Israel",
+    "lat": 31.444589122543068,
+    "lon": 34.725516211726344,
+    "capacity_mw": 16.826182546803075
+  },
+  {
+    "cluster_id": 11860,
+    "country": "Israel",
+    "lat": 30.87353632227497,
+    "lon": 34.806964158984535,
+    "capacity_mw": 8.290263258295752
+  },
+  {
+    "cluster_id": 11861,
+    "country": "Israel",
+    "lat": 30.968789558137875,
+    "lon": 34.67965927,
+    "capacity_mw": 296.6812205277838
+  },
+  {
+    "cluster_id": 11862,
+    "country": "Israel",
+    "lat": 31.20538965731208,
+    "lon": 34.46115538307441,
+    "capacity_mw": 10.32235748681072
+  },
+  {
+    "cluster_id": 11864,
+    "country": "Israel",
+    "lat": 31.310374918690787,
+    "lon": 34.59966532400421,
+    "capacity_mw": 11.601907479499593
+  },
+  {
+    "cluster_id": 11866,
+    "country": "Israel",
+    "lat": 31.426481349578957,
+    "lon": 34.64039724820116,
+    "capacity_mw": 15.812289598720204
+  },
+  {
+    "cluster_id": 11879,
+    "country": "Israel",
+    "lat": 31.40714161755285,
+    "lon": 34.586753258538515,
+    "capacity_mw": 9.740635633
+  },
+  {
+    "cluster_id": 11919,
+    "country": "Israel",
+    "lat": 31.22415749738793,
+    "lon": 34.40118277122341,
+    "capacity_mw": 12.207658261845715
+  },
+  {
+    "cluster_id": 12762,
+    "country": "Jordan",
+    "lat": 31.907522793027745,
+    "lon": 36.19038759058412,
+    "capacity_mw": 15.128562571413402
+  },
+  {
+    "cluster_id": 13517,
+    "country": "Iraq",
+    "lat": 36.14840948,
+    "lon": 43.33679094378866,
+    "capacity_mw": 17.865670706552493
+  },
+  {
+    "cluster_id": 14435,
+    "country": "Jordan",
+    "lat": 32.20410172247014,
+    "lon": 36.24096556134754,
+    "capacity_mw": 3.5452901622529547
+  },
+  {
+    "cluster_id": 15161,
+    "country": "Peru",
+    "lat": -17.54369339,
+    "lon": -71.02850445,
+    "capacity_mw": 114.61578477967367
+  },
+  {
+    "cluster_id": 15362,
+    "country": "Jordan",
+    "lat": 29.92525509948498,
+    "lon": 35.07385881564209,
+    "capacity_mw": 6.525842670183718
+  },
+  {
+    "cluster_id": 15878,
+    "country": "Oman",
+    "lat": 23.55717332935337,
+    "lon": 58.13278888277751,
+    "capacity_mw": 0.8592539686697629
+  },
+  {
+    "cluster_id": 18212,
+    "country": "Namibia",
+    "lat": -27.98229526,
+    "lon": 16.731496854475687,
+    "capacity_mw": 6.729844140718357
+  },
+  {
+    "cluster_id": 18388,
+    "country": "Namibia",
+    "lat": -17.51729033,
+    "lon": 15.003660483131652,
+    "capacity_mw": 3.469786266510469
+  },
+  {
+    "cluster_id": 18391,
+    "country": "Jordan",
+    "lat": 29.736018907604404,
+    "lon": 35.36010521839381,
+    "capacity_mw": 92.46071393682676
+  },
+  {
+    "cluster_id": 18392,
+    "country": "Jordan",
+    "lat": 29.898868077832883,
+    "lon": 35.11883025156458,
+    "capacity_mw": 6.359067504634784
+  },
+  {
+    "cluster_id": 18397,
+    "country": "Jordan",
+    "lat": 31.63734868086712,
+    "lon": 35.97001592885488,
+    "capacity_mw": 2.720513385724193
+  },
+  {
+    "cluster_id": 18401,
+    "country": "Jordan",
+    "lat": 31.67786350424563,
+    "lon": 35.78512146850487,
+    "capacity_mw": 2.3004815866898345
+  },
+  {
+    "cluster_id": 18427,
+    "country": "Jordan",
+    "lat": 29.96111834064113,
+    "lon": 35.33690361535995,
+    "capacity_mw": 0.6179774741854613
+  },
+  {
+    "cluster_id": 18428,
+    "country": "Jordan",
+    "lat": 32.181849811404454,
+    "lon": 36.69136937,
+    "capacity_mw": 23.038645614845635
+  },
+  {
+    "cluster_id": 18431,
+    "country": "Jordan",
+    "lat": 31.801801604459747,
+    "lon": 36.19942405104373,
+    "capacity_mw": 8.865254881362464
+  },
+  {
+    "cluster_id": 18434,
+    "country": "Jordan",
+    "lat": 32.106667134105095,
+    "lon": 35.87099661541382,
+    "capacity_mw": 1.2798591067863996
+  },
+  {
+    "cluster_id": 18435,
+    "country": "Jordan",
+    "lat": 31.858548815103838,
+    "lon": 35.968258949019855,
+    "capacity_mw": 2.888666133217737
+  },
+  {
+    "cluster_id": 18450,
+    "country": "Jordan",
+    "lat": 29.79275709805746,
+    "lon": 35.27989927424749,
+    "capacity_mw": 3.602320940879119
+  },
+  {
+    "cluster_id": 18458,
+    "country": "Jordan",
+    "lat": 32.48203348673513,
+    "lon": 35.98600255488074,
+    "capacity_mw": 4.684303249043117
+  },
+  {
+    "cluster_id": 18473,
+    "country": "Jordan",
+    "lat": 32.36960037076295,
+    "lon": 36.21285398850975,
+    "capacity_mw": 6.449022300064767
+  },
+  {
+    "cluster_id": 18477,
+    "country": "Jordan",
+    "lat": 29.96557962436876,
+    "lon": 35.07465162,
+    "capacity_mw": 35.71898491891856
+  },
+  {
+    "cluster_id": 18479,
+    "country": "Jordan",
+    "lat": 31.87452229476983,
+    "lon": 36.769825654397565,
+    "capacity_mw": 10.81427725801261
+  },
+  {
+    "cluster_id": 18481,
+    "country": "Jordan",
+    "lat": 32.355484019775496,
+    "lon": 36.29125410684513,
+    "capacity_mw": 184.8654700071919
+  },
+  {
+    "cluster_id": 18483,
+    "country": "Jordan",
+    "lat": 29.93540890390632,
+    "lon": 35.07847856482622,
+    "capacity_mw": 5.592975537171911
+  },
+  {
+    "cluster_id": 18484,
+    "country": "Jordan",
+    "lat": 29.999468907535125,
+    "lon": 35.10286807635723,
+    "capacity_mw": 7.153195930736034
+  },
+  {
+    "cluster_id": 18485,
+    "country": "Jordan",
+    "lat": 31.697352307102875,
+    "lon": 35.86861962353074,
+    "capacity_mw": 1.0566435298065462
+  },
+  {
+    "cluster_id": 18487,
+    "country": "Jordan",
+    "lat": 31.31118764,
+    "lon": 36.05605764346711,
+    "capacity_mw": 2.645299630545644
+  },
+  {
+    "cluster_id": 18488,
+    "country": "Jordan",
+    "lat": 30.755878799662188,
+    "lon": 35.27509642072506,
+    "capacity_mw": 11.374211072050697
+  },
+  {
+    "cluster_id": 18489,
+    "country": "Jordan",
+    "lat": 31.77613487115449,
+    "lon": 35.88675034484573,
+    "capacity_mw": 1.6778090686826512
+  },
+  {
+    "cluster_id": 18490,
+    "country": "Jordan",
+    "lat": 32.34187164669543,
+    "lon": 36.24161272600438,
+    "capacity_mw": 3.2564173253960496
+  },
+  {
+    "cluster_id": 18493,
+    "country": "Jordan",
+    "lat": 31.74385752939134,
+    "lon": 35.97263801,
+    "capacity_mw": 6.183317593783376
+  },
+  {
+    "cluster_id": 18495,
+    "country": "Jordan",
+    "lat": 31.25930372209713,
+    "lon": 35.491721395358056,
+    "capacity_mw": 20.34802320643203
+  },
+  {
+    "cluster_id": 18496,
+    "country": "Jordan",
+    "lat": 32.33268691162546,
+    "lon": 36.1483766,
+    "capacity_mw": 1.5841964639392505
+  },
+  {
+    "cluster_id": 18499,
+    "country": "Jordan",
+    "lat": 31.842160192026878,
+    "lon": 36.01384232174425,
+    "capacity_mw": 1.1578850992769725
+  },
+  {
+    "cluster_id": 18906,
+    "country": "Mauritania",
+    "lat": 19.74647364298276,
+    "lon": -14.40050462,
+    "capacity_mw": 3.3018957830975477
+  },
+  {
+    "cluster_id": 18942,
+    "country": "Mauritania",
+    "lat": 20.51718357,
+    "lon": -13.05563675,
+    "capacity_mw": 1.4234012077799847
+  },
+  {
+    "cluster_id": 19027,
+    "country": "Mauritania",
+    "lat": 21.295331246559627,
+    "lon": -16.5332442,
+    "capacity_mw": 2.442229857319482
+  },
+  {
+    "cluster_id": 19042,
+    "country": "Morocco",
+    "lat": 34.30249113604617,
+    "lon": -6.381610704,
+    "capacity_mw": 2.2701480011935598
+  },
+  {
+    "cluster_id": 19046,
+    "country": "Namibia",
+    "lat": -26.41693701,
+    "lon": 18.28398264536276,
+    "capacity_mw": 13.68247963788548
+  },
+  {
+    "cluster_id": 19051,
+    "country": "Kuwait",
+    "lat": 28.82501265540388,
+    "lon": 47.76040339694841,
+    "capacity_mw": 20.200256144128424
+  },
+  {
+    "cluster_id": 19073,
+    "country": "Namibia",
+    "lat": -22.10229365,
+    "lon": 16.791409811058667,
+    "capacity_mw": 7.879000042814815
+  },
+  {
+    "cluster_id": 19092,
+    "country": "Peru",
+    "lat": -17.23129303,
+    "lon": -70.86045887,
+    "capacity_mw": 72.03706791
+  },
+  {
+    "cluster_id": 19096,
+    "country": "Peru",
+    "lat": -17.99449256,
+    "lon": -70.33556535,
+    "capacity_mw": 57.11950685319256
+  },
+  {
+    "cluster_id": 19100,
+    "country": "Namibia",
+    "lat": -28.42126069,
+    "lon": 17.464751516565393,
+    "capacity_mw": 7.24077641
+  },
+  {
+    "cluster_id": 19103,
+    "country": "Morocco",
+    "lat": 34.319107046707934,
+    "lon": -6.351616137,
+    "capacity_mw": 27.49903171301646
+  },
+  {
+    "cluster_id": 19126,
+    "country": "Saudi Arabia",
+    "lat": 28.487440100309414,
+    "lon": 48.45687538512272,
+    "capacity_mw": 10.583852451562244
+  },
+  {
+    "cluster_id": 19234,
+    "country": "Saudi Arabia",
+    "lat": 24.49209790709593,
+    "lon": 46.23465590362637,
+    "capacity_mw": 3.933226690355669
+  },
+  {
+    "cluster_id": 21153,
+    "country": "South Africa",
+    "lat": -28.41833422,
+    "lon": 21.26799793404536,
+    "capacity_mw": 9.974320131910888
+  },
+  {
+    "cluster_id": 21726,
+    "country": "South Africa",
+    "lat": -30.61700511,
+    "lon": 24.034926180477598,
+    "capacity_mw": 45.65459224026123
+  },
+  {
+    "cluster_id": 21729,
+    "country": "South Africa",
+    "lat": -24.04185697,
+    "lon": 29.366972631390095,
+    "capacity_mw": 34.70200130281839
+  },
+  {
+    "cluster_id": 21767,
+    "country": "Chile",
+    "lat": -32.95765189,
+    "lon": -70.81989845,
+    "capacity_mw": 3.2586519971295465
+  },
+  {
+    "cluster_id": 21768,
+    "country": "South Africa",
+    "lat": -29.04353575,
+    "lon": 24.92563783299835,
+    "capacity_mw": 83.37164676
+  },
+  {
+    "cluster_id": 21770,
+    "country": "South Africa",
+    "lat": -30.57932763,
+    "lon": 24.079642498986267,
+    "capacity_mw": 83.16753061572356
+  },
+  {
+    "cluster_id": 21777,
+    "country": "South Africa",
+    "lat": -25.73839992,
+    "lon": 27.418630914634846,
+    "capacity_mw": 6.911667984647277
+  },
+  {
+    "cluster_id": 21788,
+    "country": "South Africa",
+    "lat": -30.99882619,
+    "lon": 24.65030083853548,
+    "capacity_mw": 48.09587191501876
+  },
+  {
+    "cluster_id": 21808,
+    "country": "South Africa",
+    "lat": -30.15914949,
+    "lon": 24.136909645813976,
+    "capacity_mw": 58.36484185606484
+  },
+  {
+    "cluster_id": 21810,
+    "country": "South Africa",
+    "lat": -22.9920243,
+    "lon": 29.25146866564998,
+    "capacity_mw": 34.53495859405166
+  },
+  {
+    "cluster_id": 21811,
+    "country": "South Africa",
+    "lat": -30.03583952,
+    "lon": 22.315093433801756,
+    "capacity_mw": 81.57864429
+  },
+  {
+    "cluster_id": 21819,
+    "country": "South Africa",
+    "lat": -33.41297321,
+    "lon": 19.92347277498398,
+    "capacity_mw": 68.12800255028222
+  },
+  {
+    "cluster_id": 21820,
+    "country": "South Africa",
+    "lat": -33.43236054,
+    "lon": 19.230038365373744,
+    "capacity_mw": 6.332672930459089
+  },
+  {
+    "cluster_id": 21821,
+    "country": "South Africa",
+    "lat": -23.0714051,
+    "lon": 27.98380572665066,
+    "capacity_mw": 70.10126368033703
+  },
+  {
+    "cluster_id": 21822,
+    "country": "South Africa",
+    "lat": -32.25644785,
+    "lon": 18.92440038991573,
+    "capacity_mw": 19.51784243037636
+  },
+  {
+    "cluster_id": 21823,
+    "country": "South Africa",
+    "lat": -32.41989754,
+    "lon": 18.72706932348233,
+    "capacity_mw": 81.56101117069372
+  },
+  {
+    "cluster_id": 21824,
+    "country": "Chile",
+    "lat": -27.35287958,
+    "lon": -70.39400156,
+    "capacity_mw": 25.44557786724725
+  },
+  {
+    "cluster_id": 21825,
+    "country": "Chile",
+    "lat": -22.44716657,
+    "lon": -68.86967222,
+    "capacity_mw": 45.98408120223874
+  },
+  {
+    "cluster_id": 21826,
+    "country": "Chile",
+    "lat": -34.21466795,
+    "lon": -71.40868948,
+    "capacity_mw": 3.2643017758019397
+  },
+  {
+    "cluster_id": 21828,
+    "country": "Chile",
+    "lat": -36.43117144,
+    "lon": -72.37416745,
+    "capacity_mw": 5.201253260795468
+  },
+  {
+    "cluster_id": 21830,
+    "country": "Chile",
+    "lat": -30.04016907,
+    "lon": -70.68186533,
+    "capacity_mw": 5.508798375851258
+  },
+  {
+    "cluster_id": 21832,
+    "country": "South Africa",
+    "lat": -29.38689683,
+    "lon": 23.311136419379984,
+    "capacity_mw": 95.49621371597075
+  },
+  {
+    "cluster_id": 21841,
+    "country": "South Africa",
+    "lat": -33.34872069,
+    "lon": 18.529568520069084,
+    "capacity_mw": 9.997191543377404
+  },
+  {
+    "cluster_id": 21842,
+    "country": "South Africa",
+    "lat": -28.89313814,
+    "lon": 19.562727978776472,
+    "capacity_mw": 108.10073555423836
+  },
+  {
+    "cluster_id": 21843,
+    "country": "South Africa",
+    "lat": -29.96722999,
+    "lon": 22.31991904261984,
+    "capacity_mw": 17.806189166586385
+  },
+  {
+    "cluster_id": 21977,
+    "country": "Algeria",
+    "lat": 34.69249688159462,
+    "lon": -0.601152093,
+    "capacity_mw": 15.545572705311123
+  },
+  {
+    "cluster_id": 21987,
+    "country": "Algeria",
+    "lat": 27.18311915371481,
+    "lon": 2.504494468508519,
+    "capacity_mw": 6.196428955
+  },
+  {
+    "cluster_id": 22014,
+    "country": "Algeria",
+    "lat": 27.241633663796662,
+    "lon": -0.174213193,
+    "capacity_mw": 11.499565299710833
+  },
+  {
+    "cluster_id": 22020,
+    "country": "Algeria",
+    "lat": 29.16969660992647,
+    "lon": 0.2468177974280462,
+    "capacity_mw": 9.435624821200769
+  },
+  {
+    "cluster_id": 22022,
+    "country": "Namibia",
+    "lat": -20.44649176,
+    "lon": 16.62526827382153,
+    "capacity_mw": 7.068690817710337
+  },
+  {
+    "cluster_id": 22040,
+    "country": "South Africa",
+    "lat": -28.48808694,
+    "lon": 21.53473205,
+    "capacity_mw": 149.18696727669112
+  },
+  {
+    "cluster_id": 22059,
+    "country": "Namibia",
+    "lat": -21.94859151,
+    "lon": 15.83896494917731,
+    "capacity_mw": 6.522821514740234
+  },
+  {
+    "cluster_id": 22060,
+    "country": "Namibia",
+    "lat": -19.55631059,
+    "lon": 18.11670142016631,
+    "capacity_mw": 5.650368977
+  },
+  {
+    "cluster_id": 22083,
+    "country": "South Africa",
+    "lat": -28.92138966,
+    "lon": 25.92142525,
+    "capacity_mw": 58.83984689974333
+  },
+  {
+    "cluster_id": 22094,
+    "country": "South Africa",
+    "lat": -28.88692309,
+    "lon": 19.592769095643646,
+    "capacity_mw": 287.55702178443335
+  },
+  {
+    "cluster_id": 22095,
+    "country": "South Africa",
+    "lat": -30.59582709,
+    "lon": 24.09999449338494,
+    "capacity_mw": 149.81797167596272
+  },
+  {
+    "cluster_id": 22097,
+    "country": "South Africa",
+    "lat": -30.62795788,
+    "lon": 24.005443685222318,
+    "capacity_mw": 9.684100383
+  },
+  {
+    "cluster_id": 22112,
+    "country": "South Africa",
+    "lat": -30.83782764,
+    "lon": 26.210769967079468,
+    "capacity_mw": 85.59093058611754
+  },
+  {
+    "cluster_id": 22113,
+    "country": "South Africa",
+    "lat": -27.36647855,
+    "lon": 23.01320536577408,
+    "capacity_mw": 82.99939769043986
+  },
+  {
+    "cluster_id": 22478,
+    "country": "Jordan",
+    "lat": 32.28184956646438,
+    "lon": 36.32436012249501,
+    "capacity_mw": 11.648051717199824
+  },
+  {
+    "cluster_id": 22523,
+    "country": "Jordan",
+    "lat": 29.39428887164792,
+    "lon": 35.02742227933462,
+    "capacity_mw": 9.542513422598338
+  },
+  {
+    "cluster_id": 22526,
+    "country": "Jordan",
+    "lat": 32.101735690506324,
+    "lon": 36.19540690548924,
+    "capacity_mw": 4.299573836336457
+  },
+  {
+    "cluster_id": 22527,
+    "country": "Jordan",
+    "lat": 32.326853756628104,
+    "lon": 36.258041534960846,
+    "capacity_mw": 1.0900453747536276
+  },
+  {
+    "cluster_id": 22995,
+    "country": "Israel",
+    "lat": 30.62879046571499,
+    "lon": 34.80971744700469,
+    "capacity_mw": 13.34600158436896
+  },
+  {
+    "cluster_id": 23684,
+    "country": "Mauritania",
+    "lat": 22.72390393308093,
+    "lon": -12.45775883,
+    "capacity_mw": 5.275556586264203
+  },
+  {
+    "cluster_id": 23736,
+    "country": "Mauritania",
+    "lat": 17.05566293909061,
+    "lon": -13.90103226,
+    "capacity_mw": 3.0630337834126435
+  },
+  {
+    "cluster_id": 23797,
+    "country": "Egypt",
+    "lat": 29.178385716746003,
+    "lon": 25.51536448621798,
+    "capacity_mw": 12.038821109169175
+  },
+  {
+    "cluster_id": 23876,
+    "country": "Peru",
+    "lat": -16.57591923,
+    "lon": -71.81810143,
+    "capacity_mw": 36.77105967225177
+  },
+  {
+    "cluster_id": 23917,
+    "country": "Algeria",
+    "lat": 35.67996398900436,
+    "lon": 5.986216263286301,
+    "capacity_mw": 2.831483938289008
+  },
+  {
+    "cluster_id": 23921,
+    "country": "Algeria",
+    "lat": 34.860319031732395,
+    "lon": 4.203159660077484,
+    "capacity_mw": 22.529688213627573
+  },
+  {
+    "cluster_id": 23949,
+    "country": "Peru",
+    "lat": -16.43523224,
+    "lon": -72.22198086,
+    "capacity_mw": 41.27065419953575
+  },
+  {
+    "cluster_id": 24061,
+    "country": "Algeria",
+    "lat": 35.91905246525737,
+    "lon": 7.870956097566075,
+    "capacity_mw": 16.104150683802384
+  },
+  {
+    "cluster_id": 24192,
+    "country": "Algeria",
+    "lat": 24.489025782010582,
+    "lon": 9.460342272263736,
+    "capacity_mw": 4.451518662014799
+  },
+  {
+    "cluster_id": 28300,
+    "country": "Saudi Arabia",
+    "lat": 21.48159958462436,
+    "lon": 40.682092449722006,
+    "capacity_mw": 1.4036703688127738
+  },
+  {
+    "cluster_id": 29055,
+    "country": "Israel",
+    "lat": 31.71354317,
+    "lon": 34.67788419045281,
+    "capacity_mw": 41.23295600126212
+  },
+  {
+    "cluster_id": 32237,
+    "country": "Saudi Arabia",
+    "lat": 26.036661299921956,
+    "lon": 45.09067703290778,
+    "capacity_mw": 1.612761429294756
+  },
+  {
+    "cluster_id": 32241,
+    "country": "Saudi Arabia",
+    "lat": 28.49623912571004,
+    "lon": 48.457380131106255,
+    "capacity_mw": 3.4865616743074863
+  },
+  {
+    "cluster_id": 32626,
+    "country": "Namibia",
+    "lat": -22.43011301,
+    "lon": 14.96418230605124,
+    "capacity_mw": 6.627563848598188
+  },
+  {
+    "cluster_id": 32628,
+    "country": "Namibia",
+    "lat": -22.84025127,
+    "lon": 17.557825309326148,
+    "capacity_mw": 0.5922513895919804
+  },
+  {
+    "cluster_id": 32632,
+    "country": "Namibia",
+    "lat": -19.99388894,
+    "lon": 17.11873258625012,
+    "capacity_mw": 9.713086711266834
+  },
+  {
+    "cluster_id": 37579,
+    "country": "South Africa",
+    "lat": -28.53890687,
+    "lon": 21.08237551011016,
+    "capacity_mw": 291.20480919801247
+  },
+  {
+    "cluster_id": 37585,
+    "country": "South Africa",
+    "lat": -29.65183097,
+    "lon": 22.767649301088444,
+    "capacity_mw": 0.6139654815509503
+  },
+  {
+    "cluster_id": 37589,
+    "country": "South Africa",
+    "lat": -29.66192955,
+    "lon": 22.83370434664676,
+    "capacity_mw": 1.909978033471188
+  },
+  {
+    "cluster_id": 37592,
+    "country": "South Africa",
+    "lat": -28.70841718,
+    "lon": 22.00432159308508,
+    "capacity_mw": 556.6370808671019
+  },
+  {
+    "cluster_id": 37594,
+    "country": "South Africa",
+    "lat": -30.0214644,
+    "lon": 22.362324400695112,
+    "capacity_mw": 54.18310160083884
+  },
+  {
+    "cluster_id": 37641,
+    "country": "South Africa",
+    "lat": -28.46562631,
+    "lon": 25.193839702968734,
+    "capacity_mw": 64.93357140039129
+  },
+  {
+    "cluster_id": 37642,
+    "country": "South Africa",
+    "lat": -29.994039,
+    "lon": 30.934959891965708,
+    "capacity_mw": 0.6724448844533627
+  },
+  {
+    "cluster_id": 37643,
+    "country": "South Africa",
+    "lat": -26.13748567,
+    "lon": 28.27003164,
+    "capacity_mw": 1.1709434985043858
+  },
+  {
+    "cluster_id": 37645,
+    "country": "South Africa",
+    "lat": -28.79021094,
+    "lon": 24.77029573,
+    "capacity_mw": 0.7808000420665201
+  },
+  {
+    "cluster_id": 37646,
+    "country": "South Africa",
+    "lat": -27.93365864,
+    "lon": 25.16558124268879,
+    "capacity_mw": 1.1214328837234089
+  },
+  {
+    "cluster_id": 37647,
+    "country": "South Africa",
+    "lat": -24.75383412,
+    "lon": 27.35202109543005,
+    "capacity_mw": 1.091642313597181
+  },
+  {
+    "cluster_id": 37649,
+    "country": "South Africa",
+    "lat": -24.50970341,
+    "lon": 27.13128179,
+    "capacity_mw": 0.8502195350507954
+  },
+  {
+    "cluster_id": 37652,
+    "country": "South Africa",
+    "lat": -24.52777353,
+    "lon": 27.22964419045253,
+    "capacity_mw": 1.4830613419008576
+  },
+  {
+    "cluster_id": 37654,
+    "country": "South Africa",
+    "lat": -33.90737818,
+    "lon": 18.592260505723857,
+    "capacity_mw": 1.0180260648399595
+  },
+  {
+    "cluster_id": 37655,
+    "country": "South Africa",
+    "lat": -29.49646268,
+    "lon": 20.785257861200733,
+    "capacity_mw": 8.440117475458386
+  },
+  {
+    "cluster_id": 37674,
+    "country": "South Africa",
+    "lat": -28.64196854,
+    "lon": 20.30462724293355,
+    "capacity_mw": 1.2048455798267963
+  },
+  {
+    "cluster_id": 37676,
+    "country": "South Africa",
+    "lat": -33.88476195,
+    "lon": 18.964393395318734,
+    "capacity_mw": 0.8468268954888507
+  },
+  {
+    "cluster_id": 37677,
+    "country": "South Africa",
+    "lat": -28.39965965,
+    "lon": 21.268322602502774,
+    "capacity_mw": 3.8106743995459182
+  },
+  {
+    "cluster_id": 37681,
+    "country": "South Africa",
+    "lat": -26.10610836,
+    "lon": 28.13491969986876,
+    "capacity_mw": 1.6816660482290404
+  },
+  {
+    "cluster_id": 37682,
+    "country": "South Africa",
+    "lat": -25.07085866,
+    "lon": 29.18311270470601,
+    "capacity_mw": 1.3218220727894925
+  },
+  {
+    "cluster_id": 37686,
+    "country": "South Africa",
+    "lat": -25.05466153,
+    "lon": 29.398432628562784,
+    "capacity_mw": 1.014405475497282
+  },
+  {
+    "cluster_id": 37692,
+    "country": "South Africa",
+    "lat": -25.05456625,
+    "lon": 29.33591046079902,
+    "capacity_mw": 1.2278673988163122
+  },
+  {
+    "cluster_id": 37693,
+    "country": "South Africa",
+    "lat": -27.58426149,
+    "lon": 22.92711100777433,
+    "capacity_mw": 245.69250625667968
+  },
+  {
+    "cluster_id": 37697,
+    "country": "South Africa",
+    "lat": -24.45506132,
+    "lon": 31.979108011824003,
+    "capacity_mw": 0.9163361294003212
+  },
+  {
+    "cluster_id": 37702,
+    "country": "South Africa",
+    "lat": -25.02548479,
+    "lon": 29.36629285141093,
+    "capacity_mw": 0.9076373197933508
+  },
+  {
+    "cluster_id": 37704,
+    "country": "South Africa",
+    "lat": -26.02967599,
+    "lon": 27.724541302794627,
+    "capacity_mw": 1.563020547825552
+  },
+  {
+    "cluster_id": 37705,
+    "country": "South Africa",
+    "lat": -26.73767046,
+    "lon": 27.972166413330022,
+    "capacity_mw": 0.7260781809043895
+  },
+  {
+    "cluster_id": 37707,
+    "country": "South Africa",
+    "lat": -26.84988982,
+    "lon": 26.702437701976827,
+    "capacity_mw": 0.7699582579220193
+  },
+  {
+    "cluster_id": 37731,
+    "country": "Morocco",
+    "lat": 31.037778493836534,
+    "lon": -6.867924021,
+    "capacity_mw": 619.5781570520439
+  },
+  {
+    "cluster_id": 37738,
+    "country": "Morocco",
+    "lat": 28.62604022676327,
+    "lon": -9.46773738,
+    "capacity_mw": 1.5562537555295786
+  },
+  {
+    "cluster_id": 37787,
+    "country": "Morocco",
+    "lat": 33.00482256171305,
+    "lon": -4.088452728,
+    "capacity_mw": 17.485545642008685
+  },
+  {
+    "cluster_id": 37806,
+    "country": "Morocco",
+    "lat": 34.06823525715377,
+    "lon": -2.104591543,
+    "capacity_mw": 39.150165024863696
+  },
+  {
+    "cluster_id": 37823,
+    "country": "Bahrain",
+    "lat": 26.12146884686355,
+    "lon": 50.60004021721939,
+    "capacity_mw": 1.1950726865676526
+  },
+  {
+    "cluster_id": 37824,
+    "country": "United Arab Emirates",
+    "lat": 24.434499972681657,
+    "lon": 54.608515204959865,
+    "capacity_mw": 11.752994725076643
+  },
+  {
+    "cluster_id": 37830,
+    "country": "Mauritania",
+    "lat": 18.15290601824709,
+    "lon": -15.98328239,
+    "capacity_mw": 19.10656490902594
+  },
+  {
+    "cluster_id": 37838,
+    "country": "Mauritania",
+    "lat": 16.66649988503119,
+    "lon": -11.50718955,
+    "capacity_mw": 6.537388438695962
+  },
+  {
+    "cluster_id": 37842,
+    "country": "Mauritania",
+    "lat": 17.532790702567322,
+    "lon": -14.70704349,
+    "capacity_mw": 1.081537962799449
+  },
+  {
+    "cluster_id": 37855,
+    "country": "Bahrain",
+    "lat": 25.97341239243612,
+    "lon": 50.61155186,
+    "capacity_mw": 3.555872479882404
+  },
+  {
+    "cluster_id": 37857,
+    "country": "Botswana",
+    "lat": -24.57373591,
+    "lon": 25.968770957148845,
+    "capacity_mw": 1.787212077735041
+  },
+  {
+    "cluster_id": 37859,
+    "country": "United Arab Emirates",
+    "lat": 24.85739232541911,
+    "lon": 55.286663048094994,
+    "capacity_mw": 0.9830533394295324
+  },
+  {
+    "cluster_id": 37865,
+    "country": "Chile",
+    "lat": -30.80875822,
+    "lon": -70.98639916,
+    "capacity_mw": 10.748803442296037
+  },
+  {
+    "cluster_id": 37869,
+    "country": "Bahrain",
+    "lat": 26.072264853670287,
+    "lon": 50.57306469192488,
+    "capacity_mw": 0.8249913983768445
+  },
+  {
+    "cluster_id": 37870,
+    "country": "United Arab Emirates",
+    "lat": 25.17645134938367,
+    "lon": 55.44748770621061,
+    "capacity_mw": 1.0594885011649262
+  },
+  {
+    "cluster_id": 37902,
+    "country": "Mauritania",
+    "lat": 16.65215577756884,
+    "lon": -9.542854039,
+    "capacity_mw": 2.521034991865403
+  },
+  {
+    "cluster_id": 37904,
+    "country": "Chile",
+    "lat": -27.83764149,
+    "lon": -70.21511725,
+    "capacity_mw": 15.47311842310186
+  },
+  {
+    "cluster_id": 37905,
+    "country": "Chile",
+    "lat": -29.12561152,
+    "lon": -70.90010479,
+    "capacity_mw": 152.90066774098673
+  },
+  {
+    "cluster_id": 37906,
+    "country": "Chile",
+    "lat": -26.3105906,
+    "lon": -69.86717909,
+    "capacity_mw": 52.12182740393727
+  },
+  {
+    "cluster_id": 37907,
+    "country": "Chile",
+    "lat": -21.23166337,
+    "lon": -68.25114221,
+    "capacity_mw": 0.5506269514022175
+  },
+  {
+    "cluster_id": 37908,
+    "country": "Chile",
+    "lat": -27.00463437,
+    "lon": -69.86652005,
+    "capacity_mw": 67.18586408294146
+  },
+  {
+    "cluster_id": 37909,
+    "country": "Chile",
+    "lat": -22.33992459,
+    "lon": -69.51444769,
+    "capacity_mw": 246.00946563901533
+  },
+  {
+    "cluster_id": 37912,
+    "country": "Chile",
+    "lat": -18.44492278,
+    "lon": -69.88650479,
+    "capacity_mw": 3.720778223
+  },
+  {
+    "cluster_id": 37943,
+    "country": "Kuwait",
+    "lat": 29.198155800884734,
+    "lon": 47.04793930355441,
+    "capacity_mw": 133.7840096664398
+  },
+  {
+    "cluster_id": 37946,
+    "country": "Chile",
+    "lat": -29.21157784,
+    "lon": -70.74389547,
+    "capacity_mw": 2.2356252573442053
+  },
+  {
+    "cluster_id": 37947,
+    "country": "Chile",
+    "lat": -27.02653201,
+    "lon": -69.89273157,
+    "capacity_mw": 143.75443590417024
+  },
+  {
+    "cluster_id": 37950,
+    "country": "Chile",
+    "lat": -26.29339891,
+    "lon": -69.62755356,
+    "capacity_mw": 5.087859015159328
+  },
+  {
+    "cluster_id": 37951,
+    "country": "Chile",
+    "lat": -29.14491378,
+    "lon": -70.87050901,
+    "capacity_mw": 65.02230128581104
+  },
+  {
+    "cluster_id": 38013,
+    "country": "Chile",
+    "lat": -32.79511929,
+    "lon": -71.05998966,
+    "capacity_mw": 10.074904582244264
+  },
+  {
+    "cluster_id": 38014,
+    "country": "Chile",
+    "lat": -32.71060077,
+    "lon": -70.92621122,
+    "capacity_mw": 1.0677506837231452
+  },
+  {
+    "cluster_id": 38015,
+    "country": "Chile",
+    "lat": -33.09497137,
+    "lon": -70.76843358,
+    "capacity_mw": 8.768459060296678
+  },
+  {
+    "cluster_id": 38016,
+    "country": "Chile",
+    "lat": -26.31626266,
+    "lon": -69.74766782,
+    "capacity_mw": 6.074669471809834
+  },
+  {
+    "cluster_id": 38017,
+    "country": "Chile",
+    "lat": -34.79941725,
+    "lon": -71.06162997,
+    "capacity_mw": 4.434502109052383
+  },
+  {
+    "cluster_id": 38019,
+    "country": "Chile",
+    "lat": -32.43674718,
+    "lon": -71.01747647,
+    "capacity_mw": 5.298259496785387
+  },
+  {
+    "cluster_id": 38020,
+    "country": "Chile",
+    "lat": -32.30211266,
+    "lon": -71.10344898,
+    "capacity_mw": 6.021224046997114
+  },
+  {
+    "cluster_id": 38021,
+    "country": "Chile",
+    "lat": -32.72991516,
+    "lon": -70.7480144,
+    "capacity_mw": 9.742339734
+  },
+  {
+    "cluster_id": 38022,
+    "country": "Chile",
+    "lat": -22.42549987,
+    "lon": -68.8596286,
+    "capacity_mw": 3.6356109732677337
+  },
+  {
+    "cluster_id": 38023,
+    "country": "Chile",
+    "lat": -33.55758962,
+    "lon": -71.2448168,
+    "capacity_mw": 11.44685285
+  },
+  {
+    "cluster_id": 38025,
+    "country": "Chile",
+    "lat": -23.56175841,
+    "lon": -70.21659752,
+    "capacity_mw": 77.46252911892992
+  },
+  {
+    "cluster_id": 38026,
+    "country": "Chile",
+    "lat": -32.77749762,
+    "lon": -70.81279609,
+    "capacity_mw": 5.835061055363028
+  },
+  {
+    "cluster_id": 38336,
+    "country": "Jordan",
+    "lat": 31.58251560855027,
+    "lon": 36.03582876675341,
+    "capacity_mw": 2.823737058977645
+  },
+  {
+    "cluster_id": 38659,
+    "country": "Namibia",
+    "lat": -19.51905944,
+    "lon": 17.455642298401205,
+    "capacity_mw": 5.774449902386148
+  },
+  {
+    "cluster_id": 39004,
+    "country": "Peru",
+    "lat": -13.52793317,
+    "lon": -76.11111491,
+    "capacity_mw": 9.322125534791049
+  },
+  {
+    "cluster_id": 40229,
+    "country": "Jordan",
+    "lat": 32.06150253852946,
+    "lon": 36.23940286,
+    "capacity_mw": 1.006028410733871
+  },
+  {
+    "cluster_id": 40231,
+    "country": "Egypt",
+    "lat": 29.98977040127501,
+    "lon": 31.43925970780796,
+    "capacity_mw": 1.149775657747509
+  },
+  {
+    "cluster_id": 40242,
+    "country": "Egypt",
+    "lat": 28.21511197349072,
+    "lon": 28.93660768080573,
+    "capacity_mw": 1.1693450192698804
+  },
+  {
+    "cluster_id": 40265,
+    "country": "Jordan",
+    "lat": 31.265784500460803,
+    "lon": 35.804658165898374,
+    "capacity_mw": 8.489681187530072
+  },
+  {
+    "cluster_id": 40280,
+    "country": "Jordan",
+    "lat": 30.55469311056528,
+    "lon": 35.79744574737504,
+    "capacity_mw": 0.6744491331669947
+  },
+  {
+    "cluster_id": 40283,
+    "country": "Egypt",
+    "lat": 31.449568200145645,
+    "lon": 31.4778855,
+    "capacity_mw": 1.5328635156402386
+  },
+  {
+    "cluster_id": 40286,
+    "country": "Jordan",
+    "lat": 31.61670729083565,
+    "lon": 35.97093403914766,
+    "capacity_mw": 1.744503282113572
+  },
+  {
+    "cluster_id": 40326,
+    "country": "Egypt",
+    "lat": 30.15075779265608,
+    "lon": 30.82731161817055,
+    "capacity_mw": 0.7009831234882236
+  },
+  {
+    "cluster_id": 40327,
+    "country": "Egypt",
+    "lat": 30.084430274318148,
+    "lon": 31.406094584451388,
+    "capacity_mw": 1.631291268154046
+  },
+  {
+    "cluster_id": 40330,
+    "country": "Jordan",
+    "lat": 30.217567935502107,
+    "lon": 35.73296042176417,
+    "capacity_mw": 0.8799102825795956
+  },
+  {
+    "cluster_id": 40333,
+    "country": "Jordan",
+    "lat": 31.05034645815045,
+    "lon": 35.746790333154145,
+    "capacity_mw": 5.661926222110579
+  },
+  {
+    "cluster_id": 40350,
+    "country": "Jordan",
+    "lat": 32.08909690570687,
+    "lon": 37.03234738,
+    "capacity_mw": 67.43268787
+  },
+  {
+    "cluster_id": 40361,
+    "country": "Jordan",
+    "lat": 31.62047662504029,
+    "lon": 35.93933691203801,
+    "capacity_mw": 3.860534476653125
+  },
+  {
+    "cluster_id": 40400,
+    "country": "Jordan",
+    "lat": 31.990007565765733,
+    "lon": 36.00954483194862,
+    "capacity_mw": 2.315683312396582
+  },
+  {
+    "cluster_id": 42827,
+    "country": "Chile",
+    "lat": -31.18623379,
+    "lon": -71.02266193,
+    "capacity_mw": 3.370278707229831
+  },
+  {
+    "cluster_id": 42870,
+    "country": "Chile",
+    "lat": -35.11125394,
+    "lon": -71.62552389,
+    "capacity_mw": 8.883660896065283
+  },
+  {
+    "cluster_id": 42876,
+    "country": "Chile",
+    "lat": -33.96421888,
+    "lon": -70.64010713,
+    "capacity_mw": 4.6498062210871645
+  },
+  {
+    "cluster_id": 42880,
+    "country": "Chile",
+    "lat": -36.03402019,
+    "lon": -71.76106506,
+    "capacity_mw": 5.519455592550329
+  },
+  {
+    "cluster_id": 42972,
+    "country": "Chile",
+    "lat": -29.3580382,
+    "lon": -71.04713818,
+    "capacity_mw": 3.3571993956485864
+  },
+  {
+    "cluster_id": 43017,
+    "country": "United Arab Emirates",
+    "lat": 24.46809475652594,
+    "lon": 55.56936940083477,
+    "capacity_mw": 2.1603279110817546
+  },
+  {
+    "cluster_id": 43081,
+    "country": "South Africa",
+    "lat": -27.6131155,
+    "lon": 23.02843467865001,
+    "capacity_mw": 164.1419633
+  },
+  {
+    "cluster_id": 43637,
+    "country": "Jordan",
+    "lat": 31.959167284775617,
+    "lon": 36.08149397967312,
+    "capacity_mw": 0.7813888384524491
+  },
+  {
+    "cluster_id": 43639,
+    "country": "Jordan",
+    "lat": 30.216343079836783,
+    "lon": 35.61416693664626,
+    "capacity_mw": 23.77908864767978
+  },
+  {
+    "cluster_id": 43705,
+    "country": "Jordan",
+    "lat": 30.14745013625026,
+    "lon": 35.81853475015925,
+    "capacity_mw": 195.47240944227656
+  },
+  {
+    "cluster_id": 43711,
+    "country": "Jordan",
+    "lat": 31.302925266839637,
+    "lon": 36.0928661,
+    "capacity_mw": 8.781239043801623
+  },
+  {
+    "cluster_id": 43975,
+    "country": "Qatar",
+    "lat": 25.563662512555908,
+    "lon": 51.316539852395216,
+    "capacity_mw": 5.200153849616052
+  },
+  {
+    "cluster_id": 43985,
+    "country": "Qatar",
+    "lat": 25.46661014023942,
+    "lon": 51.37283269,
+    "capacity_mw": 2.050455915044546
+  },
+  {
+    "cluster_id": 44779,
+    "country": "Israel",
+    "lat": 31.55413204027274,
+    "lon": 34.755742536571695,
+    "capacity_mw": 3.053088928682845
+  },
+  {
+    "cluster_id": 44780,
+    "country": "Israel",
+    "lat": 31.679102698519287,
+    "lon": 34.719738067523245,
+    "capacity_mw": 8.946077604
+  },
+  {
+    "cluster_id": 44782,
+    "country": "Israel",
+    "lat": 31.34829726438637,
+    "lon": 34.40499867009412,
+    "capacity_mw": 7.871437738947994
+  },
+  {
+    "cluster_id": 44783,
+    "country": "Israel",
+    "lat": 32.96752058011366,
+    "lon": 35.14531485566302,
+    "capacity_mw": 6.867712965584805
+  },
+  {
+    "cluster_id": 44784,
+    "country": "Israel",
+    "lat": 31.01252256019992,
+    "lon": 34.79646099363492,
+    "capacity_mw": 2.834302490398551
+  },
+  {
+    "cluster_id": 44785,
+    "country": "Israel",
+    "lat": 31.633220044075077,
+    "lon": 34.85515680572691,
+    "capacity_mw": 9.099303758366842
+  },
+  {
+    "cluster_id": 44789,
+    "country": "Iraq",
+    "lat": 36.32405148131183,
+    "lon": 43.53939493000173,
+    "capacity_mw": 18.198189762865532
+  },
+  {
+    "cluster_id": 44791,
+    "country": "Iraq",
+    "lat": 31.446431438846894,
+    "lon": 45.088872967330325,
+    "capacity_mw": 10.131067412299585
+  },
+  {
+    "cluster_id": 44813,
+    "country": "Israel",
+    "lat": 31.33907309578828,
+    "lon": 34.741905961235744,
+    "capacity_mw": 11.084388912393909
+  },
+  {
+    "cluster_id": 45131,
+    "country": "Mauritania",
+    "lat": 18.09297247326312,
+    "lon": -15.89036288,
+    "capacity_mw": 32.66803299163365
+  },
+  {
+    "cluster_id": 45171,
+    "country": "United Arab Emirates",
+    "lat": 24.542610919638367,
+    "lon": 55.44438445213485,
+    "capacity_mw": 342.5480962861216
+  },
+  {
+    "cluster_id": 45235,
+    "country": "Egypt",
+    "lat": 27.06075552936198,
+    "lon": 33.881581192318755,
+    "capacity_mw": 2.2970976951870488
+  },
+  {
+    "cluster_id": 45252,
+    "country": "United Arab Emirates",
+    "lat": 24.322677367791496,
+    "lon": 55.79565353721237,
+    "capacity_mw": 14.026822348081229
+  },
+  {
+    "cluster_id": 45254,
+    "country": "United Arab Emirates",
+    "lat": 24.91920294774654,
+    "lon": 55.05747205623982,
+    "capacity_mw": 7.632508849832532
+  },
+  {
+    "cluster_id": 45427,
+    "country": "Chile",
+    "lat": -33.98351019,
+    "lon": -70.67417508,
+    "capacity_mw": 16.40947310983441
+  },
+  {
+    "cluster_id": 45508,
+    "country": "Chile",
+    "lat": -33.91310116,
+    "lon": -71.57301768,
+    "capacity_mw": 4.127701523383213
+  },
+  {
+    "cluster_id": 46216,
+    "country": "Jordan",
+    "lat": 32.21050566,
+    "lon": 36.23560173218401,
+    "capacity_mw": 2.294014269433662
+  },
+  {
+    "cluster_id": 46232,
+    "country": "Algeria",
+    "lat": 28.45135209940228,
+    "lon": -0.046746027,
+    "capacity_mw": 3.638760681588445
+  },
+  {
+    "cluster_id": 46465,
+    "country": "Jordan",
+    "lat": 29.79322076731676,
+    "lon": 35.03039882876688,
+    "capacity_mw": 20.080176387398264
+  },
+  {
+    "cluster_id": 46486,
+    "country": "South Africa",
+    "lat": -29.19168841,
+    "lon": 18.946806935369004,
+    "capacity_mw": 49.08371920422565
+  },
+  {
+    "cluster_id": 46839,
+    "country": "Jordan",
+    "lat": 31.87128727,
+    "lon": 35.96236078658864,
+    "capacity_mw": 1.1171377546002546
+  },
+  {
+    "cluster_id": 46884,
+    "country": "Iraq",
+    "lat": 35.88413410812468,
+    "lon": 43.80938548115085,
+    "capacity_mw": 18.97679738322059
+  },
+  {
+    "cluster_id": 46885,
+    "country": "Iraq",
+    "lat": 35.98291798490068,
+    "lon": 44.03438342,
+    "capacity_mw": 6.764903625865351
+  },
+  {
+    "cluster_id": 46900,
+    "country": "Iraq",
+    "lat": 36.47109172921344,
+    "lon": 43.889247851725145,
+    "capacity_mw": 22.193176228430836
+  },
+  {
+    "cluster_id": 47175,
+    "country": "Jordan",
+    "lat": 31.898418426153203,
+    "lon": 35.867895778217964,
+    "capacity_mw": 0.7786285056804082
+  },
+  {
+    "cluster_id": 47240,
+    "country": "Jordan",
+    "lat": 32.343462,
+    "lon": 36.25535209250982,
+    "capacity_mw": 15.876254445664069
+  },
+  {
+    "cluster_id": 47399,
+    "country": "Namibia",
+    "lat": -26.4344957,
+    "lon": 18.292218281809248,
+    "capacity_mw": 33.16008819712026
+  },
+  {
+    "cluster_id": 47564,
+    "country": "South Africa",
+    "lat": -31.63458291,
+    "lon": 18.50530476160044,
+    "capacity_mw": 10.906206667733894
+  },
+  {
+    "cluster_id": 47568,
+    "country": "South Africa",
+    "lat": -29.00065085,
+    "lon": 23.80011462281512,
+    "capacity_mw": 54.34574200449123
+  },
+  {
+    "cluster_id": 47851,
+    "country": "Jordan",
+    "lat": 31.861430141208416,
+    "lon": 35.95397077454143,
+    "capacity_mw": 1.861234818341517
+  },
+  {
+    "cluster_id": 47955,
+    "country": "Jordan",
+    "lat": 31.844241560363653,
+    "lon": 36.01983615,
+    "capacity_mw": 1.886944257
+  },
+  {
+    "cluster_id": 48122,
+    "country": "Israel",
+    "lat": 30.90417039176573,
+    "lon": 34.436986827716254,
+    "capacity_mw": 3.4818647636450706
+  },
+  {
+    "cluster_id": 48533,
+    "country": "Chile",
+    "lat": -31.76103245,
+    "lon": -70.97236472,
+    "capacity_mw": 4.175139946409436
+  },
+  {
+    "cluster_id": 48574,
+    "country": "Chile",
+    "lat": -35.47899455,
+    "lon": -71.58158202,
+    "capacity_mw": 5.886898214811978
+  },
+  {
+    "cluster_id": 48594,
+    "country": "Chile",
+    "lat": -34.20037991,
+    "lon": -70.88056041,
+    "capacity_mw": 8.687559722717584
+  },
+  {
+    "cluster_id": 48614,
+    "country": "Chile",
+    "lat": -35.09505804,
+    "lon": -71.281647,
+    "capacity_mw": 10.555889333253525
+  },
+  {
+    "cluster_id": 48636,
+    "country": "Chile",
+    "lat": -32.72197346,
+    "lon": -71.18733061,
+    "capacity_mw": 8.695727793778817
+  },
+  {
+    "cluster_id": 48801,
+    "country": "United Arab Emirates",
+    "lat": 23.56993208554464,
+    "lon": 53.71479007489536,
+    "capacity_mw": 106.05676834444732
+  },
+  {
+    "cluster_id": 48838,
+    "country": "Chile",
+    "lat": -35.68501601,
+    "lon": -71.70385889,
+    "capacity_mw": 8.411034773906069
+  },
+  {
+    "cluster_id": 49120,
+    "country": "Chile",
+    "lat": -31.19481328,
+    "lon": -71.03091679,
+    "capacity_mw": 2.8698389593121787
+  },
+  {
+    "cluster_id": 49146,
+    "country": "South Africa",
+    "lat": -34.00205139,
+    "lon": 22.38688936653603,
+    "capacity_mw": 1.0197594460246109
+  },
+  {
+    "cluster_id": 49295,
+    "country": "Namibia",
+    "lat": -19.60094406,
+    "lon": 20.50049415726019,
+    "capacity_mw": 0.8213955678518404
+  },
+  {
+    "cluster_id": 49297,
+    "country": "Israel",
+    "lat": 30.964547603533475,
+    "lon": 34.72886977682188,
+    "capacity_mw": 199.08903225553655
+  },
+  {
+    "cluster_id": 49324,
+    "country": "Namibia",
+    "lat": -21.48656736,
+    "lon": 16.030196644098066,
+    "capacity_mw": 9.567543189279766
+  },
+  {
+    "cluster_id": 49406,
+    "country": "Chile",
+    "lat": -34.00218807,
+    "lon": -71.29171106,
+    "capacity_mw": 11.653615673419289
+  },
+  {
+    "cluster_id": 49522,
+    "country": "Jordan",
+    "lat": 29.62431368,
+    "lon": 34.982137659134345,
+    "capacity_mw": 6.6723789679508485
+  },
+  {
+    "cluster_id": 49619,
+    "country": "South Africa",
+    "lat": -26.08649318,
+    "lon": 28.97956418139504,
+    "capacity_mw": 0.9327185784693444
+  },
+  {
+    "cluster_id": 49624,
+    "country": "Namibia",
+    "lat": -20.23918341,
+    "lon": 20.810929082990967,
+    "capacity_mw": 0.7356921070008093
+  },
+  {
+    "cluster_id": 49733,
+    "country": "Egypt",
+    "lat": 23.980841307222324,
+    "lon": 30.360288952417434,
+    "capacity_mw": 0.8260630717176357
+  },
+  {
+    "cluster_id": 49806,
+    "country": "Israel",
+    "lat": 31.19252822431259,
+    "lon": 34.49881076,
+    "capacity_mw": 85.07037612405513
+  },
+  {
+    "cluster_id": 49901,
+    "country": "Morocco",
+    "lat": 32.221493918084626,
+    "lon": -7.92747331,
+    "capacity_mw": 4.856958897823732
+  },
+  {
+    "cluster_id": 49947,
+    "country": "South Africa",
+    "lat": -28.31068566,
+    "lon": 23.376865085914336,
+    "capacity_mw": 91.71698775030092
+  },
+  {
+    "cluster_id": 50059,
+    "country": "Tunisia",
+    "lat": 33.90849396383041,
+    "lon": 8.046444922282445,
+    "capacity_mw": 22.832651417372062
+  },
+  {
+    "cluster_id": 50070,
+    "country": "Chile",
+    "lat": -33.78085752,
+    "lon": -70.73997577,
+    "capacity_mw": 1.5234885797199182
+  },
+  {
+    "cluster_id": 50104,
+    "country": "Morocco",
+    "lat": 26.16202315344757,
+    "lon": -14.3586438,
+    "capacity_mw": 28.22488997616009
+  },
+  {
+    "cluster_id": 50166,
+    "country": "Israel",
+    "lat": 31.52108063777472,
+    "lon": 34.612568684595864,
+    "capacity_mw": 9.849841511263406
+  },
+  {
+    "cluster_id": 50168,
+    "country": "Israel",
+    "lat": 31.615797885759235,
+    "lon": 34.61910460204833,
+    "capacity_mw": 12.255736144130449
+  },
+  {
+    "cluster_id": 50169,
+    "country": "Israel",
+    "lat": 31.665919743705945,
+    "lon": 34.64498316592048,
+    "capacity_mw": 23.30059055961788
+  },
+  {
+    "cluster_id": 50170,
+    "country": "Israel",
+    "lat": 31.633671110479582,
+    "lon": 34.61579967622911,
+    "capacity_mw": 13.825452294136271
+  },
+  {
+    "cluster_id": 50178,
+    "country": "Israel",
+    "lat": 31.438943683884503,
+    "lon": 34.52622077071681,
+    "capacity_mw": 12.821173331843228
+  },
+  {
+    "cluster_id": 50244,
+    "country": "Chile",
+    "lat": -32.95177304,
+    "lon": -70.79949915,
+    "capacity_mw": 1.3235789725743772
+  },
+  {
+    "cluster_id": 50245,
+    "country": "Chile",
+    "lat": -33.03139482,
+    "lon": -70.71270485,
+    "capacity_mw": 14.564763055319188
+  },
+  {
+    "cluster_id": 50246,
+    "country": "Chile",
+    "lat": -33.65247695,
+    "lon": -71.0540565,
+    "capacity_mw": 0.7515832498730417
+  },
+  {
+    "cluster_id": 50247,
+    "country": "Chile",
+    "lat": -34.08046058,
+    "lon": -71.37285656,
+    "capacity_mw": 5.032115157520474
+  },
+  {
+    "cluster_id": 50248,
+    "country": "Chile",
+    "lat": -20.50751445,
+    "lon": -69.45745853,
+    "capacity_mw": 131.90034761027692
+  },
+  {
+    "cluster_id": 50249,
+    "country": "Chile",
+    "lat": -35.33220866,
+    "lon": -71.61127042,
+    "capacity_mw": 8.450474253347897
+  },
+  {
+    "cluster_id": 50250,
+    "country": "Chile",
+    "lat": -35.16264712,
+    "lon": -71.13250092,
+    "capacity_mw": 1.857830866251288
+  },
+  {
+    "cluster_id": 50261,
+    "country": "Chile",
+    "lat": -31.61282245,
+    "lon": -71.14277398,
+    "capacity_mw": 3.260059111627001
+  },
+  {
+    "cluster_id": 50262,
+    "country": "Chile",
+    "lat": -32.31867852,
+    "lon": -71.27295275,
+    "capacity_mw": 3.680102958390044
+  },
+  {
+    "cluster_id": 50263,
+    "country": "Chile",
+    "lat": -32.80205764,
+    "lon": -70.91054779,
+    "capacity_mw": 4.144344683513076
+  },
+  {
+    "cluster_id": 50264,
+    "country": "Chile",
+    "lat": -32.79385691,
+    "lon": -70.86588117,
+    "capacity_mw": 4.109501524492472
+  },
+  {
+    "cluster_id": 50265,
+    "country": "Chile",
+    "lat": -32.72840157,
+    "lon": -70.60349189,
+    "capacity_mw": 4.381682247
+  },
+  {
+    "cluster_id": 50266,
+    "country": "Chile",
+    "lat": -32.85148164,
+    "lon": -70.71158491,
+    "capacity_mw": 3.5077150562164383
+  },
+  {
+    "cluster_id": 50267,
+    "country": "Chile",
+    "lat": -33.14689413,
+    "lon": -71.30110863,
+    "capacity_mw": 2.6784519925310963
+  },
+  {
+    "cluster_id": 50268,
+    "country": "Chile",
+    "lat": -33.33874937,
+    "lon": -70.91700148,
+    "capacity_mw": 3.1874244412086035
+  },
+  {
+    "cluster_id": 50269,
+    "country": "Chile",
+    "lat": -33.69298726,
+    "lon": -70.97119767,
+    "capacity_mw": 3.231692098856059
+  },
+  {
+    "cluster_id": 50270,
+    "country": "Chile",
+    "lat": -34.0645071,
+    "lon": -70.64931267,
+    "capacity_mw": 9.410356179111751
+  },
+  {
+    "cluster_id": 50271,
+    "country": "Chile",
+    "lat": -34.29136195,
+    "lon": -71.62452556,
+    "capacity_mw": 3.749732163092856
+  },
+  {
+    "cluster_id": 50272,
+    "country": "Chile",
+    "lat": -34.45736494,
+    "lon": -71.55663883,
+    "capacity_mw": 4.5551022331250905
+  },
+  {
+    "cluster_id": 50273,
+    "country": "Chile",
+    "lat": -34.3586302,
+    "lon": -70.82393114,
+    "capacity_mw": 13.657284045764891
+  },
+  {
+    "cluster_id": 50274,
+    "country": "Chile",
+    "lat": -34.28300112,
+    "lon": -70.95510022,
+    "capacity_mw": 10.53445831244286
+  },
+  {
+    "cluster_id": 50275,
+    "country": "Chile",
+    "lat": -34.22150817,
+    "lon": -71.3979216,
+    "capacity_mw": 12.577078952906197
+  },
+  {
+    "cluster_id": 50276,
+    "country": "Chile",
+    "lat": -34.6494395,
+    "lon": -71.38882447,
+    "capacity_mw": 10.381063568192744
+  },
+  {
+    "cluster_id": 50277,
+    "country": "Chile",
+    "lat": -34.64973541,
+    "lon": -71.22511772,
+    "capacity_mw": 11.35523689015736
+  },
+  {
+    "cluster_id": 50278,
+    "country": "Chile",
+    "lat": -35.35759412,
+    "lon": -71.58761942,
+    "capacity_mw": 3.317119253
+  },
+  {
+    "cluster_id": 50281,
+    "country": "Namibia",
+    "lat": -24.66164252,
+    "lon": 18.031177998490907,
+    "capacity_mw": 52.16822328437176
+  },
+  {
+    "cluster_id": 50375,
+    "country": "Jordan",
+    "lat": 32.029165574955066,
+    "lon": 35.672895955564066,
+    "capacity_mw": 0.8806493944571416
+  },
+  {
+    "cluster_id": 50420,
+    "country": "Israel",
+    "lat": 31.3563279,
+    "lon": 34.62954442314095,
+    "capacity_mw": 8.889104369
+  },
+  {
+    "cluster_id": 50421,
+    "country": "Israel",
+    "lat": 31.49237955,
+    "lon": 34.564223400266094,
+    "capacity_mw": 15.489158824508822
+  },
+  {
+    "cluster_id": 50438,
+    "country": "Israel",
+    "lat": 31.64236069427446,
+    "lon": 34.62490150289866,
+    "capacity_mw": 8.433829606648105
+  },
+  {
+    "cluster_id": 50492,
+    "country": "Saudi Arabia",
+    "lat": 24.22215934599621,
+    "lon": 47.71400543740192,
+    "capacity_mw": 13.06617018417546
+  },
+  {
+    "cluster_id": 50695,
+    "country": "Chile",
+    "lat": -36.49689626,
+    "lon": -72.05729642,
+    "capacity_mw": 5.016543423620448
+  },
+  {
+    "cluster_id": 50696,
+    "country": "Chile",
+    "lat": -36.28413682,
+    "lon": -71.86071897,
+    "capacity_mw": 5.581352256095224
+  },
+  {
+    "cluster_id": 50791,
+    "country": "Chile",
+    "lat": -23.83716228,
+    "lon": -69.89471126,
+    "capacity_mw": 2.5119721267595474
+  },
+  {
+    "cluster_id": 50994,
+    "country": "Chile",
+    "lat": -34.80663318,
+    "lon": -71.76382415,
+    "capacity_mw": 4.007545612225472
+  },
+  {
+    "cluster_id": 51035,
+    "country": "Chile",
+    "lat": -37.04057706,
+    "lon": -72.41855376,
+    "capacity_mw": 10.69306819062437
+  },
+  {
+    "cluster_id": 51036,
+    "country": "Chile",
+    "lat": -30.65246452,
+    "lon": -71.23524091,
+    "capacity_mw": 3.643339324863805
+  },
+  {
+    "cluster_id": 51061,
+    "country": "Chile",
+    "lat": -34.42410577,
+    "lon": -71.30900184,
+    "capacity_mw": 5.284155002
+  },
+  {
+    "cluster_id": 51062,
+    "country": "Chile",
+    "lat": -34.28057631,
+    "lon": -71.51987614,
+    "capacity_mw": 3.280920865481833
+  },
+  {
+    "cluster_id": 51063,
+    "country": "Chile",
+    "lat": -34.25311186,
+    "lon": -71.57214063,
+    "capacity_mw": 4.235748172315432
+  },
+  {
+    "cluster_id": 51064,
+    "country": "Chile",
+    "lat": -34.27594087,
+    "lon": -71.62126897,
+    "capacity_mw": 3.0828117182387422
+  },
+  {
+    "cluster_id": 51065,
+    "country": "Chile",
+    "lat": -34.40725636,
+    "lon": -71.6163196,
+    "capacity_mw": 4.934312124734277
+  },
+  {
+    "cluster_id": 51066,
+    "country": "Chile",
+    "lat": -34.60649377,
+    "lon": -71.09393243,
+    "capacity_mw": 11.201214306015403
+  },
+  {
+    "cluster_id": 51067,
+    "country": "Chile",
+    "lat": -34.4072596,
+    "lon": -70.81681889,
+    "capacity_mw": 10.972838951122744
+  },
+  {
+    "cluster_id": 51068,
+    "country": "Chile",
+    "lat": -34.35712141,
+    "lon": -71.00543679,
+    "capacity_mw": 7.997935212531474
+  },
+  {
+    "cluster_id": 51114,
+    "country": "Morocco",
+    "lat": 30.264725370039194,
+    "lon": -5.819821599,
+    "capacity_mw": 29.493658864176187
+  },
+  {
+    "cluster_id": 51115,
+    "country": "Morocco",
+    "lat": 32.80622051,
+    "lon": -4.028128119,
+    "capacity_mw": 30.44426563726362
+  },
+  {
+    "cluster_id": 51116,
+    "country": "Morocco",
+    "lat": 26.98930405702365,
+    "lon": -12.94316094,
+    "capacity_mw": 104.92944570293494
+  },
+  {
+    "cluster_id": 51117,
+    "country": "Morocco",
+    "lat": 31.51286781315112,
+    "lon": -4.274816689,
+    "capacity_mw": 29.17002793783359
+  },
+  {
+    "cluster_id": 51138,
+    "country": "Chile",
+    "lat": -22.48042036,
+    "lon": -68.97375431,
+    "capacity_mw": 23.45002452002816
+  },
+  {
+    "cluster_id": 51139,
+    "country": "Chile",
+    "lat": -22.48608629,
+    "lon": -68.84675334,
+    "capacity_mw": 40.484847288670736
+  },
+  {
+    "cluster_id": 51172,
+    "country": "Chile",
+    "lat": -20.80885134,
+    "lon": -69.48452535,
+    "capacity_mw": 122.8670719588348
+  },
+  {
+    "cluster_id": 51193,
+    "country": "Chile",
+    "lat": -35.81217385,
+    "lon": -71.63207473,
+    "capacity_mw": 21.79086624470859
+  },
+  {
+    "cluster_id": 51197,
+    "country": "Chile",
+    "lat": -20.79777314,
+    "lon": -69.692427,
+    "capacity_mw": 13.966787673006577
+  },
+  {
+    "cluster_id": 51508,
+    "country": "Chile",
+    "lat": -22.531464,
+    "lon": -68.76993908,
+    "capacity_mw": 36.07860429288357
+  },
+  {
+    "cluster_id": 51509,
+    "country": "Chile",
+    "lat": -22.55484821,
+    "lon": -68.760202,
+    "capacity_mw": 29.414566249008224
+  },
+  {
+    "cluster_id": 51592,
+    "country": "South Africa",
+    "lat": -28.56982169,
+    "lon": 21.06452154403607,
+    "capacity_mw": 155.78263966874192
+  },
+  {
+    "cluster_id": 51715,
+    "country": "South Africa",
+    "lat": -25.57427181,
+    "lon": 26.06760034538188,
+    "capacity_mw": 78.17135431
+  },
+  {
+    "cluster_id": 51720,
+    "country": "Israel",
+    "lat": 31.04080521317995,
+    "lon": 34.73102466929363,
+    "capacity_mw": 33.26370146692246
+  },
+  {
+    "cluster_id": 51751,
+    "country": "Egypt",
+    "lat": 25.06271424228545,
+    "lon": 34.87315817464544,
+    "capacity_mw": 7.814382899486296
+  },
+  {
+    "cluster_id": 51752,
+    "country": "Jordan",
+    "lat": 31.908338578812028,
+    "lon": 36.10224258761666,
+    "capacity_mw": 24.81828147622784
+  },
+  {
+    "cluster_id": 51754,
+    "country": "Jordan",
+    "lat": 32.05498629889133,
+    "lon": 35.96173243393997,
+    "capacity_mw": 4.977055699156436
+  },
+  {
+    "cluster_id": 51790,
+    "country": "Jordan",
+    "lat": 32.566847694708834,
+    "lon": 39.00111721038901,
+    "capacity_mw": 86.22255263163645
+  },
+  {
+    "cluster_id": 51791,
+    "country": "Jordan",
+    "lat": 30.25131033915041,
+    "lon": 35.686048909912515,
+    "capacity_mw": 3.3809419615815006
+  },
+  {
+    "cluster_id": 51792,
+    "country": "Jordan",
+    "lat": 30.25872487172469,
+    "lon": 35.67895975093975,
+    "capacity_mw": 1.1392297819347956
+  },
+  {
+    "cluster_id": 51793,
+    "country": "Jordan",
+    "lat": 31.87649818,
+    "lon": 36.21390187559756,
+    "capacity_mw": 227.2715837985873
+  },
+  {
+    "cluster_id": 51826,
+    "country": "Israel",
+    "lat": 31.60263091981641,
+    "lon": 34.55221204975666,
+    "capacity_mw": 9.005178239354613
+  },
+  {
+    "cluster_id": 51856,
+    "country": "Saudi Arabia",
+    "lat": 24.90566177899841,
+    "lon": 46.398071234081776,
+    "capacity_mw": 2.1808239976832504
+  },
+  {
+    "cluster_id": 51934,
+    "country": "Israel",
+    "lat": 32.895168238660354,
+    "lon": 35.47565977391271,
+    "capacity_mw": 6.676292301741853
+  },
+  {
+    "cluster_id": 51979,
+    "country": "Chile",
+    "lat": -22.05151088,
+    "lon": -69.59748365,
+    "capacity_mw": 68.05632038581028
+  },
+  {
+    "cluster_id": 51980,
+    "country": "Chile",
+    "lat": -22.03293204,
+    "lon": -69.57860766,
+    "capacity_mw": 87.53240620072796
+  },
+  {
+    "cluster_id": 51994,
+    "country": "Chile",
+    "lat": -34.00686858,
+    "lon": -71.40057342,
+    "capacity_mw": 9.187865523695802
+  },
+  {
+    "cluster_id": 51995,
+    "country": "Chile",
+    "lat": -34.34858211,
+    "lon": -71.32119055,
+    "capacity_mw": 3.2720977703648075
+  },
+  {
+    "cluster_id": 52035,
+    "country": "Chile",
+    "lat": -22.17335911,
+    "lon": -70.09074138,
+    "capacity_mw": 73.35365222060608
+  },
+  {
+    "cluster_id": 52045,
+    "country": "Israel",
+    "lat": 31.6779707,
+    "lon": 34.732353227794576,
+    "capacity_mw": 8.593079438
+  },
+  {
+    "cluster_id": 52127,
+    "country": "Chile",
+    "lat": -22.17652948,
+    "lon": -69.56627074,
+    "capacity_mw": 152.45730371871088
+  },
+  {
+    "cluster_id": 52133,
+    "country": "Chile",
+    "lat": -24.02016643,
+    "lon": -68.59705604,
+    "capacity_mw": 29.44990096877804
+  },
+  {
+    "cluster_id": 52139,
+    "country": "South Africa",
+    "lat": -27.03851363,
+    "lon": 24.787784639179257,
+    "capacity_mw": 70.44797498053451
+  },
+  {
+    "cluster_id": 52232,
+    "country": "Chile",
+    "lat": -35.11549581,
+    "lon": -71.32654956,
+    "capacity_mw": 16.618574054460986
+  },
+  {
+    "cluster_id": 52346,
+    "country": "Saudi Arabia",
+    "lat": 27.75683031261082,
+    "lon": 35.444688558280106,
+    "capacity_mw": 22.44363617988863
+  },
+  {
+    "cluster_id": 52348,
+    "country": "Chile",
+    "lat": -37.53560113,
+    "lon": -72.30271793,
+    "capacity_mw": 5.592820364997777
+  },
+  {
+    "cluster_id": 52448,
+    "country": "Chile",
+    "lat": -35.61483835,
+    "lon": -71.79188217,
+    "capacity_mw": 9.517579127327217
+  },
+  {
+    "cluster_id": 52449,
+    "country": "Chile",
+    "lat": -35.46073725,
+    "lon": -71.55559463,
+    "capacity_mw": 11.538517799150544
+  },
+  {
+    "cluster_id": 52450,
+    "country": "Chile",
+    "lat": -34.91437515,
+    "lon": -71.14447531,
+    "capacity_mw": 11.544666291619576
+  },
+  {
+    "cluster_id": 52451,
+    "country": "Chile",
+    "lat": -34.47448564,
+    "lon": -71.50148745,
+    "capacity_mw": 4.650142382
+  },
+  {
+    "cluster_id": 52452,
+    "country": "Chile",
+    "lat": -34.27980957,
+    "lon": -70.79988296,
+    "capacity_mw": 9.154597967960838
+  },
+  {
+    "cluster_id": 52453,
+    "country": "Chile",
+    "lat": -34.24321576,
+    "lon": -71.06340569,
+    "capacity_mw": 3.991813052032677
+  },
+  {
+    "cluster_id": 52454,
+    "country": "Chile",
+    "lat": -34.15299199,
+    "lon": -71.75489255,
+    "capacity_mw": 3.694206782939751
+  },
+  {
+    "cluster_id": 52455,
+    "country": "Chile",
+    "lat": -33.99083024,
+    "lon": -71.32256537,
+    "capacity_mw": 3.1926653491080628
+  },
+  {
+    "cluster_id": 52456,
+    "country": "Chile",
+    "lat": -33.91272433,
+    "lon": -71.58790415,
+    "capacity_mw": 4.181892542
+  },
+  {
+    "cluster_id": 52457,
+    "country": "Chile",
+    "lat": -33.90207584,
+    "lon": -71.42794345,
+    "capacity_mw": 21.36383374824693
+  },
+  {
+    "cluster_id": 52458,
+    "country": "Chile",
+    "lat": -33.68021485,
+    "lon": -70.62009949,
+    "capacity_mw": 5.428795128741672
+  },
+  {
+    "cluster_id": 52459,
+    "country": "Chile",
+    "lat": -33.56303123,
+    "lon": -70.90380138,
+    "capacity_mw": 23.358233300815016
+  },
+  {
+    "cluster_id": 52460,
+    "country": "Chile",
+    "lat": -33.29708163,
+    "lon": -71.44702514,
+    "capacity_mw": 8.168208278
+  },
+  {
+    "cluster_id": 52461,
+    "country": "Chile",
+    "lat": -33.09643922,
+    "lon": -70.88915787,
+    "capacity_mw": 2.331413606253855
+  },
+  {
+    "cluster_id": 52463,
+    "country": "Chile",
+    "lat": -26.19072574,
+    "lon": -70.09743548,
+    "capacity_mw": 54.42516697848193
+  },
+  {
+    "cluster_id": 52464,
+    "country": "Chile",
+    "lat": -26.58626661,
+    "lon": -69.97194885,
+    "capacity_mw": 110.95642907376482
+  },
+  {
+    "cluster_id": 52468,
+    "country": "Chile",
+    "lat": -32.88388874,
+    "lon": -70.61159119,
+    "capacity_mw": 3.5325268084225607
+  },
+  {
+    "cluster_id": 52469,
+    "country": "Chile",
+    "lat": -32.78588004,
+    "lon": -70.9717554,
+    "capacity_mw": 8.043173230245623
+  },
+  {
+    "cluster_id": 52470,
+    "country": "Chile",
+    "lat": -32.78728109,
+    "lon": -70.73479679,
+    "capacity_mw": 4.0334454313883175
+  },
+  {
+    "cluster_id": 52471,
+    "country": "Chile",
+    "lat": -32.76675333,
+    "lon": -70.96231461,
+    "capacity_mw": 8.143916929275454
+  },
+  {
+    "cluster_id": 52472,
+    "country": "Chile",
+    "lat": -32.45402409,
+    "lon": -71.27442099,
+    "capacity_mw": 7.624009016636692
+  },
+  {
+    "cluster_id": 52473,
+    "country": "Chile",
+    "lat": -32.42953976,
+    "lon": -71.2311996,
+    "capacity_mw": 3.088382742646967
+  },
+  {
+    "cluster_id": 52474,
+    "country": "Chile",
+    "lat": -32.41716818,
+    "lon": -70.89888945,
+    "capacity_mw": 1.9646194874772531
+  },
+  {
+    "cluster_id": 52475,
+    "country": "Chile",
+    "lat": -32.32426983,
+    "lon": -71.06894002,
+    "capacity_mw": 4.192846098788246
+  },
+  {
+    "cluster_id": 52476,
+    "country": "Chile",
+    "lat": -32.09898636,
+    "lon": -71.16506767,
+    "capacity_mw": 2.567733506
+  },
+  {
+    "cluster_id": 52477,
+    "country": "Chile",
+    "lat": -37.03923397,
+    "lon": -72.38310467,
+    "capacity_mw": 3.7179458372883856
+  },
+  {
+    "cluster_id": 52478,
+    "country": "Chile",
+    "lat": -36.74916467,
+    "lon": -72.13550434,
+    "capacity_mw": 6.444898194985385
+  },
+  {
+    "cluster_id": 52480,
+    "country": "Chile",
+    "lat": -35.86552048,
+    "lon": -71.81976964,
+    "capacity_mw": 2.911803475167824
+  },
+  {
+    "cluster_id": 52481,
+    "country": "Chile",
+    "lat": -36.67149032,
+    "lon": -72.1405727,
+    "capacity_mw": 18.09649653189348
+  },
+  {
+    "cluster_id": 52482,
+    "country": "Chile",
+    "lat": -36.59822582,
+    "lon": -72.14709156,
+    "capacity_mw": 25.11940263935993
+  },
+  {
+    "cluster_id": 52483,
+    "country": "Chile",
+    "lat": -36.24457104,
+    "lon": -72.55117239,
+    "capacity_mw": 6.065299346669626
+  },
+  {
+    "cluster_id": 52484,
+    "country": "Chile",
+    "lat": -35.87620293,
+    "lon": -72.44969918,
+    "capacity_mw": 6.266093142793893
+  },
+  {
+    "cluster_id": 52485,
+    "country": "Chile",
+    "lat": -36.01661048,
+    "lon": -71.92713015,
+    "capacity_mw": 3.964366011093246
+  },
+  {
+    "cluster_id": 52486,
+    "country": "Chile",
+    "lat": -35.62346173,
+    "lon": -71.71141843,
+    "capacity_mw": 7.931830896892313
+  },
+  {
+    "cluster_id": 52487,
+    "country": "Chile",
+    "lat": -35.59185268,
+    "lon": -71.88271276,
+    "capacity_mw": 4.221826303569953
+  },
+  {
+    "cluster_id": 52488,
+    "country": "Chile",
+    "lat": -35.49960184,
+    "lon": -71.58054421,
+    "capacity_mw": 8.969093529376096
+  },
+  {
+    "cluster_id": 52493,
+    "country": "Chile",
+    "lat": -23.41821594,
+    "lon": -70.17885243,
+    "capacity_mw": 56.61392837802826
+  },
+  {
+    "cluster_id": 52495,
+    "country": "Chile",
+    "lat": -29.84319812,
+    "lon": -71.10832107,
+    "capacity_mw": 4.098217499267518
+  },
+  {
+    "cluster_id": 52496,
+    "country": "Chile",
+    "lat": -30.56955324,
+    "lon": -71.23944294,
+    "capacity_mw": 8.776362637561142
+  },
+  {
+    "cluster_id": 52497,
+    "country": "Chile",
+    "lat": -30.67033197,
+    "lon": -70.93721534,
+    "capacity_mw": 11.71279616735139
+  },
+  {
+    "cluster_id": 52499,
+    "country": "Chile",
+    "lat": -27.83948826,
+    "lon": -70.18185634,
+    "capacity_mw": 13.014002987398516
+  },
+  {
+    "cluster_id": 52500,
+    "country": "Chile",
+    "lat": -27.73447755,
+    "lon": -70.19066443,
+    "capacity_mw": 0.8061256227275289
+  },
+  {
+    "cluster_id": 52523,
+    "country": "Chile",
+    "lat": -35.7311058,
+    "lon": -71.4056085,
+    "capacity_mw": 8.856778130726433
+  },
+  {
+    "cluster_id": 52549,
+    "country": "Chile",
+    "lat": -37.96308255,
+    "lon": -72.85583966,
+    "capacity_mw": 2.905215020913019
+  },
+  {
+    "cluster_id": 52552,
+    "country": "Chile",
+    "lat": -34.41658698,
+    "lon": -71.12762635,
+    "capacity_mw": 13.090433439962457
+  },
+  {
+    "cluster_id": 52553,
+    "country": "Chile",
+    "lat": -33.36630729,
+    "lon": -71.59090917,
+    "capacity_mw": 4.137656361563483
+  },
+  {
+    "cluster_id": 52557,
+    "country": "Chile",
+    "lat": -31.6305424,
+    "lon": -71.13288627,
+    "capacity_mw": 3.716708539175356
+  },
+  {
+    "cluster_id": 52590,
+    "country": "Chile",
+    "lat": -33.75329591,
+    "lon": -70.84994271,
+    "capacity_mw": 15.41902908
+  },
+  {
+    "cluster_id": 52591,
+    "country": "Chile",
+    "lat": -33.75457049,
+    "lon": -70.83037328,
+    "capacity_mw": 3.739675968385261
+  },
+  {
+    "cluster_id": 52592,
+    "country": "Chile",
+    "lat": -26.27706244,
+    "lon": -69.9601099,
+    "capacity_mw": 156.9616602466868
+  },
+  {
+    "cluster_id": 52593,
+    "country": "Chile",
+    "lat": -26.31453474,
+    "lon": -69.92828812,
+    "capacity_mw": 72.45631840904971
+  },
+  {
+    "cluster_id": 52594,
+    "country": "Chile",
+    "lat": -26.43311138,
+    "lon": -70.307091,
+    "capacity_mw": 8.168735554
+  },
+  {
+    "cluster_id": 52626,
+    "country": "Chile",
+    "lat": -34.48499586,
+    "lon": -71.49204518,
+    "capacity_mw": 4.533511027327843
+  },
+  {
+    "cluster_id": 52655,
+    "country": "Chile",
+    "lat": -33.30054264,
+    "lon": -70.86319823,
+    "capacity_mw": 7.242982842268111
+  },
+  {
+    "cluster_id": 52808,
+    "country": "Chile",
+    "lat": -23.85414409,
+    "lon": -69.80073012,
+    "capacity_mw": 108.92348673149162
+  },
+  {
+    "cluster_id": 52812,
+    "country": "Mauritania",
+    "lat": 19.38783683538341,
+    "lon": -15.40154274,
+    "capacity_mw": 2.395593812220822
+  },
+  {
+    "cluster_id": 52820,
+    "country": "Oman",
+    "lat": 18.34916794,
+    "lon": 55.684449245279126,
+    "capacity_mw": 43.72848284710736
+  },
+  {
+    "cluster_id": 52860,
+    "country": "Chile",
+    "lat": -23.44038294,
+    "lon": -70.00837336,
+    "capacity_mw": 11.400372319290687
+  },
+  {
+    "cluster_id": 52896,
+    "country": "Chile",
+    "lat": -32.85226907,
+    "lon": -70.95864777,
+    "capacity_mw": 11.421767975375106
+  },
+  {
+    "cluster_id": 52919,
+    "country": "Chile",
+    "lat": -33.54916903,
+    "lon": -70.83912542,
+    "capacity_mw": 3.5684056945860543
+  },
+  {
+    "cluster_id": 52920,
+    "country": "Chile",
+    "lat": -33.56186806,
+    "lon": -70.85971714,
+    "capacity_mw": 8.302275337440063
+  },
+  {
+    "cluster_id": 52932,
+    "country": "Mauritania",
+    "lat": 18.293371058057712,
+    "lon": -15.97337177,
+    "capacity_mw": 3.852353955089416
+  },
+  {
+    "cluster_id": 52966,
+    "country": "Chile",
+    "lat": -33.5097204,
+    "lon": -70.85796114,
+    "capacity_mw": 2.850560935400904
+  },
+  {
+    "cluster_id": 52995,
+    "country": "Chile",
+    "lat": -33.12816002,
+    "lon": -70.78195749,
+    "capacity_mw": 10.936344120381648
+  },
+  {
+    "cluster_id": 52996,
+    "country": "Chile",
+    "lat": -33.12539273,
+    "lon": -70.86508148,
+    "capacity_mw": 2.8355895119209835
+  },
+  {
+    "cluster_id": 53118,
+    "country": "South Africa",
+    "lat": -25.81930432,
+    "lon": 28.055426702898085,
+    "capacity_mw": 0.6813029612232764
+  },
+  {
+    "cluster_id": 53146,
+    "country": "Egypt",
+    "lat": 22.40431347805991,
+    "lon": 36.40894298358663,
+    "capacity_mw": 3.688223767619248
+  },
+  {
+    "cluster_id": 53166,
+    "country": "South Africa",
+    "lat": -29.10542469,
+    "lon": 26.17405913196629,
+    "capacity_mw": 2.618286530841431
+  },
+  {
+    "cluster_id": 53167,
+    "country": "South Africa",
+    "lat": -29.09618997,
+    "lon": 26.29411483854954,
+    "capacity_mw": 0.7382814520032148
+  },
+  {
+    "cluster_id": 53190,
+    "country": "Jordan",
+    "lat": 30.85504427934751,
+    "lon": 35.98499114946605,
+    "capacity_mw": 1.4175810648956078
+  },
+  {
+    "cluster_id": 53420,
+    "country": "South Africa",
+    "lat": -27.16663228,
+    "lon": 26.402466265721134,
+    "capacity_mw": 63.14888299379504
+  },
+  {
+    "cluster_id": 53482,
+    "country": "Jordan",
+    "lat": 30.241460473542517,
+    "lon": 36.17181940452436,
+    "capacity_mw": 0.6832254622813733
+  },
+  {
+    "cluster_id": 53519,
+    "country": "Chile",
+    "lat": -34.45953831,
+    "lon": -71.52253507,
+    "capacity_mw": 3.099409335342417
+  },
+  {
+    "cluster_id": 53525,
+    "country": "Chile",
+    "lat": -34.38147888,
+    "lon": -71.7390818,
+    "capacity_mw": 12.038803387851182
+  },
+  {
+    "cluster_id": 53532,
+    "country": "Israel",
+    "lat": 31.487106661555497,
+    "lon": 34.53937801423317,
+    "capacity_mw": 2.9547863836496857
+  },
+  {
+    "cluster_id": 53535,
+    "country": "Israel",
+    "lat": 31.601743444685795,
+    "lon": 34.71431456,
+    "capacity_mw": 13.550275855592105
+  },
+  {
+    "cluster_id": 53657,
+    "country": "South Africa",
+    "lat": -25.63766974,
+    "lon": 27.932232715653377,
+    "capacity_mw": 42.14688797080634
+  },
+  {
+    "cluster_id": 53665,
+    "country": "Jordan",
+    "lat": 31.80034357108063,
+    "lon": 36.22926961639297,
+    "capacity_mw": 7.014529881869299
+  },
+  {
+    "cluster_id": 53829,
+    "country": "Chile",
+    "lat": -22.26133786,
+    "lon": -69.47675095,
+    "capacity_mw": 104.35781062636455
+  },
+  {
+    "cluster_id": 54256,
+    "country": "Oman",
+    "lat": 18.495940668193946,
+    "lon": 55.80792703,
+    "capacity_mw": 168.26202373876325
+  },
+  {
+    "cluster_id": 54457,
+    "country": "Saudi Arabia",
+    "lat": 28.104359644166617,
+    "lon": 35.322896354526016,
+    "capacity_mw": 11.61009157990424
+  },
+  {
+    "cluster_id": 54859,
+    "country": "South Africa",
+    "lat": -27.38678211,
+    "lon": 23.00380448151309,
+    "capacity_mw": 9.984282725825684
+  },
+  {
+    "cluster_id": 54917,
+    "country": "Chile",
+    "lat": -23.60718818,
+    "lon": -70.2756137,
+    "capacity_mw": 11.670274410271732
+  },
+  {
+    "cluster_id": 54918,
+    "country": "Chile",
+    "lat": -23.60137109,
+    "lon": -70.25853321,
+    "capacity_mw": 9.766389752061505
+  },
+  {
+    "cluster_id": 54939,
+    "country": "Chile",
+    "lat": -22.5332888,
+    "lon": -68.82089431,
+    "capacity_mw": 37.39000289791074
+  },
+  {
+    "cluster_id": 54940,
+    "country": "Chile",
+    "lat": -24.63797221,
+    "lon": -70.29539345,
+    "capacity_mw": 9.454886988812564
+  },
+  {
+    "cluster_id": 55547,
+    "country": "Chile",
+    "lat": -36.40348904,
+    "lon": -71.93855116,
+    "capacity_mw": 3.4801446294427296
+  },
+  {
+    "cluster_id": 55548,
+    "country": "Chile",
+    "lat": -36.43649801,
+    "lon": -71.87443368,
+    "capacity_mw": 15.65584788061453
+  },
+  {
+    "cluster_id": 55562,
+    "country": "Namibia",
+    "lat": -18.81382627,
+    "lon": 17.046676893419374,
+    "capacity_mw": 0.5590933819252367
+  },
+  {
+    "cluster_id": 55565,
+    "country": "United Arab Emirates",
+    "lat": 25.032994358524203,
+    "lon": 55.41865566814464,
+    "capacity_mw": 4.863050024927941
+  },
+  {
+    "cluster_id": 55605,
+    "country": "Chile",
+    "lat": -36.59663882,
+    "lon": -72.03143666,
+    "capacity_mw": 3.8194406793992703
+  },
+  {
+    "cluster_id": 55710,
+    "country": "Chile",
+    "lat": -22.36242229,
+    "lon": -69.59257056,
+    "capacity_mw": 126.71554375735045
+  },
+  {
+    "cluster_id": 55711,
+    "country": "Israel",
+    "lat": 32.52305426022587,
+    "lon": 35.48331279282266,
+    "capacity_mw": 3.9522259857195743
+  },
+  {
+    "cluster_id": 55713,
+    "country": "Egypt",
+    "lat": 23.127183680982967,
+    "lon": 35.61201206725438,
+    "capacity_mw": 8.657895521754138
+  },
+  {
+    "cluster_id": 55717,
+    "country": "Chile",
+    "lat": -27.8092117,
+    "lon": -70.27327534,
+    "capacity_mw": 89.34311899
+  },
+  {
+    "cluster_id": 55718,
+    "country": "Chile",
+    "lat": -27.87421959,
+    "lon": -70.19376006,
+    "capacity_mw": 206.2381877461633
+  },
+  {
+    "cluster_id": 55801,
+    "country": "Chile",
+    "lat": -34.45014899,
+    "lon": -71.11194198,
+    "capacity_mw": 2.609071558344913
+  },
+  {
+    "cluster_id": 55814,
+    "country": "Chile",
+    "lat": -27.0706998,
+    "lon": -69.90000183,
+    "capacity_mw": 181.31962104680613
+  },
+  {
+    "cluster_id": 55815,
+    "country": "Chile",
+    "lat": -27.06755636,
+    "lon": -69.91865524,
+    "capacity_mw": 168.7121378858214
+  },
+  {
+    "cluster_id": 55835,
+    "country": "Namibia",
+    "lat": -18.09342177,
+    "lon": 16.281397594520076,
+    "capacity_mw": 7.605262391936189
+  },
+  {
+    "cluster_id": 55846,
+    "country": "Israel",
+    "lat": 29.75447117799565,
+    "lon": 35.00614508050905,
+    "capacity_mw": 67.74854313849221
+  },
+  {
+    "cluster_id": 55848,
+    "country": "Chile",
+    "lat": -35.59247588,
+    "lon": -71.68570645,
+    "capacity_mw": 6.677730645162798
+  },
+  {
+    "cluster_id": 55849,
+    "country": "Chile",
+    "lat": -35.5996012,
+    "lon": -71.57878552,
+    "capacity_mw": 3.336254961128813
+  },
+  {
+    "cluster_id": 55958,
+    "country": "Chile",
+    "lat": -33.64711908,
+    "lon": -71.31531791,
+    "capacity_mw": 4.651825031218267
+  },
+  {
+    "cluster_id": 55959,
+    "country": "Chile",
+    "lat": -33.65972625,
+    "lon": -71.36087836,
+    "capacity_mw": 3.432197854923149
+  },
+  {
+    "cluster_id": 55960,
+    "country": "Chile",
+    "lat": -33.90356385,
+    "lon": -71.51863529,
+    "capacity_mw": 3.7948033057726223
+  },
+  {
+    "cluster_id": 55961,
+    "country": "Chile",
+    "lat": -33.92677085,
+    "lon": -71.47276291,
+    "capacity_mw": 5.795571833708293
+  },
+  {
+    "cluster_id": 55969,
+    "country": "Chile",
+    "lat": -34.34575699,
+    "lon": -71.61623147,
+    "capacity_mw": 4.089895021954956
+  },
+  {
+    "cluster_id": 55986,
+    "country": "Chile",
+    "lat": -33.75152359,
+    "lon": -70.72736167,
+    "capacity_mw": 11.342606363042377
+  },
+  {
+    "cluster_id": 56002,
+    "country": "Chile",
+    "lat": -34.07321901,
+    "lon": -71.63091479,
+    "capacity_mw": 3.1484961075854683
+  },
+  {
+    "cluster_id": 56029,
+    "country": "Chile",
+    "lat": -33.99627412,
+    "lon": -71.39982732,
+    "capacity_mw": 7.791063788026357
+  },
+  {
+    "cluster_id": 56034,
+    "country": "Chile",
+    "lat": -36.52648504,
+    "lon": -72.09156293,
+    "capacity_mw": 9.950217773665663
+  },
+  {
+    "cluster_id": 56051,
+    "country": "Chile",
+    "lat": -37.52005723,
+    "lon": -72.33279962,
+    "capacity_mw": 3.9433834144003184
+  },
+  {
+    "cluster_id": 56071,
+    "country": "Chile",
+    "lat": -36.76818105,
+    "lon": -72.39568874,
+    "capacity_mw": 4.4475701604199465
+  },
+  {
+    "cluster_id": 56072,
+    "country": "Chile",
+    "lat": -36.60548994,
+    "lon": -72.019231,
+    "capacity_mw": 2.971411602689205
+  },
+  {
+    "cluster_id": 56094,
+    "country": "Chile",
+    "lat": -35.74970662,
+    "lon": -71.40376291,
+    "capacity_mw": 13.00131720738931
+  },
+  {
+    "cluster_id": 56099,
+    "country": "Chile",
+    "lat": -36.30406381,
+    "lon": -71.78236934,
+    "capacity_mw": 4.312505478
+  },
+  {
+    "cluster_id": 56104,
+    "country": "Algeria",
+    "lat": 24.48247881685378,
+    "lon": 9.469127534296067,
+    "capacity_mw": 5.278568844354208
+  },
+  {
+    "cluster_id": 56114,
+    "country": "Chile",
+    "lat": -33.77449536,
+    "lon": -71.28725909,
+    "capacity_mw": 2.9112546064392264
+  },
+  {
+    "cluster_id": 56119,
+    "country": "Chile",
+    "lat": -33.3763626,
+    "lon": -71.41920028,
+    "capacity_mw": 7.063668576822713
+  },
+  {
+    "cluster_id": 56120,
+    "country": "Chile",
+    "lat": -33.38276997,
+    "lon": -71.39286066,
+    "capacity_mw": 4.084906881774333
+  },
+  {
+    "cluster_id": 56125,
+    "country": "Chile",
+    "lat": -33.39188058,
+    "lon": -71.44296009,
+    "capacity_mw": 6.226954827260731
+  },
+  {
+    "cluster_id": 56137,
+    "country": "Chile",
+    "lat": -33.50922792,
+    "lon": -70.85091007,
+    "capacity_mw": 3.2974597823521066
+  },
+  {
+    "cluster_id": 56138,
+    "country": "Chile",
+    "lat": -36.54579116,
+    "lon": -71.90849001,
+    "capacity_mw": 3.433527913725596
+  },
+  {
+    "cluster_id": 56139,
+    "country": "Chile",
+    "lat": -36.48938924,
+    "lon": -71.98431504,
+    "capacity_mw": 8.447091704425414
+  },
+  {
+    "cluster_id": 56140,
+    "country": "Chile",
+    "lat": -36.14020215,
+    "lon": -71.84809417,
+    "capacity_mw": 4.167611948876064
+  },
+  {
+    "cluster_id": 56144,
+    "country": "Chile",
+    "lat": -34.87798024,
+    "lon": -71.0300365,
+    "capacity_mw": 1.9144187486468884
+  },
+  {
+    "cluster_id": 56150,
+    "country": "Chile",
+    "lat": -34.98557058,
+    "lon": -71.06183714,
+    "capacity_mw": 7.914300430597955
+  },
+  {
+    "cluster_id": 56177,
+    "country": "Chile",
+    "lat": -35.38520921,
+    "lon": -71.59263003,
+    "capacity_mw": 5.689517473
+  },
+  {
+    "cluster_id": 56178,
+    "country": "Chile",
+    "lat": -35.37423289,
+    "lon": -71.59308733,
+    "capacity_mw": 3.722852427328992
+  },
+  {
+    "cluster_id": 56179,
+    "country": "Chile",
+    "lat": -35.01362133,
+    "lon": -72.03028129,
+    "capacity_mw": 2.9095919464548703
+  },
+  {
+    "cluster_id": 56192,
+    "country": "Chile",
+    "lat": -34.02780738,
+    "lon": -71.07545352,
+    "capacity_mw": 13.064369598001605
+  },
+  {
+    "cluster_id": 56200,
+    "country": "Chile",
+    "lat": -32.84197347,
+    "lon": -70.52448921,
+    "capacity_mw": 0.5438363266652414
+  },
+  {
+    "cluster_id": 56201,
+    "country": "Chile",
+    "lat": -32.85032687,
+    "lon": -70.53106527,
+    "capacity_mw": 6.920050716767827
+  },
+  {
+    "cluster_id": 56204,
+    "country": "Chile",
+    "lat": -32.73742157,
+    "lon": -70.63079819,
+    "capacity_mw": 0.5873764844618807
+  },
+  {
+    "cluster_id": 56209,
+    "country": "Namibia",
+    "lat": -18.10901654,
+    "lon": 16.294875262625883,
+    "capacity_mw": 12.641011103758238
+  },
+  {
+    "cluster_id": 56215,
+    "country": "Chile",
+    "lat": -35.85513056,
+    "lon": -71.62462265,
+    "capacity_mw": 15.436332205806371
+  },
+  {
+    "cluster_id": 56222,
+    "country": "Chile",
+    "lat": -36.21726591,
+    "lon": -72.52842267,
+    "capacity_mw": 3.639623231059917
+  },
+  {
+    "cluster_id": 56236,
+    "country": "Chile",
+    "lat": -33.62119019,
+    "lon": -70.9275528,
+    "capacity_mw": 3.3249801473600717
+  },
+  {
+    "cluster_id": 56240,
+    "country": "Chile",
+    "lat": -33.36207443,
+    "lon": -71.60770583,
+    "capacity_mw": 3.912142485944216
+  },
+  {
+    "cluster_id": 56248,
+    "country": "Chile",
+    "lat": -33.51175206,
+    "lon": -71.20233326,
+    "capacity_mw": 4.308157791960276
+  },
+  {
+    "cluster_id": 56249,
+    "country": "Chile",
+    "lat": -33.42661947,
+    "lon": -71.08228532,
+    "capacity_mw": 3.821903898738968
+  },
+  {
+    "cluster_id": 56250,
+    "country": "Chile",
+    "lat": -33.51579393,
+    "lon": -70.96833547,
+    "capacity_mw": 6.716290104912355
+  },
+  {
+    "cluster_id": 56251,
+    "country": "Chile",
+    "lat": -33.64116715,
+    "lon": -71.16597098,
+    "capacity_mw": 4.509819699
+  },
+  {
+    "cluster_id": 56252,
+    "country": "Chile",
+    "lat": -33.75054294,
+    "lon": -71.18737923,
+    "capacity_mw": 8.258403569486104
+  },
+  {
+    "cluster_id": 56253,
+    "country": "Chile",
+    "lat": -34.25534947,
+    "lon": -71.37681066,
+    "capacity_mw": 2.7054483990282248
+  },
+  {
+    "cluster_id": 56255,
+    "country": "Chile",
+    "lat": -37.09988985,
+    "lon": -72.39259978,
+    "capacity_mw": 10.558189489249246
+  },
+  {
+    "cluster_id": 56289,
+    "country": "Chile",
+    "lat": -30.01772075,
+    "lon": -70.61350058,
+    "capacity_mw": 4.182522406423188
+  },
+  {
+    "cluster_id": 56290,
+    "country": "Chile",
+    "lat": -36.77303787,
+    "lon": -72.22427097,
+    "capacity_mw": 5.191474965791341
+  },
+  {
+    "cluster_id": 56351,
+    "country": "United Arab Emirates",
+    "lat": 24.21086140250051,
+    "lon": 52.007190162959546,
+    "capacity_mw": 0.8155217839440467
+  },
+  {
+    "cluster_id": 56359,
+    "country": "Chile",
+    "lat": -22.16216041,
+    "lon": -69.49065535,
+    "capacity_mw": 181.7099293887213
+  },
+  {
+    "cluster_id": 56425,
+    "country": "Tunisia",
+    "lat": 36.08263100571335,
+    "lon": 10.351014651600446,
+    "capacity_mw": 1.3598634790357478
+  },
+  {
+    "cluster_id": 56444,
+    "country": "Namibia",
+    "lat": -24.56077224,
+    "lon": 17.962060839557157,
+    "capacity_mw": 0.6517564764632313
+  },
+  {
+    "cluster_id": 56456,
+    "country": "Tunisia",
+    "lat": 33.05037176223687,
+    "lon": 10.463803059270166,
+    "capacity_mw": 14.48051219937534
+  },
+  {
+    "cluster_id": 56496,
+    "country": "South Africa",
+    "lat": -29.33248563,
+    "lon": 22.25935989388604,
+    "capacity_mw": 0.861041702
+  },
+  {
+    "cluster_id": 56510,
+    "country": "United Arab Emirates",
+    "lat": 24.13639210621456,
+    "lon": 54.51779931459767,
+    "capacity_mw": 743.2393670051717
+  },
+  {
+    "cluster_id": 56648,
+    "country": "South Africa",
+    "lat": -27.54713073,
+    "lon": 28.500395975599425,
+    "capacity_mw": 0.6886885615442354
+  },
+  {
+    "cluster_id": 56656,
+    "country": "South Africa",
+    "lat": -28.5676878,
+    "lon": 24.701067686760844,
+    "capacity_mw": 86.66736067232313
+  },
+  {
+    "cluster_id": 56721,
+    "country": "South Africa",
+    "lat": -30.50676987,
+    "lon": 19.609508422059896,
+    "capacity_mw": 83.29009779279544
+  },
+  {
+    "cluster_id": 56728,
+    "country": "South Africa",
+    "lat": -26.15701552,
+    "lon": 28.193336947848245,
+    "capacity_mw": 1.6823314383706376
+  },
+  {
+    "cluster_id": 56797,
+    "country": "South Africa",
+    "lat": -33.83690095,
+    "lon": 25.53947763312526,
+    "capacity_mw": 1.303814342035631
+  },
+  {
+    "cluster_id": 56870,
+    "country": "Chile",
+    "lat": -22.97618881,
+    "lon": -68.16149998,
+    "capacity_mw": 1.688453701744512
+  },
+  {
+    "cluster_id": 56951,
+    "country": "South Africa",
+    "lat": -29.80513937,
+    "lon": 24.415089578884785,
+    "capacity_mw": 2.527597085622733
+  },
+  {
+    "cluster_id": 56977,
+    "country": "Jordan",
+    "lat": 31.81302527786057,
+    "lon": 36.19371049091723,
+    "capacity_mw": 4.260931593092906
+  },
+  {
+    "cluster_id": 56984,
+    "country": "Oman",
+    "lat": 24.44623030339353,
+    "lon": 56.53023455987457,
+    "capacity_mw": 26.74322077542784
+  },
+  {
+    "cluster_id": 57011,
+    "country": "Oman",
+    "lat": 23.368830030254305,
+    "lon": 56.23398543535842,
+    "capacity_mw": 435.0057273
+  },
+  {
+    "cluster_id": 57053,
+    "country": "Chile",
+    "lat": -34.28114252,
+    "lon": -70.7443738,
+    "capacity_mw": 2.5708013106631715
+  },
+  {
+    "cluster_id": 57072,
+    "country": "South Africa",
+    "lat": -26.46670802,
+    "lon": 29.09100943129099,
+    "capacity_mw": 12.382196267668435
+  },
+  {
+    "cluster_id": 57094,
+    "country": "Chile",
+    "lat": -32.95357382,
+    "lon": -70.70980657,
+    "capacity_mw": 9.015977937
+  },
+  {
+    "cluster_id": 57159,
+    "country": "South Africa",
+    "lat": -33.99449279,
+    "lon": 25.60279145252191,
+    "capacity_mw": 1.111627526105612
+  },
+  {
+    "cluster_id": 57171,
+    "country": "Chile",
+    "lat": -34.01956239,
+    "lon": -70.62883032,
+    "capacity_mw": 4.370538009579255
+  },
+  {
+    "cluster_id": 57189,
+    "country": "Chile",
+    "lat": -34.04989336,
+    "lon": -70.74203816,
+    "capacity_mw": 8.354369782120614
+  },
+  {
+    "cluster_id": 57211,
+    "country": "South Africa",
+    "lat": -24.54804992,
+    "lon": 27.19689122453344,
+    "capacity_mw": 1.85277971
+  },
+  {
+    "cluster_id": 57219,
+    "country": "South Africa",
+    "lat": -24.58335823,
+    "lon": 27.26146554944098,
+    "capacity_mw": 0.6019751579708084
+  },
+  {
+    "cluster_id": 57220,
+    "country": "South Africa",
+    "lat": -23.08213431,
+    "lon": 27.915604539124555,
+    "capacity_mw": 0.7568325588793644
+  },
+  {
+    "cluster_id": 57265,
+    "country": "South Africa",
+    "lat": -28.41729815,
+    "lon": 21.255570082127328,
+    "capacity_mw": 0.724138085
+  },
+  {
+    "cluster_id": 57266,
+    "country": "South Africa",
+    "lat": -26.43028392,
+    "lon": 28.063526669050127,
+    "capacity_mw": 8.177303608111929
+  },
+  {
+    "cluster_id": 57270,
+    "country": "South Africa",
+    "lat": -26.41119386,
+    "lon": 27.654295786952712,
+    "capacity_mw": 61.93390034815481
+  },
+  {
+    "cluster_id": 57315,
+    "country": "Chile",
+    "lat": -34.80723511,
+    "lon": -71.14017494,
+    "capacity_mw": 117.6532934096227
+  },
+  {
+    "cluster_id": 57317,
+    "country": "South Africa",
+    "lat": -26.1898764,
+    "lon": 28.26729425303511,
+    "capacity_mw": 0.8681042062460326
+  },
+  {
+    "cluster_id": 57365,
+    "country": "Chile",
+    "lat": -35.40429257,
+    "lon": -71.74310965,
+    "capacity_mw": 2.960575566603913
+  },
+  {
+    "cluster_id": 57366,
+    "country": "Chile",
+    "lat": -35.42486975,
+    "lon": -71.71243203,
+    "capacity_mw": 4.799340008520886
+  },
+  {
+    "cluster_id": 57589,
+    "country": "Chile",
+    "lat": -34.493288,
+    "lon": -71.45019233,
+    "capacity_mw": 5.923855696892074
+  },
+  {
+    "cluster_id": 57590,
+    "country": "Chile",
+    "lat": -34.51817649,
+    "lon": -71.43881676,
+    "capacity_mw": 2.497711001
+  },
+  {
+    "cluster_id": 57788,
+    "country": "South Africa",
+    "lat": -33.97822288,
+    "lon": 22.47426274791034,
+    "capacity_mw": 1.3683824469743426
+  },
+  {
+    "cluster_id": 57987,
+    "country": "South Africa",
+    "lat": -28.99181246,
+    "lon": 24.476842978083567,
+    "capacity_mw": 1.1371787310966923
+  },
+  {
+    "cluster_id": 57990,
+    "country": "South Africa",
+    "lat": -29.08336661,
+    "lon": 24.560968659940475,
+    "capacity_mw": 0.6282114800337739
+  },
+  {
+    "cluster_id": 58007,
+    "country": "South Africa",
+    "lat": -29.54903592,
+    "lon": 22.917806086695474,
+    "capacity_mw": 1.4317628780148808
+  },
+  {
+    "cluster_id": 58018,
+    "country": "South Africa",
+    "lat": -24.36353653,
+    "lon": 30.913329686086865,
+    "capacity_mw": 0.915650071
+  },
+  {
+    "cluster_id": 58019,
+    "country": "South Africa",
+    "lat": -25.32244513,
+    "lon": 31.057767288398484,
+    "capacity_mw": 0.7244426396801426
+  },
+  {
+    "cluster_id": 58023,
+    "country": "South Africa",
+    "lat": -33.60830401,
+    "lon": 22.231219699018304,
+    "capacity_mw": 1.0842203401283512
+  },
+  {
+    "cluster_id": 58024,
+    "country": "South Africa",
+    "lat": -26.80599008,
+    "lon": 27.86635865810036,
+    "capacity_mw": 14.427627818909489
+  },
+  {
+    "cluster_id": 58040,
+    "country": "South Africa",
+    "lat": -29.55095282,
+    "lon": 24.002206366379127,
+    "capacity_mw": 2.638960922011881
+  },
+  {
+    "cluster_id": 58057,
+    "country": "South Africa",
+    "lat": -28.12705945,
+    "lon": 25.063657196290126,
+    "capacity_mw": 0.6880711885656634
+  },
+  {
+    "cluster_id": 58058,
+    "country": "South Africa",
+    "lat": -27.66376922,
+    "lon": 25.60471563316723,
+    "capacity_mw": 1.2344172046245931
+  },
+  {
+    "cluster_id": 58059,
+    "country": "South Africa",
+    "lat": -22.50784668,
+    "lon": 30.951850126929507,
+    "capacity_mw": 1.1920717896182496
+  },
+  {
+    "cluster_id": 58079,
+    "country": "Saudi Arabia",
+    "lat": 22.330032975209956,
+    "lon": 46.67980008,
+    "capacity_mw": 21.145995537621243
+  },
+  {
+    "cluster_id": 58110,
+    "country": "Namibia",
+    "lat": -28.41532463,
+    "lon": 17.404621591081867,
+    "capacity_mw": 0.6569663292165342
+  },
+  {
+    "cluster_id": 58118,
+    "country": "South Africa",
+    "lat": -28.66732824,
+    "lon": 20.382836006066327,
+    "capacity_mw": 1.419597741
+  },
+  {
+    "cluster_id": 58123,
+    "country": "South Africa",
+    "lat": -25.12887079,
+    "lon": 31.914123495121608,
+    "capacity_mw": 0.7132666436223766
+  },
+  {
+    "cluster_id": 58124,
+    "country": "South Africa",
+    "lat": -24.99779362,
+    "lon": 31.589583635556647,
+    "capacity_mw": 1.1146721427841866
+  },
+  {
+    "cluster_id": 58130,
+    "country": "South Africa",
+    "lat": -22.85980268,
+    "lon": 28.704246155838568,
+    "capacity_mw": 1.0479920125354918
+  },
+  {
+    "cluster_id": 58131,
+    "country": "South Africa",
+    "lat": -22.74656599,
+    "lon": 28.169126603749056,
+    "capacity_mw": 1.540454829996877
+  },
+  {
+    "cluster_id": 58153,
+    "country": "South Africa",
+    "lat": -25.35070659,
+    "lon": 28.277592478902264,
+    "capacity_mw": 0.7971385803717079
+  },
+  {
+    "cluster_id": 58209,
+    "country": "South Africa",
+    "lat": -32.04122429,
+    "lon": 25.51729030202378,
+    "capacity_mw": 0.8346851238363837
+  },
+  {
+    "cluster_id": 58222,
+    "country": "South Africa",
+    "lat": -26.07094814,
+    "lon": 28.18374630139325,
+    "capacity_mw": 1.6864071968043404
+  },
+  {
+    "cluster_id": 58291,
+    "country": "Chile",
+    "lat": -34.68352973,
+    "lon": -70.89871996,
+    "capacity_mw": 3.888632151987656
+  },
+  {
+    "cluster_id": 58303,
+    "country": "Chile",
+    "lat": -34.78493998,
+    "lon": -70.99195523,
+    "capacity_mw": 3.1411540418887167
+  },
+  {
+    "cluster_id": 58413,
+    "country": "Chile",
+    "lat": -34.73129795,
+    "lon": -71.03220927,
+    "capacity_mw": 8.565349154953923
+  },
+  {
+    "cluster_id": 58437,
+    "country": "South Africa",
+    "lat": -28.48164046,
+    "lon": 28.822323456749167,
+    "capacity_mw": 0.7149014069756835
+  },
+  {
+    "cluster_id": 58438,
+    "country": "South Africa",
+    "lat": -29.18628754,
+    "lon": 26.21244315,
+    "capacity_mw": 0.7397462280130361
+  },
+  {
+    "cluster_id": 58564,
+    "country": "South Africa",
+    "lat": -25.986973,
+    "lon": 28.12606345433124,
+    "capacity_mw": 1.2028512373956348
+  },
+  {
+    "cluster_id": 58569,
+    "country": "South Africa",
+    "lat": -26.28454105,
+    "lon": 28.460380793329936,
+    "capacity_mw": 1.2607402703338324
+  },
+  {
+    "cluster_id": 58570,
+    "country": "Mauritania",
+    "lat": 20.16964716489989,
+    "lon": -15.99018066,
+    "capacity_mw": 2.7140597203697485
+  },
+  {
+    "cluster_id": 58575,
+    "country": "South Africa",
+    "lat": -34.00671668,
+    "lon": 25.671642441595157,
+    "capacity_mw": 1.2975240310313767
+  },
+  {
+    "cluster_id": 58578,
+    "country": "Chile",
+    "lat": -23.1417019,
+    "lon": -70.42478752,
+    "capacity_mw": 9.312086940800226
+  },
+  {
+    "cluster_id": 58628,
+    "country": "Chile",
+    "lat": -33.82301381,
+    "lon": -70.60525737,
+    "capacity_mw": 3.109446260121008
+  },
+  {
+    "cluster_id": 58644,
+    "country": "Chile",
+    "lat": -27.44545935,
+    "lon": -70.3600931,
+    "capacity_mw": 8.030004603207738
+  },
+  {
+    "cluster_id": 58663,
+    "country": "South Africa",
+    "lat": -29.10852165,
+    "lon": 23.74556333496232,
+    "capacity_mw": 0.943064481
+  },
+  {
+    "cluster_id": 58681,
+    "country": "South Africa",
+    "lat": -23.75117543,
+    "lon": 29.41887477377966,
+    "capacity_mw": 1.4429953388960852
+  },
+  {
+    "cluster_id": 58696,
+    "country": "South Africa",
+    "lat": -26.23224067,
+    "lon": 28.11377366666667,
+    "capacity_mw": 0.618815299
+  },
+  {
+    "cluster_id": 58738,
+    "country": "South Africa",
+    "lat": -25.74194337,
+    "lon": 28.27907541955028,
+    "capacity_mw": 1.347456100764843
+  },
+  {
+    "cluster_id": 58791,
+    "country": "Chile",
+    "lat": -22.26133145,
+    "lon": -69.5361454,
+    "capacity_mw": 169.19699057701936
+  },
+  {
+    "cluster_id": 58834,
+    "country": "South Africa",
+    "lat": -27.28230276,
+    "lon": 28.481610188831358,
+    "capacity_mw": 3.6274074804530345
+  },
+  {
+    "cluster_id": 58907,
+    "country": "Chile",
+    "lat": -30.51156547,
+    "lon": -71.13190981,
+    "capacity_mw": 12.94375009472929
+  },
+  {
+    "cluster_id": 58912,
+    "country": "Jordan",
+    "lat": 31.659638279425703,
+    "lon": 35.91363257664518,
+    "capacity_mw": 49.08230493335673
+  },
+  {
+    "cluster_id": 58915,
+    "country": "South Africa",
+    "lat": -25.89381806,
+    "lon": 29.652562238194456,
+    "capacity_mw": 1.404413365447573
+  },
+  {
+    "cluster_id": 58916,
+    "country": "South Africa",
+    "lat": -25.83353187,
+    "lon": 29.79611095231483,
+    "capacity_mw": 0.6866495852274438
+  },
+  {
+    "cluster_id": 58918,
+    "country": "South Africa",
+    "lat": -33.22709021,
+    "lon": 19.236421463894544,
+    "capacity_mw": 1.9944921186449704
+  },
+  {
+    "cluster_id": 58919,
+    "country": "Chile",
+    "lat": -30.63670845,
+    "lon": -71.14361879,
+    "capacity_mw": 23.596434421832598
+  },
+  {
+    "cluster_id": 58920,
+    "country": "Chile",
+    "lat": -30.62229029,
+    "lon": -71.14747466,
+    "capacity_mw": 12.054818691441945
+  },
+  {
+    "cluster_id": 58921,
+    "country": "South Africa",
+    "lat": -33.3033021,
+    "lon": 19.363312868189052,
+    "capacity_mw": 0.735775793
+  },
+  {
+    "cluster_id": 58922,
+    "country": "South Africa",
+    "lat": -33.10652194,
+    "lon": 19.354969501992727,
+    "capacity_mw": 1.4518957381092563
+  },
+  {
+    "cluster_id": 58945,
+    "country": "Chile",
+    "lat": -34.42084597,
+    "lon": -71.09190835,
+    "capacity_mw": 8.657064248686305
+  },
+  {
+    "cluster_id": 59015,
+    "country": "Chile",
+    "lat": -36.00750127,
+    "lon": -71.80149461,
+    "capacity_mw": 3.814172557744207
+  },
+  {
+    "cluster_id": 59100,
+    "country": "Chile",
+    "lat": -34.84610674,
+    "lon": -71.12411103,
+    "capacity_mw": 7.189752977174124
+  },
+  {
+    "cluster_id": 59110,
+    "country": "Namibia",
+    "lat": -22.15612167,
+    "lon": 14.806428695136036,
+    "capacity_mw": 9.054101205196137
+  },
+  {
+    "cluster_id": 59495,
+    "country": "Israel",
+    "lat": 31.440307994052965,
+    "lon": 34.75283734166765,
+    "capacity_mw": 7.284180266374341
+  },
+  {
+    "cluster_id": 60299,
+    "country": "Chile",
+    "lat": -35.84714277,
+    "lon": -71.53857405,
+    "capacity_mw": 8.969025027756052
+  },
+  {
+    "cluster_id": 60333,
+    "country": "Chile",
+    "lat": -35.71919137,
+    "lon": -71.41190398,
+    "capacity_mw": 5.7458109820222205
+  },
+  {
+    "cluster_id": 60344,
+    "country": "Chile",
+    "lat": -37.43008207,
+    "lon": -72.4114731,
+    "capacity_mw": 9.136958067261345
+  },
+  {
+    "cluster_id": 60627,
+    "country": "Jordan",
+    "lat": 29.934131020448024,
+    "lon": 35.06949757101523,
+    "capacity_mw": 7.793389136333965
+  },
+  {
+    "cluster_id": 60701,
+    "country": "Jordan",
+    "lat": 29.981568831776816,
+    "lon": 35.08935677963249,
+    "capacity_mw": 3.718094039590798
+  },
+  {
+    "cluster_id": 60765,
+    "country": "Chile",
+    "lat": -33.36510789,
+    "lon": -70.79033253,
+    "capacity_mw": 8.794031539552568
+  },
+  {
+    "cluster_id": 60807,
+    "country": "Chile",
+    "lat": -36.45229455,
+    "lon": -71.93939555,
+    "capacity_mw": 7.830034196898252
+  },
+  {
+    "cluster_id": 60892,
+    "country": "Chile",
+    "lat": -20.16838712,
+    "lon": -70.05364636,
+    "capacity_mw": 14.603711092918322
+  },
+  {
+    "cluster_id": 60988,
+    "country": "South Africa",
+    "lat": -26.50806838,
+    "lon": 28.06110916445793,
+    "capacity_mw": 1.3409084810229277
+  },
+  {
+    "cluster_id": 61044,
+    "country": "Yemen",
+    "lat": 14.200364737034567,
+    "lon": 43.44476807447445,
+    "capacity_mw": 0.6454184907994559
+  },
+  {
+    "cluster_id": 61053,
+    "country": "Yemen",
+    "lat": 14.207126104249715,
+    "lon": 43.430762149382254,
+    "capacity_mw": 0.8467467743781222
+  },
+  {
+    "cluster_id": 61069,
+    "country": "Yemen",
+    "lat": 14.153309387907392,
+    "lon": 43.39863009445599,
+    "capacity_mw": 3.814437382367721
+  },
+  {
+    "cluster_id": 61071,
+    "country": "Yemen",
+    "lat": 14.150114932200246,
+    "lon": 43.41435328271034,
+    "capacity_mw": 0.8640141999502787
+  },
+  {
+    "cluster_id": 61084,
+    "country": "Yemen",
+    "lat": 14.130041498954258,
+    "lon": 43.49152635937572,
+    "capacity_mw": 1.4905289483151027
+  },
+  {
+    "cluster_id": 61087,
+    "country": "Yemen",
+    "lat": 14.153195538219403,
+    "lon": 43.47183912575202,
+    "capacity_mw": 0.7504427632792916
+  },
+  {
+    "cluster_id": 61090,
+    "country": "Yemen",
+    "lat": 14.16069673893595,
+    "lon": 43.44681463471909,
+    "capacity_mw": 0.8239597407822044
+  },
+  {
+    "cluster_id": 61287,
+    "country": "Chile",
+    "lat": -30.58955952,
+    "lon": -71.26292246,
+    "capacity_mw": 12.779165259922031
+  },
+  {
+    "cluster_id": 61288,
+    "country": "Chile",
+    "lat": -30.54308891,
+    "lon": -71.21756631,
+    "capacity_mw": 14.868375167896126
+  },
+  {
+    "cluster_id": 61299,
+    "country": "Israel",
+    "lat": 32.54861489590928,
+    "lon": 35.441646343013424,
+    "capacity_mw": 5.594330446974391
+  },
+  {
+    "cluster_id": 61575,
+    "country": "South Africa",
+    "lat": -25.57149839,
+    "lon": 27.87450760579455,
+    "capacity_mw": 3.435344789443997
+  },
+  {
+    "cluster_id": 61583,
+    "country": "Israel",
+    "lat": 32.46941671857205,
+    "lon": 35.52158482804041,
+    "capacity_mw": 7.224830713355158
+  },
+  {
+    "cluster_id": 61584,
+    "country": "Israel",
+    "lat": 31.482390181079637,
+    "lon": 34.610671037696214,
+    "capacity_mw": 30.935950790357744
+  },
+  {
+    "cluster_id": 61653,
+    "country": "Chile",
+    "lat": -34.49379354,
+    "lon": -70.82265928,
+    "capacity_mw": 3.8221427317502368
+  },
+  {
+    "cluster_id": 61701,
+    "country": "Chile",
+    "lat": -34.95950421,
+    "lon": -71.79498503,
+    "capacity_mw": 3.421193243380406
+  },
+  {
+    "cluster_id": 62110,
+    "country": "Chile",
+    "lat": -33.33903782,
+    "lon": -71.14104979,
+    "capacity_mw": 3.0014577161619806
+  },
+  {
+    "cluster_id": 62114,
+    "country": "Israel",
+    "lat": 32.50921010892207,
+    "lon": 35.50132869915092,
+    "capacity_mw": 0.779184915
+  },
+  {
+    "cluster_id": 62179,
+    "country": "South Africa",
+    "lat": -26.12572872,
+    "lon": 28.681071005147416,
+    "capacity_mw": 2.650330902238068
+  },
+  {
+    "cluster_id": 62322,
+    "country": "Jordan",
+    "lat": 30.68464688328628,
+    "lon": 35.628426020989025,
+    "capacity_mw": 16.312601405694917
+  },
+  {
+    "cluster_id": 62366,
+    "country": "South Africa",
+    "lat": -27.92195593,
+    "lon": 26.68336286378807,
+    "capacity_mw": 7.877395942901052
+  },
+  {
+    "cluster_id": 62367,
+    "country": "South Africa",
+    "lat": -27.9263837,
+    "lon": 26.707955663843588,
+    "capacity_mw": 10.78696936847863
+  },
+  {
+    "cluster_id": 62368,
+    "country": "South Africa",
+    "lat": -27.86852699,
+    "lon": 26.703876676209678,
+    "capacity_mw": 10.28080045
+  },
+  {
+    "cluster_id": 62369,
+    "country": "South Africa",
+    "lat": -24.7430035,
+    "lon": 30.183577317107744,
+    "capacity_mw": 50.38882992297776
+  },
+  {
+    "cluster_id": 62370,
+    "country": "South Africa",
+    "lat": -24.73562231,
+    "lon": 30.21166351749838,
+    "capacity_mw": 12.613213074951553
+  },
+  {
+    "cluster_id": 62371,
+    "country": "South Africa",
+    "lat": -24.72722041,
+    "lon": 30.20901748688584,
+    "capacity_mw": 15.787186545608716
+  },
+  {
+    "cluster_id": 62387,
+    "country": "South Africa",
+    "lat": -23.86387296,
+    "lon": 30.293407846089792,
+    "capacity_mw": 2.233464205112558
+  },
+  {
+    "cluster_id": 62417,
+    "country": "Namibia",
+    "lat": -27.96604212,
+    "lon": 16.788770927075465,
+    "capacity_mw": 6.891094213505427
+  },
+  {
+    "cluster_id": 62443,
+    "country": "Botswana",
+    "lat": -18.4013114,
+    "lon": 21.83892347,
+    "capacity_mw": 2.5617943003802903
+  },
+  {
+    "cluster_id": 62459,
+    "country": "Chile",
+    "lat": -36.82325299,
+    "lon": -72.20035213,
+    "capacity_mw": 2.8794214261677875
+  },
+  {
+    "cluster_id": 62460,
+    "country": "Chile",
+    "lat": -36.71063109,
+    "lon": -72.12762076,
+    "capacity_mw": 7.447276912194371
+  },
+  {
+    "cluster_id": 62567,
+    "country": "Chile",
+    "lat": -32.68209955,
+    "lon": -70.62034597,
+    "capacity_mw": 8.329817667168427
+  },
+  {
+    "cluster_id": 62570,
+    "country": "Chile",
+    "lat": -36.88900623,
+    "lon": -72.11741301,
+    "capacity_mw": 6.870816444059368
+  },
+  {
+    "cluster_id": 62604,
+    "country": "Morocco",
+    "lat": 35.03382548368651,
+    "lon": -2.974390149,
+    "capacity_mw": 2.553433779918133
+  },
+  {
+    "cluster_id": 62756,
+    "country": "South Africa",
+    "lat": -33.70038912,
+    "lon": 19.464478223013405,
+    "capacity_mw": 0.8592294170646634
+  },
+  {
+    "cluster_id": 62758,
+    "country": "Jordan",
+    "lat": 31.967434514604115,
+    "lon": 35.935954051066666,
+    "capacity_mw": 3.6856761549102655
+  },
+  {
+    "cluster_id": 62759,
+    "country": "Jordan",
+    "lat": 31.289378901332757,
+    "lon": 35.73448624,
+    "capacity_mw": 5.569707937011144
+  },
+  {
+    "cluster_id": 62760,
+    "country": "Jordan",
+    "lat": 32.25289298,
+    "lon": 36.31331304906255,
+    "capacity_mw": 5.963992721936155
+  },
+  {
+    "cluster_id": 62761,
+    "country": "Jordan",
+    "lat": 32.25932099057409,
+    "lon": 36.29942924390793,
+    "capacity_mw": 7.651202924933365
+  },
+  {
+    "cluster_id": 62762,
+    "country": "Jordan",
+    "lat": 32.45516655527112,
+    "lon": 36.054306628187774,
+    "capacity_mw": 5.284069352
+  },
+  {
+    "cluster_id": 62763,
+    "country": "Jordan",
+    "lat": 32.56183751947653,
+    "lon": 35.653664025588874,
+    "capacity_mw": 5.303829577965863
+  },
+  {
+    "cluster_id": 62768,
+    "country": "South Africa",
+    "lat": -26.05594917,
+    "lon": 26.100632519437973,
+    "capacity_mw": 74.14272448295574
+  },
+  {
+    "cluster_id": 62772,
+    "country": "Chile",
+    "lat": -34.37476409,
+    "lon": -71.72004674,
+    "capacity_mw": 10.776237471585334
+  },
+  {
+    "cluster_id": 62814,
+    "country": "South Africa",
+    "lat": -26.14822949,
+    "lon": 28.60770434,
+    "capacity_mw": 0.757736475
+  },
+  {
+    "cluster_id": 62816,
+    "country": "South Africa",
+    "lat": -28.94174993,
+    "lon": 18.99038825853072,
+    "capacity_mw": 1.3004119004545112
+  },
+  {
+    "cluster_id": 62937,
+    "country": "Chile",
+    "lat": -32.84329819,
+    "lon": -70.97313946,
+    "capacity_mw": 3.4745355241375813
+  },
+  {
+    "cluster_id": 62938,
+    "country": "Chile",
+    "lat": -32.83771808,
+    "lon": -70.99571263,
+    "capacity_mw": 6.180420249371853
+  },
+  {
+    "cluster_id": 62945,
+    "country": "Namibia",
+    "lat": -28.40098954,
+    "lon": 17.410616276139063,
+    "capacity_mw": 0.988152959
+  },
+  {
+    "cluster_id": 62946,
+    "country": "Namibia",
+    "lat": -21.49037264,
+    "lon": 16.019789686384737,
+    "capacity_mw": 18.616311830709627
+  },
+  {
+    "cluster_id": 63060,
+    "country": "United Arab Emirates",
+    "lat": 24.33600982965364,
+    "lon": 52.56243446990501,
+    "capacity_mw": 19.103526024328225
+  },
+  {
+    "cluster_id": 63075,
+    "country": "Chile",
+    "lat": -36.65789057,
+    "lon": -72.01066705,
+    "capacity_mw": 4.886116335459373
+  },
+  {
+    "cluster_id": 63080,
+    "country": "Chile",
+    "lat": -36.60408312,
+    "lon": -72.25134045,
+    "capacity_mw": 2.620677560043129
+  },
+  {
+    "cluster_id": 63095,
+    "country": "Mauritania",
+    "lat": 16.598671317265676,
+    "lon": -7.287341139,
+    "capacity_mw": 3.046219889015938
+  },
+  {
+    "cluster_id": 63101,
+    "country": "South Africa",
+    "lat": -23.12897919,
+    "lon": 29.50355634164071,
+    "capacity_mw": 1.2244982862881313
+  },
+  {
+    "cluster_id": 63251,
+    "country": "Chile",
+    "lat": -23.17420603,
+    "lon": -70.41189891,
+    "capacity_mw": 13.557903887050264
+  },
+  {
+    "cluster_id": 63269,
+    "country": "Israel",
+    "lat": 31.290163634287776,
+    "lon": 34.353586091359986,
+    "capacity_mw": 1.8512354391661705
+  },
+  {
+    "cluster_id": 63270,
+    "country": "Israel",
+    "lat": 31.26937804373688,
+    "lon": 34.33097484517898,
+    "capacity_mw": 4.192387104148103
+  },
+  {
+    "cluster_id": 63274,
+    "country": "Chile",
+    "lat": -37.40194898,
+    "lon": -72.33561792,
+    "capacity_mw": 3.088964773046037
+  },
+  {
+    "cluster_id": 63275,
+    "country": "Chile",
+    "lat": -37.40737484,
+    "lon": -72.32724551,
+    "capacity_mw": 6.2233022717153865
+  },
+  {
+    "cluster_id": 63299,
+    "country": "Chile",
+    "lat": -27.300645,
+    "lon": -70.38296855,
+    "capacity_mw": 13.569124755493483
+  },
+  {
+    "cluster_id": 63300,
+    "country": "Chile",
+    "lat": -26.65357685,
+    "lon": -69.96061944,
+    "capacity_mw": 158.72136707862663
+  },
+  {
+    "cluster_id": 63301,
+    "country": "Chile",
+    "lat": -26.69882067,
+    "lon": -69.93915829,
+    "capacity_mw": 126.56844123582871
+  },
+  {
+    "cluster_id": 63311,
+    "country": "Chile",
+    "lat": -34.10368939,
+    "lon": -70.71877313,
+    "capacity_mw": 7.732690634602948
+  },
+  {
+    "cluster_id": 63312,
+    "country": "Chile",
+    "lat": -18.49845671,
+    "lon": -70.09829987,
+    "capacity_mw": 57.029003845466846
+  },
+  {
+    "cluster_id": 63313,
+    "country": "Chile",
+    "lat": -18.351071,
+    "lon": -70.25342273,
+    "capacity_mw": 11.49928914
+  },
+  {
+    "cluster_id": 63329,
+    "country": "Chile",
+    "lat": -28.43596401,
+    "lon": -70.77487639,
+    "capacity_mw": 103.84950084562551
+  },
+  {
+    "cluster_id": 63330,
+    "country": "Chile",
+    "lat": -28.58369453,
+    "lon": -70.71239308,
+    "capacity_mw": 10.57973177285424
+  },
+  {
+    "cluster_id": 63331,
+    "country": "Chile",
+    "lat": -28.60396094,
+    "lon": -70.79117631,
+    "capacity_mw": 11.325466020855604
+  },
+  {
+    "cluster_id": 63332,
+    "country": "Chile",
+    "lat": -29.12398796,
+    "lon": -70.91781753,
+    "capacity_mw": 8.741451931305681
+  },
+  {
+    "cluster_id": 63333,
+    "country": "Chile",
+    "lat": -33.69602808,
+    "lon": -70.88672742,
+    "capacity_mw": 8.266759863312933
+  },
+  {
+    "cluster_id": 63349,
+    "country": "Chile",
+    "lat": -29.83894745,
+    "lon": -71.23406674,
+    "capacity_mw": 18.049793636281848
+  },
+  {
+    "cluster_id": 63350,
+    "country": "Chile",
+    "lat": -29.85638623,
+    "lon": -71.2263839,
+    "capacity_mw": 9.183083334158257
+  },
+  {
+    "cluster_id": 63351,
+    "country": "Chile",
+    "lat": -29.98204601,
+    "lon": -70.69529012,
+    "capacity_mw": 12.586902035504444
+  },
+  {
+    "cluster_id": 63408,
+    "country": "Chile",
+    "lat": -30.47323068,
+    "lon": -71.17896505,
+    "capacity_mw": 57.243016883130416
+  },
+  {
+    "cluster_id": 63429,
+    "country": "Chile",
+    "lat": -33.03476422,
+    "lon": -71.27190922,
+    "capacity_mw": 7.806807336350029
+  },
+  {
+    "cluster_id": 63544,
+    "country": "Sudan",
+    "lat": 17.612550982438727,
+    "lon": 34.00099223490786,
+    "capacity_mw": 24.382526207419883
+  },
+  {
+    "cluster_id": 63551,
+    "country": "Egypt",
+    "lat": 29.78461317954859,
+    "lon": 34.005867847318605,
+    "capacity_mw": 0.8422014736473599
+  },
+  {
+    "cluster_id": 63603,
+    "country": "Jordan",
+    "lat": 31.52430823265189,
+    "lon": 36.04612401013545,
+    "capacity_mw": 5.126307775167335
+  },
+  {
+    "cluster_id": 63619,
+    "country": "Jordan",
+    "lat": 32.03451527112565,
+    "lon": 35.95000551,
+    "capacity_mw": 5.481231166598882
+  },
+  {
+    "cluster_id": 63620,
+    "country": "Jordan",
+    "lat": 32.15183723763637,
+    "lon": 35.79727884,
+    "capacity_mw": 3.3393805969158192
+  },
+  {
+    "cluster_id": 63622,
+    "country": "Jordan",
+    "lat": 32.42467764173743,
+    "lon": 35.96625356474597,
+    "capacity_mw": 2.0089780085337594
+  },
+  {
+    "cluster_id": 63629,
+    "country": "Namibia",
+    "lat": -22.5905822,
+    "lon": 15.012829134465084,
+    "capacity_mw": 8.453553689873297
+  },
+  {
+    "cluster_id": 63655,
+    "country": "Chile",
+    "lat": -27.48142464,
+    "lon": -70.28735166,
+    "capacity_mw": 1.8595733559664156
+  },
+  {
+    "cluster_id": 63664,
+    "country": "Chile",
+    "lat": -27.5297748,
+    "lon": -70.26600751,
+    "capacity_mw": 7.9563465362234975
+  },
+  {
+    "cluster_id": 63740,
+    "country": "Chile",
+    "lat": -27.28423796,
+    "lon": -70.40403233,
+    "capacity_mw": 12.210341821005276
+  },
+  {
+    "cluster_id": 63758,
+    "country": "Chile",
+    "lat": -27.59893421,
+    "lon": -70.25216141,
+    "capacity_mw": 6.397814482591016
+  },
+  {
+    "cluster_id": 63841,
+    "country": "Chile",
+    "lat": -28.55916177,
+    "lon": -70.88813253,
+    "capacity_mw": 9.839228486
+  },
+  {
+    "cluster_id": 63842,
+    "country": "Chile",
+    "lat": -34.20628081,
+    "lon": -70.90264247,
+    "capacity_mw": 8.824785090756862
+  },
+  {
+    "cluster_id": 63843,
+    "country": "Chile",
+    "lat": -34.209981,
+    "lon": -70.87340928,
+    "capacity_mw": 2.802120353719452
+  },
+  {
+    "cluster_id": 63844,
+    "country": "Chile",
+    "lat": -33.64711479,
+    "lon": -70.65600239,
+    "capacity_mw": 1.097780987120298
+  },
+  {
+    "cluster_id": 63922,
+    "country": "Chile",
+    "lat": -20.36793537,
+    "lon": -69.64270739,
+    "capacity_mw": 5.425545610241014
+  },
+  {
+    "cluster_id": 63950,
+    "country": "South Africa",
+    "lat": -24.04669225,
+    "lon": 29.27551287269595,
+    "capacity_mw": 0.6759869873145415
+  },
+  {
+    "cluster_id": 63988,
+    "country": "Chile",
+    "lat": -18.47913311,
+    "lon": -70.25523966,
+    "capacity_mw": 4.693189709568004
+  },
+  {
+    "cluster_id": 64146,
+    "country": "South Africa",
+    "lat": -32.14208061,
+    "lon": 18.92051761,
+    "capacity_mw": 1.421545989843902
+  },
+  {
+    "cluster_id": 64172,
+    "country": "Morocco",
+    "lat": 31.45103604038161,
+    "lon": -8.437818217,
+    "capacity_mw": 10.658606148962958
+  },
+  {
+    "cluster_id": 64194,
+    "country": "Saudi Arabia",
+    "lat": 24.066961733180264,
+    "lon": 48.98576299,
+    "capacity_mw": 36.258608881062976
+  },
+  {
+    "cluster_id": 64195,
+    "country": "Saudi Arabia",
+    "lat": 22.57995189592297,
+    "lon": 39.16820381267058,
+    "capacity_mw": 207.96728804011065
+  },
+  {
+    "cluster_id": 64203,
+    "country": "Egypt",
+    "lat": 22.65416484960787,
+    "lon": 31.34796301824665,
+    "capacity_mw": 16.11858302631293
+  },
+  {
+    "cluster_id": 64213,
+    "country": "Oman",
+    "lat": 21.931056178194112,
+    "lon": 59.63214393112369,
+    "capacity_mw": 1.5994277038649432
+  },
+  {
+    "cluster_id": 64214,
+    "country": "Chile",
+    "lat": -30.0350679,
+    "lon": -70.68861189,
+    "capacity_mw": 2.8445495792597737
+  },
+  {
+    "cluster_id": 64215,
+    "country": "Chile",
+    "lat": -30.05349291,
+    "lon": -70.71447037,
+    "capacity_mw": 6.368649381323632
+  },
+  {
+    "cluster_id": 64247,
+    "country": "Chile",
+    "lat": -33.62817885,
+    "lon": -71.57745764,
+    "capacity_mw": 7.6362957838554415
+  },
+  {
+    "cluster_id": 64248,
+    "country": "Chile",
+    "lat": -33.63004847,
+    "lon": -71.58716076,
+    "capacity_mw": 2.5845084369297044
+  },
+  {
+    "cluster_id": 64278,
+    "country": "Chile",
+    "lat": -30.14776934,
+    "lon": -71.22578439,
+    "capacity_mw": 7.613955064907614
+  },
+  {
+    "cluster_id": 64279,
+    "country": "Chile",
+    "lat": -30.13820821,
+    "lon": -71.23439958,
+    "capacity_mw": 11.188254044901631
+  },
+  {
+    "cluster_id": 64297,
+    "country": "Chile",
+    "lat": -30.02781864,
+    "lon": -71.0319153,
+    "capacity_mw": 10.452654817481523
+  },
+  {
+    "cluster_id": 64308,
+    "country": "Chile",
+    "lat": -33.65569512,
+    "lon": -71.32972106,
+    "capacity_mw": 5.060212983109863
+  },
+  {
+    "cluster_id": 64324,
+    "country": "Chile",
+    "lat": -30.55314926,
+    "lon": -71.14804516,
+    "capacity_mw": 3.6446590812482618
+  },
+  {
+    "cluster_id": 64384,
+    "country": "South Africa",
+    "lat": -26.23724032,
+    "lon": 30.44319532090631,
+    "capacity_mw": 1.3198064279302528
+  },
+  {
+    "cluster_id": 64400,
+    "country": "Chile",
+    "lat": -30.69644956,
+    "lon": -71.30731472,
+    "capacity_mw": 5.481497902036494
+  },
+  {
+    "cluster_id": 64401,
+    "country": "Chile",
+    "lat": -30.7412073,
+    "lon": -71.34395158,
+    "capacity_mw": 7.934416677
+  },
+  {
+    "cluster_id": 64453,
+    "country": "Chile",
+    "lat": -30.80970861,
+    "lon": -71.28865954,
+    "capacity_mw": 16.927788690442505
+  },
+  {
+    "cluster_id": 64454,
+    "country": "Chile",
+    "lat": -30.82831018,
+    "lon": -71.24051781,
+    "capacity_mw": 10.89647754395722
+  },
+  {
+    "cluster_id": 64474,
+    "country": "Chile",
+    "lat": -31.14138249,
+    "lon": -71.08660268,
+    "capacity_mw": 4.322991128583045
+  },
+  {
+    "cluster_id": 64509,
+    "country": "Chile",
+    "lat": -31.62582138,
+    "lon": -71.18112532,
+    "capacity_mw": 7.249231818082229
+  },
+  {
+    "cluster_id": 64510,
+    "country": "Chile",
+    "lat": -31.70243676,
+    "lon": -71.26755886,
+    "capacity_mw": 2.548326991610499
+  },
+  {
+    "cluster_id": 64571,
+    "country": "Chile",
+    "lat": -31.87891051,
+    "lon": -71.43521657,
+    "capacity_mw": 16.55147596554422
+  },
+  {
+    "cluster_id": 64573,
+    "country": "Namibia",
+    "lat": -19.9245692,
+    "lon": 16.95518061859099,
+    "capacity_mw": 35.356936689413665
+  },
+  {
+    "cluster_id": 64577,
+    "country": "Chile",
+    "lat": -32.14297419,
+    "lon": -71.35225136,
+    "capacity_mw": 11.606201996648572
+  },
+  {
+    "cluster_id": 64586,
+    "country": "Chile",
+    "lat": -32.49432677,
+    "lon": -71.14726354,
+    "capacity_mw": 7.260854438761213
+  },
+  {
+    "cluster_id": 64640,
+    "country": "South Africa",
+    "lat": -29.19205188,
+    "lon": 23.737572277201767,
+    "capacity_mw": 0.917663304
+  },
+  {
+    "cluster_id": 64653,
+    "country": "United Arab Emirates",
+    "lat": 24.749760266677026,
+    "lon": 54.68586613368332,
+    "capacity_mw": 15.086999296094094
+  },
+  {
+    "cluster_id": 64674,
+    "country": "Chile",
+    "lat": -32.46072324,
+    "lon": -71.09565054,
+    "capacity_mw": 2.120909631858116
+  },
+  {
+    "cluster_id": 64675,
+    "country": "Chile",
+    "lat": -32.45212126,
+    "lon": -71.10003123,
+    "capacity_mw": 9.754066288
+  },
+  {
+    "cluster_id": 64689,
+    "country": "South Africa",
+    "lat": -25.57498339,
+    "lon": 27.56909807188976,
+    "capacity_mw": 37.61226095850836
+  },
+  {
+    "cluster_id": 64701,
+    "country": "Chile",
+    "lat": -32.66026451,
+    "lon": -70.68829848,
+    "capacity_mw": 6.285280400521856
+  },
+  {
+    "cluster_id": 64703,
+    "country": "Chile",
+    "lat": -36.61877968,
+    "lon": -72.02897846,
+    "capacity_mw": 8.819528340453559
+  },
+  {
+    "cluster_id": 64754,
+    "country": "Chile",
+    "lat": -32.76269628,
+    "lon": -71.17804106,
+    "capacity_mw": 10.122365108341995
+  },
+  {
+    "cluster_id": 64757,
+    "country": "Chile",
+    "lat": -32.76443132,
+    "lon": -70.98025153,
+    "capacity_mw": 1.715839639228467
+  },
+  {
+    "cluster_id": 64758,
+    "country": "Chile",
+    "lat": -32.7337368,
+    "lon": -70.96433085,
+    "capacity_mw": 1.8605204583067372
+  },
+  {
+    "cluster_id": 64818,
+    "country": "Peru",
+    "lat": -11.03813462,
+    "lon": -77.09695991,
+    "capacity_mw": 1.795620019523159
+  },
+  {
+    "cluster_id": 64935,
+    "country": "Chile",
+    "lat": -33.50842827,
+    "lon": -70.58771393,
+    "capacity_mw": 1.0678312340074194
+  },
+  {
+    "cluster_id": 65025,
+    "country": "Israel",
+    "lat": 31.67548925,
+    "lon": 34.606570761836814,
+    "capacity_mw": 3.175085326905814
+  },
+  {
+    "cluster_id": 65106,
+    "country": "Chile",
+    "lat": -33.63224272,
+    "lon": -70.70980078,
+    "capacity_mw": 3.400830196098502
+  },
+  {
+    "cluster_id": 65581,
+    "country": "Israel",
+    "lat": 31.02317772035623,
+    "lon": 35.08882507911817,
+    "capacity_mw": 4.626235534
+  },
+  {
+    "cluster_id": 65945,
+    "country": "Israel",
+    "lat": 31.476828506015103,
+    "lon": 34.47223450327831,
+    "capacity_mw": 7.807619821402525
+  },
+  {
+    "cluster_id": 66064,
+    "country": "Israel",
+    "lat": 30.56795881091881,
+    "lon": 35.163466930995355,
+    "capacity_mw": 4.191419640025238
+  },
+  {
+    "cluster_id": 66122,
+    "country": "Saudi Arabia",
+    "lat": 24.86654887327784,
+    "lon": 46.70198292,
+    "capacity_mw": 4.814589868842398
+  },
+  {
+    "cluster_id": 66152,
+    "country": "Saudi Arabia",
+    "lat": 24.405294619540506,
+    "lon": 45.93608695419101,
+    "capacity_mw": 2.961273691
+  },
+  {
+    "cluster_id": 66439,
+    "country": "Chile",
+    "lat": -27.39739906,
+    "lon": -70.2935683,
+    "capacity_mw": 0.9770388227869806
+  },
+  {
+    "cluster_id": 67176,
+    "country": "Chile",
+    "lat": -20.27187735,
+    "lon": -70.09472417,
+    "capacity_mw": 0.5937310880119732
+  },
+  {
+    "cluster_id": 67249,
+    "country": "Jordan",
+    "lat": 29.57983197929528,
+    "lon": 34.96667503476807,
+    "capacity_mw": 1.328680810326268
+  },
+  {
+    "cluster_id": 67798,
+    "country": "Israel",
+    "lat": 31.58425153554015,
+    "lon": 34.55529497993668,
+    "capacity_mw": 6.3914119038218296
+  },
+  {
+    "cluster_id": 68211,
+    "country": "Chile",
+    "lat": -23.44894975,
+    "lon": -68.81566289,
+    "capacity_mw": 4.904767964
+  },
+  {
+    "cluster_id": 68227,
+    "country": "Chile",
+    "lat": -36.78661281,
+    "lon": -72.00529271,
+    "capacity_mw": 1.750003872503162
+  },
+  {
+    "cluster_id": 68428,
+    "country": "Chile",
+    "lat": -33.51363007,
+    "lon": -70.72471557,
+    "capacity_mw": 1.6901298361954156
+  },
+  {
+    "cluster_id": 68516,
+    "country": "Israel",
+    "lat": 31.436918996629363,
+    "lon": 34.61868175926917,
+    "capacity_mw": 30.96590828381144
+  },
+  {
+    "cluster_id": 68956,
+    "country": "Namibia",
+    "lat": -22.5249987,
+    "lon": 17.078822789120675,
+    "capacity_mw": 0.6148496716740748
+  },
+  {
+    "cluster_id": 69005,
+    "country": "Israel",
+    "lat": 33.045654250902274,
+    "lon": 35.10893035779227,
+    "capacity_mw": 3.812921855
+  },
+  {
+    "cluster_id": 70211,
+    "country": "Israel",
+    "lat": 31.80835449235269,
+    "lon": 34.74733201,
+    "capacity_mw": 8.398163896131775
+  },
+  {
+    "cluster_id": 70231,
+    "country": "Israel",
+    "lat": 31.701679407590795,
+    "lon": 34.74029554,
+    "capacity_mw": 6.079039560804981
+  },
+  {
+    "cluster_id": 70236,
+    "country": "Tunisia",
+    "lat": 34.87871647847547,
+    "lon": 9.186265393483172,
+    "capacity_mw": 8.053346872105907
+  },
+  {
+    "cluster_id": 70237,
+    "country": "Israel",
+    "lat": 32.76837971955037,
+    "lon": 35.24293239878186,
+    "capacity_mw": 0.741649682
+  },
+  {
+    "cluster_id": 70243,
+    "country": "Israel",
+    "lat": 31.71002868090054,
+    "lon": 34.83026766559207,
+    "capacity_mw": 4.425358872128517
+  },
+  {
+    "cluster_id": 70246,
+    "country": "Israel",
+    "lat": 31.425119349720035,
+    "lon": 34.61461838549293,
+    "capacity_mw": 8.854877248570183
+  },
+  {
+    "cluster_id": 70309,
+    "country": "Egypt",
+    "lat": 24.61382892259179,
+    "lon": 32.80887883638985,
+    "capacity_mw": 56.461728268602045
+  },
+  {
+    "cluster_id": 70310,
+    "country": "Egypt",
+    "lat": 24.439490637529502,
+    "lon": 32.85606337247041,
+    "capacity_mw": 4.524016783897381
+  },
+  {
+    "cluster_id": 70318,
+    "country": "Israel",
+    "lat": 31.36203681749217,
+    "lon": 34.72557054491232,
+    "capacity_mw": 10.82316754507543
+  },
+  {
+    "cluster_id": 70468,
+    "country": "Israel",
+    "lat": 31.756912535905865,
+    "lon": 34.83494332128188,
+    "capacity_mw": 27.095397166307706
+  },
+  {
+    "cluster_id": 70618,
+    "country": "Chile",
+    "lat": -29.75497081,
+    "lon": -70.86117159,
+    "capacity_mw": 12.23148796567023
+  },
+  {
+    "cluster_id": 70643,
+    "country": "Sudan",
+    "lat": 13.670282420439252,
+    "lon": 25.46298499109616,
+    "capacity_mw": 5.5760051859809545
+  },
+  {
+    "cluster_id": 71184,
+    "country": "Israel",
+    "lat": 31.425622823946497,
+    "lon": 34.41806665535363,
+    "capacity_mw": 2.8765919107395934
+  },
+  {
+    "cluster_id": 71290,
+    "country": "Israel",
+    "lat": 31.64603134391308,
+    "lon": 34.79620139070972,
+    "capacity_mw": 15.411376721687825
+  },
+  {
+    "cluster_id": 71291,
+    "country": "Israel",
+    "lat": 31.588414586903102,
+    "lon": 34.70506669184224,
+    "capacity_mw": 7.670798652506979
+  },
+  {
+    "cluster_id": 71295,
+    "country": "Egypt",
+    "lat": 27.912801283333888,
+    "lon": 30.55531829261946,
+    "capacity_mw": 4.877104271975504
+  },
+  {
+    "cluster_id": 71350,
+    "country": "Jordan",
+    "lat": 31.791505630747874,
+    "lon": 36.236545682675896,
+    "capacity_mw": 0.6995291283265787
+  },
+  {
+    "cluster_id": 72067,
+    "country": "South Africa",
+    "lat": -33.92212859,
+    "lon": 18.511363511806334,
+    "capacity_mw": 0.8963057451253542
+  },
+  {
+    "cluster_id": 72469,
+    "country": "Chile",
+    "lat": -22.4847884,
+    "lon": -68.82184654,
+    "capacity_mw": 31.054719704880718
+  },
+  {
+    "cluster_id": 72796,
+    "country": "Jordan",
+    "lat": 32.02259311931085,
+    "lon": 36.12717001636463,
+    "capacity_mw": 6.364165904
+  },
+  {
+    "cluster_id": 72798,
+    "country": "Jordan",
+    "lat": 32.00399628008491,
+    "lon": 36.08870141131178,
+    "capacity_mw": 1.429123416099293
+  },
+  {
+    "cluster_id": 72805,
+    "country": "United Arab Emirates",
+    "lat": 24.882101957077055,
+    "lon": 55.12837187606242,
+    "capacity_mw": 2.475540982
+  },
+  {
+    "cluster_id": 72982,
+    "country": "South Africa",
+    "lat": -26.1546794,
+    "lon": 27.79472091855792,
+    "capacity_mw": 0.7551455787406385
+  },
+  {
+    "cluster_id": 72996,
+    "country": "South Africa",
+    "lat": -26.50617412,
+    "lon": 29.184219105529177,
+    "capacity_mw": 0.7848287104618099
+  },
+  {
+    "cluster_id": 72997,
+    "country": "South Africa",
+    "lat": -26.5106245,
+    "lon": 29.18235067,
+    "capacity_mw": 0.6868274973967489
+  },
+  {
+    "cluster_id": 73002,
+    "country": "South Africa",
+    "lat": -28.09849474,
+    "lon": 25.009261703108592,
+    "capacity_mw": 2.101579556867462
+  },
+  {
+    "cluster_id": 73059,
+    "country": "South Africa",
+    "lat": -26.01339976,
+    "lon": 28.106533030266004,
+    "capacity_mw": 1.4741338423352377
+  },
+  {
+    "cluster_id": 73065,
+    "country": "South Africa",
+    "lat": -26.16233499,
+    "lon": 28.17053866675772,
+    "capacity_mw": 0.6724124131917634
+  },
+  {
+    "cluster_id": 73071,
+    "country": "South Africa",
+    "lat": -26.18128892,
+    "lon": 28.24371946698162,
+    "capacity_mw": 1.0511401128025002
+  },
+  {
+    "cluster_id": 73077,
+    "country": "South Africa",
+    "lat": -25.65020801,
+    "lon": 27.802311988737557,
+    "capacity_mw": 1.7758874784821632
+  },
+  {
+    "cluster_id": 73082,
+    "country": "South Africa",
+    "lat": -25.87541154,
+    "lon": 28.190620389093706,
+    "capacity_mw": 0.9176982664981752
+  },
+  {
+    "cluster_id": 73083,
+    "country": "South Africa",
+    "lat": -25.87899533,
+    "lon": 28.163760942917392,
+    "capacity_mw": 1.123222476392093
+  },
+  {
+    "cluster_id": 73086,
+    "country": "South Africa",
+    "lat": -25.91749903,
+    "lon": 28.176735120027587,
+    "capacity_mw": 2.6805431867267853
+  },
+  {
+    "cluster_id": 73120,
+    "country": "South Africa",
+    "lat": -29.23950533,
+    "lon": 18.889578608025275,
+    "capacity_mw": 51.99236355306861
+  },
+  {
+    "cluster_id": 73155,
+    "country": "South Africa",
+    "lat": -24.60655944,
+    "lon": 31.04040791398041,
+    "capacity_mw": 1.9242059287123616
+  },
+  {
+    "cluster_id": 73161,
+    "country": "South Africa",
+    "lat": -33.0271109,
+    "lon": 27.896210419654096,
+    "capacity_mw": 1.2064946092411215
+  },
+  {
+    "cluster_id": 73166,
+    "country": "South Africa",
+    "lat": -29.71085401,
+    "lon": 31.055439584929445,
+    "capacity_mw": 1.578802886990555
+  },
+  {
+    "cluster_id": 73167,
+    "country": "South Africa",
+    "lat": -29.70729112,
+    "lon": 31.03155606838957,
+    "capacity_mw": 0.6424819570835921
+  },
+  {
+    "cluster_id": 73170,
+    "country": "South Africa",
+    "lat": -29.7285249,
+    "lon": 31.066399994534574,
+    "capacity_mw": 0.6624255215473065
+  },
+  {
+    "cluster_id": 73181,
+    "country": "South Africa",
+    "lat": -29.81390977,
+    "lon": 30.992919509564388,
+    "capacity_mw": 1.4741745350359725
+  },
+  {
+    "cluster_id": 73183,
+    "country": "South Africa",
+    "lat": -29.76831431,
+    "lon": 30.65735407804976,
+    "capacity_mw": 0.8403537843625267
+  },
+  {
+    "cluster_id": 73184,
+    "country": "South Africa",
+    "lat": -29.58062553,
+    "lon": 30.37619846408897,
+    "capacity_mw": 0.6575879465047928
+  },
+  {
+    "cluster_id": 73224,
+    "country": "South Africa",
+    "lat": -33.7518101,
+    "lon": 18.60595929407781,
+    "capacity_mw": 1.3220527661287131
+  },
+  {
+    "cluster_id": 73313,
+    "country": "South Africa",
+    "lat": -23.86587209,
+    "lon": 29.47533059268254,
+    "capacity_mw": 0.8224780947148271
+  },
+  {
+    "cluster_id": 73315,
+    "country": "South Africa",
+    "lat": -25.77241628,
+    "lon": 28.235330811123337,
+    "capacity_mw": 0.642934645
+  },
+  {
+    "cluster_id": 73347,
+    "country": "South Africa",
+    "lat": -28.24186769,
+    "lon": 28.32589207234022,
+    "capacity_mw": 0.6383342485748037
+  },
+  {
+    "cluster_id": 73365,
+    "country": "South Africa",
+    "lat": -25.96065209,
+    "lon": 28.202621478252688,
+    "capacity_mw": 1.9210671327104736
+  },
+  {
+    "cluster_id": 73374,
+    "country": "South Africa",
+    "lat": -26.51165195,
+    "lon": 28.372644005180817,
+    "capacity_mw": 0.7827676847224959
+  },
+  {
+    "cluster_id": 73375,
+    "country": "South Africa",
+    "lat": -26.49348679,
+    "lon": 28.37164598969632,
+    "capacity_mw": 1.8117640121814105
+  },
+  {
+    "cluster_id": 73388,
+    "country": "South Africa",
+    "lat": -23.04573371,
+    "lon": 29.91947147131944,
+    "capacity_mw": 0.6368282322184874
+  },
+  {
+    "cluster_id": 73408,
+    "country": "South Africa",
+    "lat": -26.34322508,
+    "lon": 28.18275136251195,
+    "capacity_mw": 1.6863179369092065
+  },
+  {
+    "cluster_id": 73415,
+    "country": "South Africa",
+    "lat": -34.01712144,
+    "lon": 24.77064890885333,
+    "capacity_mw": 1.4125517522185482
+  },
+  {
+    "cluster_id": 73522,
+    "country": "South Africa",
+    "lat": -25.62627251,
+    "lon": 28.481770380778634,
+    "capacity_mw": 0.6573045241590034
+  },
+  {
+    "cluster_id": 73541,
+    "country": "Saudi Arabia",
+    "lat": 22.64803410148837,
+    "lon": 42.70373147107699,
+    "capacity_mw": 5.911533019871758
+  },
+  {
+    "cluster_id": 73562,
+    "country": "Chile",
+    "lat": -33.52163331,
+    "lon": -70.80229616,
+    "capacity_mw": 0.5836697091733196
+  },
+  {
+    "cluster_id": 73758,
+    "country": "South Africa",
+    "lat": -26.25819782,
+    "lon": 28.41698846292967,
+    "capacity_mw": 1.779049533164187
+  },
+  {
+    "cluster_id": 73764,
+    "country": "South Africa",
+    "lat": -26.16421174,
+    "lon": 28.19048138979633,
+    "capacity_mw": 2.031593206519813
+  },
+  {
+    "cluster_id": 73971,
+    "country": "Israel",
+    "lat": 31.561962336946475,
+    "lon": 34.56836097,
+    "capacity_mw": 1.425486925360527
+  },
+  {
+    "cluster_id": 73973,
+    "country": "South Africa",
+    "lat": -26.12599966,
+    "lon": 27.90512402,
+    "capacity_mw": 2.4210494046055384
+  },
+  {
+    "cluster_id": 74000,
+    "country": "South Africa",
+    "lat": -33.81720292,
+    "lon": 18.55097864479535,
+    "capacity_mw": 0.7961647099372664
+  },
+  {
+    "cluster_id": 74017,
+    "country": "Chile",
+    "lat": -30.51706881,
+    "lon": -71.23806549,
+    "capacity_mw": 13.926523961888584
+  },
+  {
+    "cluster_id": 74557,
+    "country": "South Africa",
+    "lat": -26.29296597,
+    "lon": 28.466238474191208,
+    "capacity_mw": 0.9000965698055612
+  },
+  {
+    "cluster_id": 74834,
+    "country": "South Africa",
+    "lat": -26.14028334,
+    "lon": 27.86175140833061,
+    "capacity_mw": 2.381018341
+  },
+  {
+    "cluster_id": 74885,
+    "country": "South Africa",
+    "lat": -25.1674566,
+    "lon": 29.404077827021872,
+    "capacity_mw": 1.115035786713952
+  },
+  {
+    "cluster_id": 74917,
+    "country": "Chile",
+    "lat": -33.04741841,
+    "lon": -71.29490951,
+    "capacity_mw": 2.461519824981944
+  },
+  {
+    "cluster_id": 75206,
+    "country": "South Africa",
+    "lat": -26.13079496,
+    "lon": 27.97404433940446,
+    "capacity_mw": 2.161223271718464
+  },
+  {
+    "cluster_id": 75484,
+    "country": "South Africa",
+    "lat": -23.87402607,
+    "lon": 29.509451987620896,
+    "capacity_mw": 1.2223826204602923
+  },
+  {
+    "cluster_id": 75903,
+    "country": "Chile",
+    "lat": -37.59643421,
+    "lon": -72.20929804,
+    "capacity_mw": 10.06560432242604
+  },
+  {
+    "cluster_id": 75904,
+    "country": "Chile",
+    "lat": -35.96071909,
+    "lon": -72.27878968,
+    "capacity_mw": 9.520454543536014
+  },
+  {
+    "cluster_id": 75905,
+    "country": "Chile",
+    "lat": -35.96919389,
+    "lon": -72.37505821,
+    "capacity_mw": 2.7001732921569435
+  },
+  {
+    "cluster_id": 75906,
+    "country": "Chile",
+    "lat": -35.92894327,
+    "lon": -72.31815619,
+    "capacity_mw": 1.5710687785990185
+  },
+  {
+    "cluster_id": 75916,
+    "country": "Chile",
+    "lat": -37.12632631,
+    "lon": -71.67975486,
+    "capacity_mw": 6.7451709484111415
+  },
+  {
+    "cluster_id": 75917,
+    "country": "Chile",
+    "lat": -37.11486364,
+    "lon": -71.69898134,
+    "capacity_mw": 5.907265899205751
+  },
+  {
+    "cluster_id": 75918,
+    "country": "Chile",
+    "lat": -33.89104263,
+    "lon": -71.59183904,
+    "capacity_mw": 2.719503875
+  },
+  {
+    "cluster_id": 75930,
+    "country": "Chile",
+    "lat": -35.15944697,
+    "lon": -71.35986841,
+    "capacity_mw": 7.415945521838227
+  },
+  {
+    "cluster_id": 75931,
+    "country": "Chile",
+    "lat": -34.92652524,
+    "lon": -71.14231284,
+    "capacity_mw": 8.403692527
+  },
+  {
+    "cluster_id": 75932,
+    "country": "Chile",
+    "lat": -34.7266304,
+    "lon": -71.31526712,
+    "capacity_mw": 6.711839176933729
+  },
+  {
+    "cluster_id": 75933,
+    "country": "Chile",
+    "lat": -34.3873275,
+    "lon": -70.95330342,
+    "capacity_mw": 3.013207877277247
+  },
+  {
+    "cluster_id": 75934,
+    "country": "Chile",
+    "lat": -34.30925838,
+    "lon": -71.11579395,
+    "capacity_mw": 3.0236286610797163
+  },
+  {
+    "cluster_id": 75935,
+    "country": "Chile",
+    "lat": -34.04353948,
+    "lon": -71.0698836,
+    "capacity_mw": 2.656024617624284
+  },
+  {
+    "cluster_id": 75936,
+    "country": "Chile",
+    "lat": -34.00259016,
+    "lon": -71.28032772,
+    "capacity_mw": 6.343748093673647
+  },
+  {
+    "cluster_id": 75937,
+    "country": "Chile",
+    "lat": -33.91841165,
+    "lon": -71.4843239,
+    "capacity_mw": 2.2332872753614925
+  },
+  {
+    "cluster_id": 75938,
+    "country": "Chile",
+    "lat": -33.77947018,
+    "lon": -71.08439345,
+    "capacity_mw": 1.0850640541007617
+  },
+  {
+    "cluster_id": 75939,
+    "country": "Chile",
+    "lat": -33.57218889,
+    "lon": -71.26469761,
+    "capacity_mw": 10.15899466973722
+  },
+  {
+    "cluster_id": 75940,
+    "country": "Chile",
+    "lat": -33.63899154,
+    "lon": -71.45896786,
+    "capacity_mw": 2.6062914071712573
+  },
+  {
+    "cluster_id": 75941,
+    "country": "Chile",
+    "lat": -32.8872552,
+    "lon": -71.39620932,
+    "capacity_mw": 3.305970168171395
+  },
+  {
+    "cluster_id": 75942,
+    "country": "Chile",
+    "lat": -32.78815823,
+    "lon": -71.49683315,
+    "capacity_mw": 8.420292004
+  },
+  {
+    "cluster_id": 75956,
+    "country": "Chile",
+    "lat": -34.12504326,
+    "lon": -70.74600087,
+    "capacity_mw": 10.430602079228995
+  },
+  {
+    "cluster_id": 75957,
+    "country": "Chile",
+    "lat": -33.93998734,
+    "lon": -70.70127477,
+    "capacity_mw": 2.5630314432671115
+  },
+  {
+    "cluster_id": 75959,
+    "country": "Chile",
+    "lat": -33.62490864,
+    "lon": -70.89256751,
+    "capacity_mw": 3.110378509166405
+  },
+  {
+    "cluster_id": 75960,
+    "country": "Chile",
+    "lat": -33.26802542,
+    "lon": -70.78617682,
+    "capacity_mw": 9.213368241944622
+  },
+  {
+    "cluster_id": 75961,
+    "country": "Chile",
+    "lat": -32.78314597,
+    "lon": -70.71491807,
+    "capacity_mw": 2.7478537265451304
+  },
+  {
+    "cluster_id": 75962,
+    "country": "Chile",
+    "lat": -32.23682993,
+    "lon": -70.80985936,
+    "capacity_mw": 6.326080274195494
+  },
+  {
+    "cluster_id": 75964,
+    "country": "Chile",
+    "lat": -32.39597002,
+    "lon": -70.8780122,
+    "capacity_mw": 6.836968415248469
+  },
+  {
+    "cluster_id": 75998,
+    "country": "Chile",
+    "lat": -24.06328657,
+    "lon": -69.57920037,
+    "capacity_mw": 131.2264513306972
+  },
+  {
+    "cluster_id": 75999,
+    "country": "Chile",
+    "lat": -24.05837566,
+    "lon": -69.56528364,
+    "capacity_mw": 7.988672463920111
+  },
+  {
+    "cluster_id": 76342,
+    "country": "Algeria",
+    "lat": 20.44851669036247,
+    "lon": 1.818222930794159,
+    "capacity_mw": 2.484717680073158
+  },
+  {
+    "cluster_id": 76481,
+    "country": "Tunisia",
+    "lat": 31.388888905139478,
+    "lon": 10.042542320826437,
+    "capacity_mw": 5.8386860245172985
+  },
+  {
+    "cluster_id": 76788,
+    "country": "South Africa",
+    "lat": -34.06496335,
+    "lon": 18.781555471658237,
+    "capacity_mw": 2.290859542819238
+  },
+  {
+    "cluster_id": 76828,
+    "country": "South Africa",
+    "lat": -29.20324835,
+    "lon": 21.30523769094836,
+    "capacity_mw": 317.32219587422685
+  },
+  {
+    "cluster_id": 76894,
+    "country": "South Africa",
+    "lat": -33.29889388,
+    "lon": 19.03617640265165,
+    "capacity_mw": 1.178782037549116
+  },
+  {
+    "cluster_id": 76969,
+    "country": "South Africa",
+    "lat": -26.0429965,
+    "lon": 26.132788999334743,
+    "capacity_mw": 78.71531866886001
+  },
+  {
+    "cluster_id": 77000,
+    "country": "South Africa",
+    "lat": -24.90730547,
+    "lon": 27.49029890155626,
+    "capacity_mw": 2.058620219547448
+  },
+  {
+    "cluster_id": 77060,
+    "country": "Egypt",
+    "lat": 27.926911410190986,
+    "lon": 30.36427684200101,
+    "capacity_mw": 85.47862210485077
+  },
+  {
+    "cluster_id": 77061,
+    "country": "Egypt",
+    "lat": 30.704435175408967,
+    "lon": 30.05178471915923,
+    "capacity_mw": 4.8484872725986925
+  },
+  {
+    "cluster_id": 77087,
+    "country": "Egypt",
+    "lat": 30.21748235962633,
+    "lon": 30.503230854631603,
+    "capacity_mw": 2.3065330962677786
+  },
+  {
+    "cluster_id": 77101,
+    "country": "South Africa",
+    "lat": -25.64764851,
+    "lon": 31.288449981354617,
+    "capacity_mw": 1.302696956967687
+  },
+  {
+    "cluster_id": 77102,
+    "country": "Egypt",
+    "lat": 29.995906877110517,
+    "lon": 31.594896755645696,
+    "capacity_mw": 1.8766707669925815
+  },
+  {
+    "cluster_id": 77168,
+    "country": "Egypt",
+    "lat": 27.41631954847869,
+    "lon": 33.62061695,
+    "capacity_mw": 6.224251578515021
+  },
+  {
+    "cluster_id": 77217,
+    "country": "Israel",
+    "lat": 31.20540512310344,
+    "lon": 34.41993355287669,
+    "capacity_mw": 17.785676155051725
+  },
+  {
+    "cluster_id": 77218,
+    "country": "Israel",
+    "lat": 31.19757802409143,
+    "lon": 34.46111409937857,
+    "capacity_mw": 9.033746215837146
+  },
+  {
+    "cluster_id": 77219,
+    "country": "Israel",
+    "lat": 31.213692379876484,
+    "lon": 34.47243583,
+    "capacity_mw": 6.899884088239583
+  },
+  {
+    "cluster_id": 77220,
+    "country": "Israel",
+    "lat": 30.91371669,
+    "lon": 34.43103814412658,
+    "capacity_mw": 6.913438249330502
+  },
+  {
+    "cluster_id": 77221,
+    "country": "Israel",
+    "lat": 31.34718496547338,
+    "lon": 34.443725425708294,
+    "capacity_mw": 6.802390253459715
+  },
+  {
+    "cluster_id": 77222,
+    "country": "Israel",
+    "lat": 31.349148828076668,
+    "lon": 34.414947605397096,
+    "capacity_mw": 9.868947478
+  },
+  {
+    "cluster_id": 77223,
+    "country": "Israel",
+    "lat": 31.29485784996705,
+    "lon": 34.53401459050873,
+    "capacity_mw": 4.484934066784088
+  },
+  {
+    "cluster_id": 77224,
+    "country": "Israel",
+    "lat": 31.228395722028583,
+    "lon": 34.32955750597171,
+    "capacity_mw": 3.297029970618068
+  },
+  {
+    "cluster_id": 77248,
+    "country": "Jordan",
+    "lat": 29.90037134733427,
+    "lon": 35.07429542513045,
+    "capacity_mw": 9.377370114811027
+  },
+  {
+    "cluster_id": 77249,
+    "country": "Israel",
+    "lat": 31.26366450524188,
+    "lon": 35.13856931218711,
+    "capacity_mw": 41.94792190711926
+  },
+  {
+    "cluster_id": 77250,
+    "country": "Israel",
+    "lat": 31.154798597109306,
+    "lon": 34.959091474646286,
+    "capacity_mw": 2.886281228273279
+  },
+  {
+    "cluster_id": 77251,
+    "country": "Israel",
+    "lat": 31.058131459332422,
+    "lon": 35.021385125280986,
+    "capacity_mw": 1.804740593023738
+  },
+  {
+    "cluster_id": 77252,
+    "country": "Israel",
+    "lat": 31.500081148784272,
+    "lon": 34.60211716684408,
+    "capacity_mw": 26.149799850702383
+  },
+  {
+    "cluster_id": 77253,
+    "country": "Israel",
+    "lat": 31.34445552157938,
+    "lon": 34.874376812211246,
+    "capacity_mw": 10.08182130477702
+  },
+  {
+    "cluster_id": 77254,
+    "country": "Israel",
+    "lat": 31.34589769986462,
+    "lon": 34.68269204458758,
+    "capacity_mw": 5.088861948045531
+  },
+  {
+    "cluster_id": 77255,
+    "country": "Israel",
+    "lat": 31.61670525535452,
+    "lon": 34.79998839549303,
+    "capacity_mw": 4.206056227616634
+  },
+  {
+    "cluster_id": 77256,
+    "country": "Israel",
+    "lat": 31.71433441280772,
+    "lon": 34.71442547,
+    "capacity_mw": 6.040051050331763
+  },
+  {
+    "cluster_id": 77257,
+    "country": "Israel",
+    "lat": 31.759594165360728,
+    "lon": 34.850418190721115,
+    "capacity_mw": 10.616796747343528
+  },
+  {
+    "cluster_id": 77258,
+    "country": "Israel",
+    "lat": 31.82004540101931,
+    "lon": 34.85188358649277,
+    "capacity_mw": 3.2371635233345497
+  },
+  {
+    "cluster_id": 77259,
+    "country": "Israel",
+    "lat": 32.24126713549916,
+    "lon": 34.87927112398073,
+    "capacity_mw": 13.12809813643452
+  },
+  {
+    "cluster_id": 77260,
+    "country": "Israel",
+    "lat": 32.36210552242747,
+    "lon": 35.008541248814794,
+    "capacity_mw": 8.974520961977188
+  },
+  {
+    "cluster_id": 77261,
+    "country": "Israel",
+    "lat": 32.34033842119776,
+    "lon": 34.963545209989924,
+    "capacity_mw": 8.168387545779193
+  },
+  {
+    "cluster_id": 77262,
+    "country": "Israel",
+    "lat": 32.44053054962524,
+    "lon": 34.987437379117665,
+    "capacity_mw": 4.011701228643222
+  },
+  {
+    "cluster_id": 77263,
+    "country": "Israel",
+    "lat": 32.434935843077874,
+    "lon": 34.96778181402692,
+    "capacity_mw": 2.830465616708462
+  },
+  {
+    "cluster_id": 77264,
+    "country": "Israel",
+    "lat": 32.40832411161501,
+    "lon": 35.00264241650086,
+    "capacity_mw": 1.8010625244154554
+  },
+  {
+    "cluster_id": 77265,
+    "country": "Israel",
+    "lat": 32.36851041014042,
+    "lon": 34.94465838061091,
+    "capacity_mw": 1.288771527
+  },
+  {
+    "cluster_id": 77266,
+    "country": "Israel",
+    "lat": 32.59985502875471,
+    "lon": 34.93324209507675,
+    "capacity_mw": 23.804965686254988
+  },
+  {
+    "cluster_id": 77267,
+    "country": "Israel",
+    "lat": 32.57319579531019,
+    "lon": 34.92614849762542,
+    "capacity_mw": 0.9701008123791052
+  },
+  {
+    "cluster_id": 77268,
+    "country": "Israel",
+    "lat": 32.68693554531938,
+    "lon": 35.169263334362554,
+    "capacity_mw": 4.441576299954553
+  },
+  {
+    "cluster_id": 77269,
+    "country": "Israel",
+    "lat": 32.64346754868008,
+    "lon": 35.16859923,
+    "capacity_mw": 4.391439155519934
+  },
+  {
+    "cluster_id": 77270,
+    "country": "Israel",
+    "lat": 32.57752134535537,
+    "lon": 35.05932158410448,
+    "capacity_mw": 3.756614892166024
+  },
+  {
+    "cluster_id": 77271,
+    "country": "Israel",
+    "lat": 32.50234485045798,
+    "lon": 34.992407122464286,
+    "capacity_mw": 2.6645929228005025
+  },
+  {
+    "cluster_id": 77272,
+    "country": "Israel",
+    "lat": 32.44108695303776,
+    "lon": 34.95738435477494,
+    "capacity_mw": 2.452429134767966
+  },
+  {
+    "cluster_id": 77273,
+    "country": "Israel",
+    "lat": 32.643447872341014,
+    "lon": 35.13224390645024,
+    "capacity_mw": 2.009037865
+  },
+  {
+    "cluster_id": 77274,
+    "country": "Israel",
+    "lat": 32.64897583124068,
+    "lon": 35.13174715138785,
+    "capacity_mw": 0.9171424708109366
+  },
+  {
+    "cluster_id": 77275,
+    "country": "Israel",
+    "lat": 32.72015315093129,
+    "lon": 35.19319978218373,
+    "capacity_mw": 2.8910187405065595
+  },
+  {
+    "cluster_id": 77276,
+    "country": "Israel",
+    "lat": 32.89228729,
+    "lon": 35.12069114588766,
+    "capacity_mw": 4.221711125798987
+  },
+  {
+    "cluster_id": 77277,
+    "country": "Israel",
+    "lat": 32.870235997701464,
+    "lon": 35.10881111481893,
+    "capacity_mw": 16.45918661577455
+  },
+  {
+    "cluster_id": 77278,
+    "country": "Israel",
+    "lat": 32.89651681842085,
+    "lon": 35.13854678,
+    "capacity_mw": 9.070042232515307
+  },
+  {
+    "cluster_id": 77305,
+    "country": "Jordan",
+    "lat": 31.09240187175273,
+    "lon": 35.725967596553275,
+    "capacity_mw": 4.431777294653866
+  },
+  {
+    "cluster_id": 77307,
+    "country": "Jordan",
+    "lat": 31.808555704418318,
+    "lon": 35.65655529710894,
+    "capacity_mw": 4.572241012901877
+  },
+  {
+    "cluster_id": 77308,
+    "country": "Jordan",
+    "lat": 31.925060488125315,
+    "lon": 35.99899417308501,
+    "capacity_mw": 1.3166580154111518
+  },
+  {
+    "cluster_id": 77309,
+    "country": "Jordan",
+    "lat": 31.996437033355328,
+    "lon": 35.590794714404296,
+    "capacity_mw": 4.66232736
+  },
+  {
+    "cluster_id": 77311,
+    "country": "Israel",
+    "lat": 32.45559294,
+    "lon": 35.55571841470156,
+    "capacity_mw": 3.976500935235992
+  },
+  {
+    "cluster_id": 77312,
+    "country": "Israel",
+    "lat": 32.43745644437028,
+    "lon": 35.55101712876853,
+    "capacity_mw": 3.680264312061544
+  },
+  {
+    "cluster_id": 77314,
+    "country": "Israel",
+    "lat": 32.522460145586145,
+    "lon": 35.44847042303623,
+    "capacity_mw": 3.368775892733457
+  },
+  {
+    "cluster_id": 77315,
+    "country": "Israel",
+    "lat": 32.550503124044894,
+    "lon": 35.40360774072406,
+    "capacity_mw": 1.3539100565589213
+  },
+  {
+    "cluster_id": 77316,
+    "country": "Israel",
+    "lat": 32.55598271898838,
+    "lon": 35.56366368674795,
+    "capacity_mw": 6.192464293775664
+  },
+  {
+    "cluster_id": 77317,
+    "country": "Jordan",
+    "lat": 32.671451865979954,
+    "lon": 35.60240254671173,
+    "capacity_mw": 4.316024195053887
+  },
+  {
+    "cluster_id": 77318,
+    "country": "Jordan",
+    "lat": 32.594371500930414,
+    "lon": 35.57307043108807,
+    "capacity_mw": 4.773042477904423
+  },
+  {
+    "cluster_id": 77319,
+    "country": "Israel",
+    "lat": 32.553192180836106,
+    "lon": 35.28354746,
+    "capacity_mw": 40.90293196926385
+  },
+  {
+    "cluster_id": 77320,
+    "country": "Israel",
+    "lat": 32.586014523688455,
+    "lon": 35.57255558389899,
+    "capacity_mw": 5.648479722806949
+  },
+  {
+    "cluster_id": 77321,
+    "country": "Israel",
+    "lat": 32.65219293874924,
+    "lon": 35.413970796992025,
+    "capacity_mw": 4.168348252874543
+  },
+  {
+    "cluster_id": 77322,
+    "country": "Israel",
+    "lat": 32.652619388088375,
+    "lon": 35.215850327348114,
+    "capacity_mw": 2.334315804
+  },
+  {
+    "cluster_id": 77323,
+    "country": "Israel",
+    "lat": 33.16899521564488,
+    "lon": 35.593954057601906,
+    "capacity_mw": 6.783459425900756
+  },
+  {
+    "cluster_id": 77324,
+    "country": "Israel",
+    "lat": 33.166755762204026,
+    "lon": 35.58296732557715,
+    "capacity_mw": 5.282180792080473
+  },
+  {
+    "cluster_id": 77352,
+    "country": "Jordan",
+    "lat": 32.14853256245972,
+    "lon": 36.077331993283046,
+    "capacity_mw": 3.1670291338027106
+  },
+  {
+    "cluster_id": 77353,
+    "country": "Jordan",
+    "lat": 32.28348296583194,
+    "lon": 36.27189763381475,
+    "capacity_mw": 2.397256922243381
+  },
+  {
+    "cluster_id": 77354,
+    "country": "Jordan",
+    "lat": 32.20277144682756,
+    "lon": 36.34488931001941,
+    "capacity_mw": 5.804876349309457
+  },
+  {
+    "cluster_id": 77427,
+    "country": "United Arab Emirates",
+    "lat": 24.144230043668223,
+    "lon": 54.73896808248508,
+    "capacity_mw": 4.964140655162738
+  },
+  {
+    "cluster_id": 77428,
+    "country": "United Arab Emirates",
+    "lat": 24.452920855046703,
+    "lon": 54.638810595942594,
+    "capacity_mw": 2.3789541612261087
+  },
+  {
+    "cluster_id": 77442,
+    "country": "Oman",
+    "lat": 22.62376133838929,
+    "lon": 59.44931953130432,
+    "capacity_mw": 11.282220983689443
+  },
+  {
+    "cluster_id": 77454,
+    "country": "Jordan",
+    "lat": 31.905224994632203,
+    "lon": 36.67609325737223,
+    "capacity_mw": 1.6772921600344637
+  },
+  {
+    "cluster_id": 77455,
+    "country": "Jordan",
+    "lat": 32.274961095637764,
+    "lon": 36.701545038931854,
+    "capacity_mw": 12.82005455543774
+  },
+  {
+    "cluster_id": 77523,
+    "country": "Saudi Arabia",
+    "lat": 26.250050920069423,
+    "lon": 49.99556838417064,
+    "capacity_mw": 1.0486536170825749
+  },
+  {
+    "cluster_id": 77764,
+    "country": "South Africa",
+    "lat": -33.78765073,
+    "lon": 19.988304258513967,
+    "capacity_mw": 0.7062796323516374
+  },
+  {
+    "cluster_id": 82313,
+    "country": "Egypt",
+    "lat": 30.260314922829345,
+    "lon": 30.58985842057876,
+    "capacity_mw": 6.3992999501755845
+  },
+  {
+    "cluster_id": 82366,
+    "country": "Egypt",
+    "lat": 29.277409573422744,
+    "lon": 31.24885138332218,
+    "capacity_mw": 27.276845859447885
+  },
+  {
+    "cluster_id": 82404,
+    "country": "Yemen",
+    "lat": 13.362877278967694,
+    "lon": 43.25865324902989,
+    "capacity_mw": 8.167881729609894
+  },
+  {
+    "cluster_id": 82452,
+    "country": "Egypt",
+    "lat": 24.913093084630955,
+    "lon": 34.961183,
+    "capacity_mw": 2.476892764210734
+  },
+  {
+    "cluster_id": 82455,
+    "country": "Egypt",
+    "lat": 28.01386190468327,
+    "lon": 34.385682201796364,
+    "capacity_mw": 12.527040946945004
+  },
+  {
+    "cluster_id": 82489,
+    "country": "Israel",
+    "lat": 31.664418633315684,
+    "lon": 34.774102309852914,
+    "capacity_mw": 9.229704060777443
+  },
+  {
+    "cluster_id": 82518,
+    "country": "Jordan",
+    "lat": 29.74109593654596,
+    "lon": 35.01270864532577,
+    "capacity_mw": 6.955334256907521
+  },
+  {
+    "cluster_id": 82520,
+    "country": "Jordan",
+    "lat": 31.821358876219065,
+    "lon": 35.560884280867484,
+    "capacity_mw": 3.284373434204652
+  },
+  {
+    "cluster_id": 82521,
+    "country": "Jordan",
+    "lat": 31.93866408008321,
+    "lon": 35.58578244887162,
+    "capacity_mw": 2.0371689458614184
+  },
+  {
+    "cluster_id": 82523,
+    "country": "Jordan",
+    "lat": 32.00780663361223,
+    "lon": 35.75050409,
+    "capacity_mw": 4.9730689080340085
+  },
+  {
+    "cluster_id": 82526,
+    "country": "Israel",
+    "lat": 32.49114829,
+    "lon": 35.45341983292651,
+    "capacity_mw": 1.4572028392240024
+  },
+  {
+    "cluster_id": 82528,
+    "country": "Israel",
+    "lat": 32.81867818591866,
+    "lon": 35.764323956977904,
+    "capacity_mw": 3.6630964855628503
+  },
+  {
+    "cluster_id": 82529,
+    "country": "Israel",
+    "lat": 32.98616710189427,
+    "lon": 35.57749582864092,
+    "capacity_mw": 4.855603900159016
+  },
+  {
+    "cluster_id": 82531,
+    "country": "Israel",
+    "lat": 33.144805123497164,
+    "lon": 35.78924152450059,
+    "capacity_mw": 6.634252408200639
+  },
+  {
+    "cluster_id": 82570,
+    "country": "Jordan",
+    "lat": 32.16322134333696,
+    "lon": 36.27012482280254,
+    "capacity_mw": 3.925829964953809
+  },
+  {
+    "cluster_id": 82573,
+    "country": "Jordan",
+    "lat": 32.44352405958108,
+    "lon": 36.0575263,
+    "capacity_mw": 1.7272744836847067
+  },
+  {
+    "cluster_id": 82601,
+    "country": "Saudi Arabia",
+    "lat": 25.43204068859197,
+    "lon": 37.29733262272223,
+    "capacity_mw": 7.501080478229574
+  },
+  {
+    "cluster_id": 82612,
+    "country": "Jordan",
+    "lat": 30.413525527013505,
+    "lon": 35.82517767182349,
+    "capacity_mw": 58.62478230359301
+  },
+  {
+    "cluster_id": 82646,
+    "country": "Saudi Arabia",
+    "lat": 25.473863999998464,
+    "lon": 37.10677825791839,
+    "capacity_mw": 187.5589162195176
+  },
+  {
+    "cluster_id": 82677,
+    "country": "Saudi Arabia",
+    "lat": 21.16499109765072,
+    "lon": 39.424932434005314,
+    "capacity_mw": 254.90309875180995
+  },
+  {
+    "cluster_id": 82712,
+    "country": "Saudi Arabia",
+    "lat": 20.754341412304047,
+    "lon": 39.578114792901296,
+    "capacity_mw": 514.1325606485867
+  },
+  {
+    "cluster_id": 82798,
+    "country": "Saudi Arabia",
+    "lat": 27.334072895849538,
+    "lon": 42.81916991057931,
+    "capacity_mw": 1.0784851256989505
+  },
+  {
+    "cluster_id": 82823,
+    "country": "Chile",
+    "lat": -22.85489617,
+    "lon": -68.95382857,
+    "capacity_mw": 41.338651808961785
+  },
+  {
+    "cluster_id": 82840,
+    "country": "Chile",
+    "lat": -22.25681985,
+    "lon": -69.6112958,
+    "capacity_mw": 55.540995235721226
+  },
+  {
+    "cluster_id": 82843,
+    "country": "Chile",
+    "lat": -33.10028907,
+    "lon": -70.78954342,
+    "capacity_mw": 49.69257199999294
+  },
+  {
+    "cluster_id": 82844,
+    "country": "Jordan",
+    "lat": 29.54662673947446,
+    "lon": 35.92618759043532,
+    "capacity_mw": 34.61546003749879
+  },
+  {
+    "cluster_id": 82913,
+    "country": "Egypt",
+    "lat": 24.975980886957064,
+    "lon": 34.71284308724051,
+    "capacity_mw": 31.319170521725663
+  },
+  {
+    "cluster_id": 82933,
+    "country": "Mauritania",
+    "lat": 20.54077025405956,
+    "lon": -15.5416984,
+    "capacity_mw": 30.712275818769523
+  },
+  {
+    "cluster_id": 82985,
+    "country": "Jordan",
+    "lat": 31.531409967357277,
+    "lon": 36.027650198643066,
+    "capacity_mw": 22.89579997
+  },
+  {
+    "cluster_id": 83236,
+    "country": "Chile",
+    "lat": -33.80162596,
+    "lon": -71.26706628,
+    "capacity_mw": 8.029145854357772
+  },
+  {
+    "cluster_id": 83250,
+    "country": "Chile",
+    "lat": -32.9598206,
+    "lon": -71.22803694,
+    "capacity_mw": 6.892178798328096
+  },
+  {
+    "cluster_id": 83262,
+    "country": "Israel",
+    "lat": 33.14194822115052,
+    "lon": 35.73282636147982,
+    "capacity_mw": 8.627294768705354
+  },
+  {
+    "cluster_id": 83281,
+    "country": "Israel",
+    "lat": 31.64273904252489,
+    "lon": 34.65525192746845,
+    "capacity_mw": 8.308999877
+  },
+  {
+    "cluster_id": 83303,
+    "country": "Israel",
+    "lat": 31.42614023502904,
+    "lon": 34.67958951286787,
+    "capacity_mw": 8.022099422428198
+  },
+  {
+    "cluster_id": 83526,
+    "country": "Israel",
+    "lat": 32.44260366,
+    "lon": 34.968378285544205,
+    "capacity_mw": 4.1112862059591855
+  },
+  {
+    "cluster_id": 83601,
+    "country": "Israel",
+    "lat": 32.98482389,
+    "lon": 35.114379240017605,
+    "capacity_mw": 6.633801519952675
+  },
+  {
+    "cluster_id": 83663,
+    "country": "Saudi Arabia",
+    "lat": 26.879660201122704,
+    "lon": 49.80389248291715,
+    "capacity_mw": 27.23769787670888
+  },
+  {
+    "cluster_id": 83735,
+    "country": "Jordan",
+    "lat": 32.16913930269334,
+    "lon": 35.71829899597192,
+    "capacity_mw": 7.126707193201235
+  },
+  {
+    "cluster_id": 83765,
+    "country": "Israel",
+    "lat": 32.661376522892205,
+    "lon": 35.15663053096106,
+    "capacity_mw": 3.842481896973701
+  },
+  {
+    "cluster_id": 83776,
+    "country": "United Arab Emirates",
+    "lat": 24.758372137751948,
+    "lon": 54.67450383006023,
+    "capacity_mw": 16.885926627036664
+  },
+  {
+    "cluster_id": 83871,
+    "country": "South Africa",
+    "lat": -32.65777747,
+    "lon": 27.11364130538418,
+    "capacity_mw": 2.5230502860824804
+  },
+  {
+    "cluster_id": 83902,
+    "country": "Egypt",
+    "lat": 25.29278169800845,
+    "lon": 29.24572347332993,
+    "capacity_mw": 1.5887239650695513
+  },
+  {
+    "cluster_id": 83903,
+    "country": "Egypt",
+    "lat": 30.182618349549355,
+    "lon": 30.19273319954152,
+    "capacity_mw": 13.50115277283325
+  },
+  {
+    "cluster_id": 83904,
+    "country": "Egypt",
+    "lat": 30.243260655203457,
+    "lon": 30.224237700013628,
+    "capacity_mw": 6.489641379653022
+  },
+  {
+    "cluster_id": 83921,
+    "country": "South Africa",
+    "lat": -26.83632919,
+    "lon": 30.52262219088755,
+    "capacity_mw": 0.7950629119040225
+  },
+  {
+    "cluster_id": 84090,
+    "country": "Chile",
+    "lat": -37.53278319,
+    "lon": -72.22810627,
+    "capacity_mw": 2.1967385790803537
+  },
+  {
+    "cluster_id": 84091,
+    "country": "Chile",
+    "lat": -37.11193634,
+    "lon": -71.74264828,
+    "capacity_mw": 5.361005001418175
+  },
+  {
+    "cluster_id": 84092,
+    "country": "Chile",
+    "lat": -35.95589916,
+    "lon": -71.7116844,
+    "capacity_mw": 3.382789275524116
+  },
+  {
+    "cluster_id": 84093,
+    "country": "Chile",
+    "lat": -35.9917303,
+    "lon": -72.29300821,
+    "capacity_mw": 8.468897810054248
+  },
+  {
+    "cluster_id": 84094,
+    "country": "Chile",
+    "lat": -35.51220697,
+    "lon": -71.678241,
+    "capacity_mw": 3.317193049985518
+  },
+  {
+    "cluster_id": 84095,
+    "country": "Chile",
+    "lat": -34.34468145,
+    "lon": -71.93288641,
+    "capacity_mw": 2.512952833863786
+  },
+  {
+    "cluster_id": 84096,
+    "country": "Chile",
+    "lat": -34.91366198,
+    "lon": -71.22943995,
+    "capacity_mw": 10.125709244301698
+  },
+  {
+    "cluster_id": 84097,
+    "country": "Chile",
+    "lat": -34.87476062,
+    "lon": -71.12902212,
+    "capacity_mw": 4.848938223
+  },
+  {
+    "cluster_id": 84098,
+    "country": "Chile",
+    "lat": -34.21603416,
+    "lon": -71.62271145,
+    "capacity_mw": 4.535554488523165
+  },
+  {
+    "cluster_id": 84099,
+    "country": "Chile",
+    "lat": -33.7400422,
+    "lon": -71.35876892,
+    "capacity_mw": 1.6327692454695086
+  },
+  {
+    "cluster_id": 84100,
+    "country": "Chile",
+    "lat": -33.54483732,
+    "lon": -70.88291633,
+    "capacity_mw": 8.636567241327988
+  },
+  {
+    "cluster_id": 84101,
+    "country": "Chile",
+    "lat": -33.19173189,
+    "lon": -70.84379652,
+    "capacity_mw": 5.122958038804034
+  },
+  {
+    "cluster_id": 84102,
+    "country": "Chile",
+    "lat": -33.26125608,
+    "lon": -70.92213977,
+    "capacity_mw": 1.0471380789895526
+  },
+  {
+    "cluster_id": 84103,
+    "country": "Chile",
+    "lat": -33.14600211,
+    "lon": -70.8891902,
+    "capacity_mw": 2.874823728234151
+  },
+  {
+    "cluster_id": 84104,
+    "country": "Chile",
+    "lat": -32.33130505,
+    "lon": -71.07968193,
+    "capacity_mw": 2.7933145051651147
+  },
+  {
+    "cluster_id": 84105,
+    "country": "Chile",
+    "lat": -31.81626938,
+    "lon": -70.92111384,
+    "capacity_mw": 5.844770850335644
+  },
+  {
+    "cluster_id": 84106,
+    "country": "Chile",
+    "lat": -32.26531262,
+    "lon": -70.95695632,
+    "capacity_mw": 3.6643504570979153
+  },
+  {
+    "cluster_id": 84112,
+    "country": "Chile",
+    "lat": -34.15282327,
+    "lon": -70.68821173,
+    "capacity_mw": 5.528362748733852
+  },
+  {
+    "cluster_id": 84113,
+    "country": "Chile",
+    "lat": -33.74836459,
+    "lon": -70.69456227,
+    "capacity_mw": 9.465514543993532
+  },
+  {
+    "cluster_id": 84289,
+    "country": "Morocco",
+    "lat": 31.711654612354288,
+    "lon": -8.453359475,
+    "capacity_mw": 1.8276084725040875
+  },
+  {
+    "cluster_id": 84290,
+    "country": "Morocco",
+    "lat": 33.23950081320625,
+    "lon": -7.549437846,
+    "capacity_mw": 1.2170990959842218
+  },
+  {
+    "cluster_id": 84291,
+    "country": "Morocco",
+    "lat": 33.28906202830486,
+    "lon": -8.297397587,
+    "capacity_mw": 6.190175325391708
+  },
+  {
+    "cluster_id": 84327,
+    "country": "Morocco",
+    "lat": 34.295652237394144,
+    "lon": -5.663629354,
+    "capacity_mw": 1.3789924130672389
+  },
+  {
+    "cluster_id": 84396,
+    "country": "Algeria",
+    "lat": 29.300320976735545,
+    "lon": -0.518802155,
+    "capacity_mw": 7.891064617281934
+  },
+  {
+    "cluster_id": 86136,
+    "country": "Qatar",
+    "lat": 25.00331212813053,
+    "lon": 51.53252750487902,
+    "capacity_mw": 37.272925952855246
+  },
+  {
+    "cluster_id": 86182,
+    "country": "Chile",
+    "lat": -22.84940163,
+    "lon": -68.93950986,
+    "capacity_mw": 94.41311712825566
+  },
+  {
+    "cluster_id": 86211,
+    "country": "Yemen",
+    "lat": 12.878914206461776,
+    "lon": 44.87665005,
+    "capacity_mw": 60.90607840302665
+  },
+  {
+    "cluster_id": 86221,
+    "country": "Qatar",
+    "lat": 25.020664516230408,
+    "lon": 51.52819443456779,
+    "capacity_mw": 107.12455199690648
+  },
+  {
+    "cluster_id": 86232,
+    "country": "Chile",
+    "lat": -34.58266169,
+    "lon": -70.96199296,
+    "capacity_mw": 8.775085383403141
+  },
+  {
+    "cluster_id": 86251,
+    "country": "Chile",
+    "lat": -36.02867286,
+    "lon": -71.92678601,
+    "capacity_mw": 30.560187575368083
+  },
+  {
+    "cluster_id": 86277,
+    "country": "Morocco",
+    "lat": 35.66630019525046,
+    "lon": -5.932492957,
+    "capacity_mw": 32.53777310449564
+  },
+  {
+    "cluster_id": 86318,
+    "country": "Chile",
+    "lat": -33.11465112,
+    "lon": -70.83405173,
+    "capacity_mw": 21.08283717036013
+  },
+  {
+    "cluster_id": 86332,
+    "country": "Chile",
+    "lat": -35.4188129,
+    "lon": -71.81695676,
+    "capacity_mw": 10.60224495478135
+  },
+  {
+    "cluster_id": 86354,
+    "country": "Chile",
+    "lat": -34.34755743,
+    "lon": -71.12799087,
+    "capacity_mw": 8.947171531616366
+  },
+  {
+    "cluster_id": 86361,
+    "country": "Chile",
+    "lat": -35.58390061,
+    "lon": -71.54471287,
+    "capacity_mw": 8.624194005552527
+  },
+  {
+    "cluster_id": 86383,
+    "country": "Chile",
+    "lat": -36.87698745,
+    "lon": -72.11670304,
+    "capacity_mw": 7.196617578219267
+  },
+  {
+    "cluster_id": 86419,
+    "country": "Chile",
+    "lat": -35.36453499,
+    "lon": -72.39557224,
+    "capacity_mw": 5.857404634677734
+  },
+  {
+    "cluster_id": 86420,
+    "country": "Chile",
+    "lat": -35.73093699,
+    "lon": -71.8211089,
+    "capacity_mw": 5.795694663535321
+  },
+  {
+    "cluster_id": 86425,
+    "country": "Chile",
+    "lat": -34.36123018,
+    "lon": -70.88691468,
+    "capacity_mw": 6.197894719837187
+  },
+  {
+    "cluster_id": 86429,
+    "country": "Israel",
+    "lat": 33.05324543578193,
+    "lon": 35.61537259208412,
+    "capacity_mw": 8.127390423
+  },
+  {
+    "cluster_id": 86450,
+    "country": "Israel",
+    "lat": 31.14458129975284,
+    "lon": 34.82431481649091,
+    "capacity_mw": 7.505600900765573
+  },
+  {
+    "cluster_id": 86479,
+    "country": "Chile",
+    "lat": -34.28708483,
+    "lon": -71.54151168,
+    "capacity_mw": 4.704860221447631
+  },
+  {
+    "cluster_id": 86504,
+    "country": "Sudan",
+    "lat": 11.454759367552825,
+    "lon": 26.218848684901644,
+    "capacity_mw": 5.441946620108791
+  },
+  {
+    "cluster_id": 86526,
+    "country": "Israel",
+    "lat": 31.580498607666996,
+    "lon": 34.68099696878562,
+    "capacity_mw": 6.353919795273956
+  },
+  {
+    "cluster_id": 86567,
+    "country": "Chile",
+    "lat": -34.12928855,
+    "lon": -70.80186153,
+    "capacity_mw": 6.825035253158154
+  },
+  {
+    "cluster_id": 86568,
+    "country": "Chile",
+    "lat": -34.20600009,
+    "lon": -70.67716104,
+    "capacity_mw": 6.600029206143557
+  },
+  {
+    "cluster_id": 86679,
+    "country": "Tunisia",
+    "lat": 34.678904641896814,
+    "lon": 9.591600807260562,
+    "capacity_mw": 11.034356418291924
+  },
+  {
+    "cluster_id": 86685,
+    "country": "Chile",
+    "lat": -33.2812972,
+    "lon": -70.82456492,
+    "capacity_mw": 8.775323537738725
+  },
+  {
+    "cluster_id": 86808,
+    "country": "Saudi Arabia",
+    "lat": 25.746144392664185,
+    "lon": 37.239639526107794,
+    "capacity_mw": 8.253633441086368
+  },
+  {
+    "cluster_id": 86885,
+    "country": "Chile",
+    "lat": -32.90802196,
+    "lon": -70.53773952,
+    "capacity_mw": 83.87281527679424
+  },
+  {
+    "cluster_id": 86952,
+    "country": "Israel",
+    "lat": 31.65994043459134,
+    "lon": 34.632304588129394,
+    "capacity_mw": 2.968510334087238
+  },
+  {
+    "cluster_id": 87037,
+    "country": "South Africa",
+    "lat": -32.20876728,
+    "lon": 18.814148878332617,
+    "capacity_mw": 1.1438025389355613
+  },
+  {
+    "cluster_id": 87082,
+    "country": "Oman",
+    "lat": 23.492102086485865,
+    "lon": 57.87831116914358,
+    "capacity_mw": 1.4279846370582168
+  },
+  {
+    "cluster_id": 87092,
+    "country": "Egypt",
+    "lat": 25.53676817637823,
+    "lon": 34.61438927445782,
+    "capacity_mw": 2.802720052503905
+  },
+  {
+    "cluster_id": 87259,
+    "country": "Algeria",
+    "lat": 28.18345432981897,
+    "lon": 6.808441494401715,
+    "capacity_mw": 3.606745294626883
+  },
+  {
+    "cluster_id": 87286,
+    "country": "South Africa",
+    "lat": -33.96751627,
+    "lon": 19.61591624569575,
+    "capacity_mw": 0.9958762519801266
+  },
+  {
+    "cluster_id": 87329,
+    "country": "Jordan",
+    "lat": 32.083043699779004,
+    "lon": 35.85128202952163,
+    "capacity_mw": 5.109916769813734
+  },
+  {
+    "cluster_id": 87341,
+    "country": "Egypt",
+    "lat": 29.17718855204626,
+    "lon": 32.54364409261998,
+    "capacity_mw": 26.55534412343411
+  },
+  {
+    "cluster_id": 87345,
+    "country": "Jordan",
+    "lat": 32.08129901547921,
+    "lon": 35.65259054838625,
+    "capacity_mw": 4.174288559
+  },
+  {
+    "cluster_id": 87346,
+    "country": "Jordan",
+    "lat": 31.20839104169375,
+    "lon": 35.84710499919107,
+    "capacity_mw": 2.683361413326909
+  },
+  {
+    "cluster_id": 87349,
+    "country": "Jordan",
+    "lat": 31.977456826835965,
+    "lon": 36.12473496114337,
+    "capacity_mw": 16.90002477101658
+  },
+  {
+    "cluster_id": 87355,
+    "country": "United Arab Emirates",
+    "lat": 24.48861373180124,
+    "lon": 54.61862054204811,
+    "capacity_mw": 1.4627757568818514
+  },
+  {
+    "cluster_id": 87389,
+    "country": "Saudi Arabia",
+    "lat": 25.371160954886665,
+    "lon": 37.11134274050694,
+    "capacity_mw": 104.27694884626412
+  },
+  {
+    "cluster_id": 87390,
+    "country": "Algeria",
+    "lat": 19.61968533779829,
+    "lon": 5.775527945239403,
+    "capacity_mw": 4.984947977612952
+  },
+  {
+    "cluster_id": 87530,
+    "country": "Jordan",
+    "lat": 31.90747304339239,
+    "lon": 35.87926033723352,
+    "capacity_mw": 5.508332397355543
+  },
+  {
+    "cluster_id": 87531,
+    "country": "Israel",
+    "lat": 32.65458605020945,
+    "lon": 35.196092583328124,
+    "capacity_mw": 2.2708013864554544
+  },
+  {
+    "cluster_id": 87532,
+    "country": "Israel",
+    "lat": 32.64826958836325,
+    "lon": 35.15501597806001,
+    "capacity_mw": 2.679614615813831
+  },
+  {
+    "cluster_id": 87563,
+    "country": "South Africa",
+    "lat": -29.24889923,
+    "lon": 21.302990608281068,
+    "capacity_mw": 68.71659464813128
+  }
+]

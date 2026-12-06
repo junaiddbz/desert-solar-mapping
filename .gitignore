@@ -1,0 +1,105 @@
+# ==============================================================================
+# Python & Environments
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+env/
+venv/
+.venv/
+.conda/
+.env
+
+# ==============================================================================
+# Jupyter / IDE / OS
+# ==============================================================================
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================================================
+# Temporary Files, Scratch, Private Notes & Local Archives
+# ==============================================================================
+scratch/
+archive/
+temporary_plans/
+temporary_results/
+reports/faculty_outreach_templates.md
+*.zip
+*.tar.gz
+*.tmp
+*.bak
+*.log
+
+# ==============================================================================
+# Raw & Heavy Geospatial Rasters (Keep small locks, splits & norm stats tracked)
+# ==============================================================================
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/kruitwagen_mena.geojson
+!data/raw/kruitwagen_source.geojson
+
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/norm_stats.json
+!data/processed/norm_stats_source.json
+!data/processed/chips/
+
+data/processed/chips/*
+!data/processed/chips/manifest.json
+!data/processed/chips/dataset_lock.json
+
+*.npy
+*.npz.tmp
+*.tif
+*.tiff
+
+# ==============================================================================
+# Experiments: Ignore Heavy Checkpoints & Archive Dumps; Keep Certified Logs
+# ==============================================================================
+experiments/checkpoints/
+experiments/logs/legacy_archive*/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# ==============================================================================
+# Build, Coverage & Packaging Artifacts
+# ==============================================================================
+*.swp
+*.swo
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# ==============================================================================
+# LaTeX Build Artifacts
+# ==============================================================================
+reports/paper_draft/*.aux
+reports/paper_draft/*.bbl
+reports/paper_draft/*.blg
+reports/paper_draft/*.fdb_latexmk
+reports/paper_draft/*.fls
+reports/paper_draft/*.nav
+reports/paper_draft/*.out
+reports/paper_draft/*.snm
+reports/paper_draft/*.synctex.gz
+reports/paper_draft/*.toc
+reports/paper_draft/*.vrb
+
+# LaTeX build intermediates
+reports/paper_draft/*.log
+reports/paper_draft/missfont.log

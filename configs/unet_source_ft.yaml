@@ -1,0 +1,15 @@
+defaults:
+  - base
+
+model:
+  name: "unet"
+  variant: "unet_source_ft"
+  encoder: "resnet50"
+  encoder_weights: "imagenet"
+  in_channels: 6
+  classes: 1
+  init_checkpoint: "experiments/checkpoints/unet_source/best_model.pt"
+
+training:
+  domain: "train"
+  epochs: 50
