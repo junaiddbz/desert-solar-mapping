@@ -1,13 +1,14 @@
 # Mapping Desert Solar Farms with Sentinel-2: Radiometric Shift, False Alarms, and Foundation-Model Adaptation
 
+[![Preprint DOI](https://img.shields.io/badge/EarthArXiv-10.31223%2FX5SC1Q-blue.svg)](https://doi.org/10.31223/X5SC1Q)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch 2.1+](https://img.shields.io/badge/PyTorch-2.1%2B-ee4c2c.svg)](https://pytorch.org/)
 [![Preprint PDF](https://img.shields.io/badge/Manuscript-PDF%20(17%20pp)-b31b1b.svg)](reports/paper_draft/main.pdf)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894723.svg)](https://doi.org/10.5281/zenodo.24894723)
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894723.svg)](https://doi.org/10.5281/zenodo.24894723)
 
-**Author:** Junaid Ahmed (`junaiddbz01@gmail.com`)  
-**Manuscript:** [reports/paper_draft/main.pdf](reports/paper_draft/main.pdf) ([LaTeX source](reports/paper_draft/main.tex) | [Markdown summary](reports/paper_draft/manuscript.md) | [Certified tables](reports/paper_draft/tables_certified.md))
+**Author:** Junaid Ahmed (`junaiddbz01@gmail.com` | [ORCID](https://orcid.org/0009-0009-5813-2552))  
+**Preprint:** [EarthArXiv (`doi:10.31223/X5SC1Q`)](https://doi.org/10.31223/X5SC1Q) | [PDF](reports/paper_draft/main.pdf) | [LaTeX source](reports/paper_draft/main.tex) | [Markdown summary](reports/paper_draft/manuscript.md) | [Certified tables](reports/paper_draft/tables_certified.md)
 
 ---
 
@@ -150,14 +151,12 @@ See [notebooks/colab_download_data.ipynb](notebooks/colab_download_data.ipynb) (
 If you use this benchmark, code, or audited experiment logs, please cite:
 
 ```bibtex
-@misc{ahmed2026desertsolar,
-  author       = {Ahmed, Junaid},
-  title        = {Mapping Desert Solar Farms with Sentinel-2: Radiometric Shift, False Alarms, and Foundation-Model Adaptation},
-  year         = {2026},
-  howpublished = {Preprint and Reproducible Benchmark},
-  doi          = {10.5281/zenodo.24894723},
-  url          = {https://github.com/junaiddbz/desert-solar-mapping},
-  note         = {Code and audited benchmark logs available under the MIT License}
+@article{ahmed2026desertsolar,
+  title   = {Mapping Desert Solar Farms with Sentinel-2: Radiometric Shift, False Alarms, and Foundation-Model Adaptation},
+  author  = {Ahmed, Junaid},
+  year    = {2026},
+  journal = {EarthArXiv},
+  doi     = {10.31223/X5SC1Q}
 }
 ```
 

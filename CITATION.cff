@@ -6,10 +6,22 @@ authors:
   - family-names: Ahmed
     given-names: Junaid
     email: junaiddbz01@gmail.com
+    orcid: "https://orcid.org/0009-0009-5813-2552"
 license: MIT
 doi: "10.5281/zenodo.24894723"
 repository-code: "https://github.com/junaiddbz/desert-solar-mapping"
 url: "https://github.com/junaiddbz/desert-solar-mapping"
+preferred-citation:
+  type: article
+  title: "Mapping Desert Solar Farms with Sentinel-2: Radiometric Shift, False Alarms, and Foundation-Model Adaptation"
+  authors:
+    - family-names: Ahmed
+      given-names: Junaid
+      orcid: "https://orcid.org/0009-0009-5813-2552"
+  journal: "EarthArXiv"
+  year: 2026
+  doi: "10.31223/X5SC1Q"
+  url: "https://doi.org/10.31223/X5SC1Q"
 keywords:
   - remote-sensing
   - sentinel-2
